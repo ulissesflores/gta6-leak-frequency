@@ -1,0 +1,121 @@
+{
+ "_about": "Transcribed frozen evidence (class 'transcribed'): the count of the VERIS Community Database made on 2026-08-28 against the repository tarball, with a positive and a negative control. The tarball (about 49 MB, CC-BY-SA-4.0) is not redistributed here; its SHA-256 identifies it. The Source code incidents are given by year only.",
+ "evidence_logs": [
+  {
+   "id": "audit_log",
+   "sha256": "c920e8611c927bba59fcf4d455cf44ceff444a4f43f6b60cfcc7bda738ae2766",
+   "date": "2026-08-28",
+   "what": "Output of the instrument-audit probe, the VCDB count and the control harness",
+   "held": "withheld; hash affirmed"
+  },
+  {
+   "id": "vcdb_distribution_log",
+   "sha256": "af28f788b14502a93fc43c9f6a9f97dfc7515cfe1d1bd0aa2a36326a69984172",
+   "date": "2026-11-21",
+   "what": "VCDB incidents per calendar year",
+   "held": "withheld; hash affirmed"
+  },
+  {
+   "id": "publication_fields_log",
+   "sha256": "e3057f2c0ba9ccb2499c0c86d01138e891ee6e47c741411fcd4c686571931627",
+   "date": "2026-12-22",
+   "what": "VERIS fields that touch publication, measured in the same tarball (positive control 7000 with data_disclosure Yes, negative control 0)",
+   "held": "withheld; hash affirmed"
+  }
+ ],
+ "source": {
+  "tarball_url": "https://codeload.github.com/vz-risk/VCDB/tar.gz/refs/heads/master",
+  "tarball_sha256": "b9ed3aeeb70e8581f51834bd44a61dbbd0f393784df127e5df42583406bfa52c",
+  "tarball_bytes": 48996033,
+  "enum_url": "https://raw.githubusercontent.com/vz-risk/veris/master/verisc-enum.json",
+  "enum_sha256": "8fff722d7efb8911a4437be608dca665b5fb5d29b4117cbeb2493892dcef700e",
+  "enum_bytes": 39025,
+  "repository_commit": "230cf22b56a481dd1a994b21e4d94c59e2bccea9",
+  "license": "CC-BY-SA-4.0",
+  "measured_on": "2026-08-28"
+ },
+ "window": {
+  "first_year": 2001,
+  "last_year": 2025
+ },
+ "incidents_validated": 10047,
+ "year_min": 1971,
+ "year_max": 2026,
+ "years_with_incident": 33,
+ "compromised_data_varieties": {
+  "Source code": 20,
+  "Secrets": 300,
+  "Personal": 4042
+ },
+ "enum_values_in_compromised_data_variety": 19,
+ "controls": {
+  "positive": {
+   "variety": "Personal",
+   "count": 4042,
+   "floor": 1000
+  },
+  "negative": {
+   "variety": "an invented variety absent from the enum",
+   "count": 0,
+   "required": 0
+  },
+  "varieties_counted_outside_the_enum": 0
+ },
+ "incidents_by_year": {
+  "1971": 1,
+  "1984": 2,
+  "1994": 1,
+  "1995": 1,
+  "1998": 1,
+  "1999": 2,
+  "2000": 1,
+  "2001": 5,
+  "2002": 6,
+  "2003": 13,
+  "2004": 17,
+  "2005": 23,
+  "2006": 23,
+  "2007": 51,
+  "2008": 82,
+  "2009": 94,
+  "2010": 588,
+  "2011": 547,
+  "2012": 1276,
+  "2013": 1939,
+  "2014": 1011,
+  "2015": 924,
+  "2016": 843,
+  "2017": 603,
+  "2018": 343,
+  "2019": 333,
+  "2020": 311,
+  "2021": 117,
+  "2022": 6,
+  "2023": 749,
+  "2024": 10,
+  "2025": 117,
+  "2026": 7
+ },
+ "source_code_incidents_by_year": {
+  "2012": 1,
+  "2014": 3,
+  "2015": 4,
+  "2018": 3,
+  "2019": 1,
+  "2020": 5,
+  "2021": 1,
+  "2025": 1,
+  "2026": 1
+ },
+ "source_code_publication_fields": {
+  "incidents": 20,
+  "data_disclosure_yes": 20,
+  "publishing_error": 1,
+  "posted_on_personal_forum": 0,
+  "whole_database": {
+   "data_disclosure_yes": 7000,
+   "publishing_error": 397,
+   "posted_on_personal_forum": 0
+  }
+ }
+}

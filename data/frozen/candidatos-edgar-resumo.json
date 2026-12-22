@@ -1,0 +1,134 @@
+{
+  "_nota": "Candidatos ENUMERADOS, nunca incluídos. A inclusão exige adjudicação contra os dois critérios da §3 do pré-registro, no passo seguinte.",
+  "config_sha256_declarado_antes": "2026-08-30",
+  "janela": {
+    "inicio": 2001,
+    "fim": 2025
+  },
+  "sic_primario": [
+    "7372"
+  ],
+  "estrategias": [
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"unauthorized release of our source code\"",
+      "bruto": 0,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"unauthorized disclosure of our source code\"",
+      "bruto": 264,
+      "dentro_do_recorte": 235
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"unauthorized access to our source code\"",
+      "bruto": 1,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"theft of our source code\"",
+      "bruto": 4,
+      "dentro_do_recorte": 4
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"misappropriation of our source code\"",
+      "bruto": 6,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"stolen source code\"",
+      "bruto": 28,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"source code was stolen\"",
+      "bruto": 0,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"leaked source code\"",
+      "bruto": 0,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"exfiltrated source code\"",
+      "bruto": 43,
+      "dentro_do_recorte": 35
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"source code leak\"",
+      "bruto": 5,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"published our source code\"",
+      "bruto": 0,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"unauthorized release of pre-release\"",
+      "bruto": 0,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"unauthorized release of unreleased\"",
+      "bruto": 0,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"unreleased content\" \"unauthorized\"",
+      "bruto": 6,
+      "dentro_do_recorte": 0
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"pre-release content\"",
+      "bruto": 24,
+      "dentro_do_recorte": 1
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"pre-release materials\"",
+      "bruto": 12,
+      "dentro_do_recorte": 2
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"unreleased game\"",
+      "bruto": 4,
+      "dentro_do_recorte": 3
+    }
+  ],
+  "bruto_total": 397,
+  "no_recorte_total": 280,
+  "candidatos_distintos": 280,
+  "organizacoes_distintas_por_cik": 13,
+  "rotulos_distintos_display_names": 17,
+  "_nota_unidade": "A unidade da §3 é organização-ano e a identidade da organização é o CIK. O campo de rótulo fica só para leitura humana.",
+  "estrategias_com_rendimento_zero_no_recorte": [
+    "\"unauthorized release of our source code\"",
+    "\"unauthorized access to our source code\"",
+    "\"misappropriation of our source code\"",
+    "\"stolen source code\"",
+    "\"source code was stolen\"",
+    "\"leaked source code\"",
+    "\"source code leak\"",
+    "\"published our source code\"",
+    "\"unauthorized release of pre-release\"",
+    "\"unauthorized release of unreleased\"",
+    "\"unreleased content\" \"unauthorized\""
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "_nota": "Cheque de RECALL, nunca enumeração: nenhum candidato novo entra na série por aqui. Mede quanto a estratégia v1 deixou passar dentro dos arquivamentos que ela mesma já havia trazido, relendo-os contra a gramática v2.",
+  "hipoteticos_v1_reexaminados": 272,
+  "celulas_da_gramatica_v2": 386,
+  "arquivamentos_que_viram_ocorrido_ou_duvidoso": 24,
+  "organizacoes_distintas_por_cik": 1,
+  "ciks": [
+    "0000796343"
+  ],
+  "achados": [
+    {
+      "id": "0000796343-14-000004:doc-e11acf79c4",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-K",
+      "file_date": "2014-01-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000004/",
+      "sha256": "3b014d9089cd5d1c29cbde4a8d56ca1fbde1a77f51562cbcce9f4667fbf9c07e",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-14-000004:doc-d851374dc7",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-K",
+      "file_date": "2014-01-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000004/",
+      "sha256": "f7de83d19b7425f86b647f97fb9d9ed5d544fcf60c2008ee5684d9350a963717",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-14-000023:doc-a4974ba6b5",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2014-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000023/",
+      "sha256": "b363bc980dad7c326be451d2a8736432816c190c4c65ff35871f7f9f913abbc6",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-14-000023:doc-f11d9136dd",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2014-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000023/",
+      "sha256": "304f98ebe4b48f7340be8bcf3c292317bedb8ff9675e9380df990f50d61d4df0",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-14-000046:doc-4e02eecee1",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2014-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000046/",
+      "sha256": "b81989354e516bad3aa5095affbc67a049769c7f716a839e968bd1f0da3be9bf",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-14-000046:doc-69abdbb80f",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2014-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000046/",
+      "sha256": "fa8ee21e8616ab2dd01b116f0d35b80bbe3319d8d7da21bcd31f7e59005ddb1d",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-14-000092:doc-f9db9bfda4",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2014-09-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000092/",
+      "sha256": "531afa792c8c0902dba65d49262b34b8f37ae1960a6bb8c0362f0b6a2f210678",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-14-000092:doc-ccbbb83e06",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2014-09-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634314000092/",
+      "sha256": "af2ba577f9a77581f1d3114586e8da4f9f70613290d9e56ad804caf42ff607f3",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-15-000022:doc-93623ab4b3",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-K",
+      "file_date": "2015-01-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000022/",
+      "sha256": "a3a8aab04b27e853534e615536ee5d96f019c759d3b246d5eb92cacc4b9d7b9a",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-15-000022:doc-99fa89eb25",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-K",
+      "file_date": "2015-01-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000022/",
+      "sha256": "ab5453aff1293019b1f6034b7f6ba9b15da088924356f55ef98c994b814eee1e",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-15-000084:doc-323bdfe584",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2015-03-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000084/",
+      "sha256": "d79b150ab40bb456d7c88b54e2c3c147bf82f03fa83466cf688a39af075e4032",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-15-000084:doc-26bbfa4d26",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2015-03-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000084/",
+      "sha256": "9fac0ee85821763b39088974f6d39b88e2fd29e6eb4a22f9db7fdd03ca8867fc",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-15-000151:doc-5b8031c960",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2015-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000151/",
+      "sha256": "9b868c88d2bcadc43452bd6162600656c81a635eff68598455dbaf2a87966542",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-15-000151:doc-7376d59e00",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2015-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000151/",
+      "sha256": "a03ffc567b0512f3b639ead9cc3d0ffd1003ff40e213617b9fdc8781aad6612e",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-15-000188:doc-709b50289a",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2015-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000188/",
+      "sha256": "9d84ee6536af26578341cdea13ab627a3e4bd38a2d881435711001a76dfa7f11",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-15-000188:doc-4327afe326",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2015-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000188/",
+      "sha256": "8aa1476a82ab9d07e79e7039d59ea9b45fac0d194005698c88638e53ca0119d4",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-16-000224:doc-369553be71",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-K",
+      "file_date": "2016-01-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000224/",
+      "sha256": "d59370330dbb779830b184dde0d1e831d6514345f34e355ea7810fe01a8b0930",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-16-000224:doc-179ad93312",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-K",
+      "file_date": "2016-01-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000224/",
+      "sha256": "0aa1641a23c9c876ec67595fa92b8988b4e6edd632bcb72d816ae08f6187ef45",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-16-000290:doc-0086f5f71b",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2016-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000290/",
+      "sha256": "79a28f02fb8dcbe9688e4615090f0404d8706804c84b94c911c2dd2be7988b8c",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-16-000290:doc-e48bc915e7",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2016-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000290/",
+      "sha256": "9df2cce9cc56716dc9090c1882dbc8ba72fb2a77764b0daec1cba439f083a789",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-16-000352:doc-0fc18d6c56",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2016-06-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000352/",
+      "sha256": "224685835dbc0de4e381848e37f603fe1c4dbb64b50d646fc04b83cba200c9b9",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-16-000352:doc-19738a32ec",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2016-06-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000352/",
+      "sha256": "b8a903368fe06c20d602710ac150ad4fc7a6a36e46336ec9d63d361f98c11357",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-16-000395:doc-8432c9dd7d",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2016-09-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000395/",
+      "sha256": "3db6d797453299bbaaa538e6406b75311727f96d05c6fdd0f1235943e048eeb5",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    },
+    {
+      "id": "0000796343-16-000395:doc-42f5719152",
+      "cik": "0000796343",
+      "entidade": "ADOBE SYSTEMS INC  (ADBE)  (CIK 0000796343)",
+      "form": "10-Q",
+      "file_date": "2016-09-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000395/",
+      "sha256": "01e009932118f45da63ed9da1a818d158cee5ed349251de2053a9d71de90c416",
+      "triagem_v1": "HIPOTETICO",
+      "triagem_v2": "DUVIDOSO",
+      "frases": [
+        {
+          "celula": "managed to access certain of our source code",
+          "triagem": "DUVIDOSO",
+          "marcadores": [
+            "may "
+          ]
+        }
+      ],
+      "celulas_que_casaram": [
+        "managed to access certain of our source code"
+      ]
+    }
+  ]
+}

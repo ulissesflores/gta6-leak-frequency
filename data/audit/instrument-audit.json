@@ -1,0 +1,350 @@
+{
+ "_about": "Transcribed frozen evidence (class 'transcribed'): what the sealed-era audit of the six candidate instruments found, written in English with the verbatim anchors. The sources are third-party documents that this package does not redistribute; each is identified by URL and SHA-256 so that anyone can fetch it and check the phrase. Tests check this file's internal consistency and the article's numbers against it; they cannot re-run the audit.",
+ "evidence_logs": [
+  {
+   "id": "audit_log",
+   "sha256": "c920e8611c927bba59fcf4d455cf44ceff444a4f43f6b60cfcc7bda738ae2766",
+   "date": "2026-08-28",
+   "what": "Output of the instrument-audit probe, the VCDB count and the control harness",
+   "held": "withheld; hash affirmed"
+  }
+ ],
+ "criteria": [
+  {
+   "id": "K1",
+   "text_verbatim_pt": "cobertura contínua ao longo de toda a janela, sem interrupção de arquivo",
+   "gloss_en": "continuous coverage over the whole window, with no break in the archive"
+  },
+  {
+   "id": "K2",
+   "text_verbatim_pt": "alcance nacional ou internacional",
+   "gloss_en": "national or international reach"
+  },
+  {
+   "id": "K3",
+   "text_verbatim_pt": "arquivo eletrônico consultável com estratégia de busca reproduzível",
+   "gloss_en": "searchable electronic archive with a reproducible search strategy"
+  },
+  {
+   "id": "K4",
+   "text_verbatim_pt": "a estabilidade da seleção ao longo do tempo tem que ser argumentada com dado, nunca assumida",
+   "gloss_en": "stability of selection over time must be argued with data, never assumed"
+  },
+  {
+   "id": "K5",
+   "text_verbatim_pt": "Piso duro: 10 anos.",
+   "gloss_en": "hard floor of 10 years"
+  },
+  {
+   "id": "K6",
+   "text_verbatim_pt": "Unidade de análise: organização e ano.",
+   "gloss_en": "unit of analysis: organization and year"
+  },
+  {
+   "id": "K7",
+   "text_verbatim_pt": "liberação pública não autorizada de material pré-lançamento ou de código-fonte de um produto de software ou jogo",
+   "gloss_en": "unauthorized public release of pre-release material or source code of a software or game product"
+  },
+  {
+   "id": "K7b",
+   "text_verbatim_pt": "confirmado pela própria organização afetada",
+   "gloss_en": "confirmed by the affected organization itself"
+  }
+ ],
+ "criteria_note": "text_verbatim_pt is the phrase searched verbatim in the Portuguese preregistration; a paraphrased criterion fails the audit run.",
+ "instruments": [
+  {
+   "id": "EuRepoC",
+   "name": "EuRepoC - European Repository of Cyber Incidents",
+   "verdict": "DISQUALIFIED",
+   "probe_failed_criteria": [
+    "K7"
+   ],
+   "text_failed_criteria": [
+    "K7"
+   ],
+   "sources": [
+    {
+     "url": "https://eurepoc.eu/wp-content/uploads/2023/07/EuRepoC_Codebook_1_2.pdf",
+     "sha256": "dc819470cf35486b79eab0a3c41a4beef419c0c739a8643eb9d460c9d6bd159a"
+    }
+   ],
+   "anchors": [
+    {
+     "criterion": "K7",
+     "phrase": "Attack conducted by nation state",
+     "source_url": "https://eurepoc.eu/wp-content/uploads/2023/07/EuRepoC_Codebook_1_2.pdf"
+    },
+    {
+     "criterion": "K7",
+     "phrase": "For private / commercial targets: non-sensitive information",
+     "source_url": "https://eurepoc.eu/wp-content/uploads/2023/07/EuRepoC_Codebook_1_2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "SEC",
+   "name": "SEC - Item 1.05 of Form 8-K (final rule 33-11216)",
+   "verdict": "DISQUALIFIED",
+   "probe_failed_criteria": [
+    "K5",
+    "K7"
+   ],
+   "text_failed_criteria": [
+    "K5",
+    "K7"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sec.gov/files/rules/final/2023/33-11216.pdf",
+     "sha256": "1900e0c066715f4b53671145d5f2872baa7c20281181c8a9935359f11d9827d5"
+    }
+   ],
+   "anchors": [
+    {
+     "criterion": "K5",
+     "phrase": "all registrants other than smaller reporting companies must begin complying on December 18, 2023",
+     "source_url": "https://www.sec.gov/files/rules/final/2023/33-11216.pdf"
+    },
+    {
+     "criterion": "K7",
+     "phrase": "any cybersecurity incident they experience that is determined to be material",
+     "source_url": "https://www.sec.gov/files/rules/final/2023/33-11216.pdf"
+    }
+   ]
+  },
+  {
+   "id": "IC3",
+   "name": "IC3 - FBI Internet Crime Complaint Center, annual report",
+   "verdict": "DISQUALIFIED",
+   "probe_failed_criteria": [
+    "K4",
+    "K6",
+    "K7b"
+   ],
+   "text_failed_criteria": [
+    "K4",
+    "K6",
+    "K7",
+    "K7b"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf",
+     "sha256": "ba494b0a1bd991c722cf65619eb518329175b898fb508e8c84fc7dd12e07cac0"
+    }
+   ],
+   "anchors": [
+    {
+     "criterion": "K6",
+     "phrase": "Complainant is identified as the individual filing a complaint.",
+     "source_url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+    },
+    {
+     "criterion": "K4",
+     "phrase": "Statistics are an assessment taken at a point in time, which may change.",
+     "source_url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+    },
+    {
+     "criterion": "K7b",
+     "phrase": "All location-based reports are generated from information entered when known/provided by the complainant.",
+     "source_url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+    }
+   ]
+  },
+  {
+   "id": "Verizon",
+   "name": "Verizon DBIR - VERIS `Secrets` variety",
+   "verdict": "DISQUALIFIED",
+   "probe_failed_criteria": [
+    "K4",
+    "K6"
+   ],
+   "text_failed_criteria": [
+    "K4",
+    "K6",
+    "K7"
+   ],
+   "sources": [
+    {
+     "url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf",
+     "sha256": "6e0affcc35112764b60cb2d24659366d5eb40b634e88e360a0a395da3d7d02f0"
+    },
+    {
+     "url": "https://www.verizon.com/business/resources/reports/2017/2017_dbir.pdf",
+     "sha256": "34cd124cfa28359038ca39a3804f55b8f35bb400aa1f57cd06da16ba9bed09a4"
+    }
+   ],
+   "anchors": [
+    {
+     "criterion": "K4",
+     "phrase": "we make no claim that the findings of this report are representative of all data breaches in all organizations at all times",
+     "source_url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf"
+    },
+    {
+     "criterion": "K4",
+     "phrase": "Because data contributors come and go",
+     "source_url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf"
+    },
+    {
+     "criterion": "K6",
+     "phrase": "All contributors received instruction to omit any information that might identify organizations or individuals involved.",
+     "source_url": "https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf"
+    }
+   ]
+  },
+  {
+   "id": "VERIS",
+   "name": "VERIS / VCDB - VERIS Community Database",
+   "verdict": "DISQUALIFIED",
+   "probe_failed_criteria": [
+    "K1",
+    "K4"
+   ],
+   "text_failed_criteria": [
+    "K4",
+    "K7"
+   ],
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/vz-risk/VCDB/master/README.md",
+     "sha256": "bc004a3ad4f248c7276a1d887e38c6289184d997374113f924217b69c5e939f9"
+    }
+   ],
+   "anchors": [
+    {
+     "criterion": "K4",
+     "phrase": "WARNING ON SAMPLING",
+     "source_url": "https://raw.githubusercontent.com/vz-risk/VCDB/master/README.md"
+    },
+    {
+     "criterion": "K4",
+     "phrase": "Most VCDB issues are chosen randomly (with a preferences for those in the last year), however we specifically select healthcare issues and some priority incidents.",
+     "source_url": "https://raw.githubusercontent.com/vz-risk/VCDB/master/README.md"
+    },
+    {
+     "criterion": "K1",
+     "phrase": "Encoded by AI",
+     "source_url": "https://raw.githubusercontent.com/vz-risk/VCDB/master/README.md"
+    }
+   ]
+  },
+  {
+   "id": "Advisen",
+   "name": "Advisen / Zywave - Cyber Loss Data",
+   "verdict": "DISQUALIFIED",
+   "probe_failed_criteria": [
+    "K3",
+    "K7"
+   ],
+   "text_failed_criteria": [
+    "K3",
+    "K7"
+   ],
+   "sources": [
+    {
+     "url": "https://www.advisenltd.com/wp-content/uploads/2017/01/201701_Advisen-Cyber-Dataset.pdf",
+     "sha256": "f9a41b14dd7178578b15dcb549082c171a9e4ce7d598e06f9cdefe390cce5bc5"
+    }
+   ],
+   "anchors": [
+    {
+     "criterion": "K7",
+     "phrase": "events which have or could have resulted in significant financial judgments or financial loss to corporate entities.",
+     "source_url": "https://www.advisenltd.com/wp-content/uploads/2017/01/201701_Advisen-Cyber-Dataset.pdf"
+    },
+    {
+     "criterion": "K3",
+     "phrase": "the Cyber Data Feeds will be refreshed on a monthly basis and delivered in Excel.",
+     "source_url": "https://www.advisenltd.com/wp-content/uploads/2017/01/201701_Advisen-Cyber-Dataset.pdf"
+    }
+   ]
+  }
+ ],
+ "probe": {
+  "instruments_audited": 6,
+  "criteria": 8,
+  "exit_codes": {
+   "0": "no real instrument",
+   "1": "structural failure",
+   "2": "real instrument found: the premise of the study changes and the audit stops for review"
+  },
+  "result": "no instrument satisfies the criteria; every disqualification is anchored verbatim in a file with verified SHA-256"
+ },
+ "harness": {
+  "passed": 10,
+  "failed": 0,
+  "controls": [
+   {
+    "n": 1,
+    "kind": "negative",
+    "case": "a failure anchor that is false",
+    "expected_exit": 1,
+    "observed_exit": 1
+   },
+   {
+    "n": 2,
+    "kind": "negative",
+    "case": "a paraphrased criterion",
+    "expected_exit": 1,
+    "observed_exit": 1
+   },
+   {
+    "n": 3,
+    "kind": "negative",
+    "case": "a source ledger SHA-256 that differs",
+    "expected_exit": 1,
+    "observed_exit": 1
+   },
+   {
+    "n": 4,
+    "kind": "negative",
+    "case": "a positive control injected so that the search stops discriminating",
+    "expected_exit": 1,
+    "observed_exit": 1
+   },
+   {
+    "n": 5,
+    "kind": "decisive",
+    "case": "a REAL verdict injected into one instrument makes the harness stop with exit code 2",
+    "expected_exit": 2,
+    "observed_exit": 2
+   },
+   {
+    "n": 6,
+    "kind": "negative",
+    "case": "an open item outside the adjudication queue",
+    "expected_exit": 1,
+    "observed_exit": 1
+   },
+   {
+    "n": 7,
+    "kind": "negative",
+    "case": "a false absence assertion",
+    "expected_exit": 1,
+    "observed_exit": 1
+   },
+   {
+    "n": 8,
+    "kind": "negative",
+    "case": "a verdict without anchored proof",
+    "expected_exit": 1,
+    "observed_exit": 1
+   },
+   {
+    "n": 9,
+    "kind": "real-probe",
+    "case": "the real probe, unmutated",
+    "expected_exit": 0,
+    "observed_exit": 0
+   },
+   {
+    "n": 10,
+    "kind": "negative",
+    "case": "the VCDB count with a swapped tarball",
+    "expected_exit": 1,
+    "observed_exit": 1
+   }
+  ]
+ }
+}

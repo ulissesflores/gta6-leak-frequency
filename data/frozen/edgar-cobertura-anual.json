@@ -1,0 +1,258 @@
+{
+  "_nota": "Mede a CONTINUIDADE do arquivo da fonte de cobertura, ano civil por ano civil.",
+  "endpoint": "https://efts.sec.gov/LATEST/search-index",
+  "query_de_continuidade": "\"source code\"",
+  "janela": {
+    "inicio": 2001,
+    "fim": 2025
+  },
+  "controle_positivo": [
+    {
+      "q": "\"our source code\"",
+      "valor": 10000,
+      "relacao": "gte",
+      "esperado": ">= 10000"
+    },
+    {
+      "q": "\"leaked\"",
+      "valor": 10000,
+      "relacao": "gte",
+      "esperado": ">= 10000"
+    }
+  ],
+  "por_ano": {
+    "2001": {
+      "valor": 4281,
+      "relacao": "eq"
+    },
+    "2002": {
+      "valor": 3745,
+      "relacao": "eq"
+    },
+    "2003": {
+      "valor": 3563,
+      "relacao": "eq"
+    },
+    "2004": {
+      "valor": 4171,
+      "relacao": "eq"
+    },
+    "2005": {
+      "valor": 4702,
+      "relacao": "eq"
+    },
+    "2006": {
+      "valor": 4668,
+      "relacao": "eq"
+    },
+    "2007": {
+      "valor": 5039,
+      "relacao": "eq"
+    },
+    "2008": {
+      "valor": 3745,
+      "relacao": "eq"
+    },
+    "2009": {
+      "valor": 3233,
+      "relacao": "eq"
+    },
+    "2010": {
+      "valor": 3695,
+      "relacao": "eq"
+    },
+    "2011": {
+      "valor": 3717,
+      "relacao": "eq"
+    },
+    "2012": {
+      "valor": 3721,
+      "relacao": "eq"
+    },
+    "2013": {
+      "valor": 3917,
+      "relacao": "eq"
+    },
+    "2014": {
+      "valor": 4569,
+      "relacao": "eq"
+    },
+    "2015": {
+      "valor": 4485,
+      "relacao": "eq"
+    },
+    "2016": {
+      "valor": 4115,
+      "relacao": "eq"
+    },
+    "2017": {
+      "valor": 4275,
+      "relacao": "eq"
+    },
+    "2018": {
+      "valor": 4988,
+      "relacao": "eq"
+    },
+    "2019": {
+      "valor": 4907,
+      "relacao": "eq"
+    },
+    "2020": {
+      "valor": 6116,
+      "relacao": "eq"
+    },
+    "2021": {
+      "valor": 10000,
+      "relacao": "gte"
+    },
+    "2022": {
+      "valor": 8411,
+      "relacao": "eq"
+    },
+    "2023": {
+      "valor": 8079,
+      "relacao": "eq"
+    },
+    "2024": {
+      "valor": 8334,
+      "relacao": "eq"
+    },
+    "2025": {
+      "valor": 8899,
+      "relacao": "eq"
+    }
+  },
+  "anos_vazios": [],
+  "continua": true,
+  "estrategias": [
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"unauthorized release of our source code\"",
+      "valor": 0,
+      "relacao": "eq",
+      "declarado_em_20260830": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"unauthorized disclosure of our source code\"",
+      "valor": 264,
+      "relacao": "eq",
+      "declarado_em_20260830": 264
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"unauthorized access to our source code\"",
+      "valor": 1,
+      "relacao": "eq",
+      "declarado_em_20260830": 1
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"theft of our source code\"",
+      "valor": 4,
+      "relacao": "eq",
+      "declarado_em_20260830": 4
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"misappropriation of our source code\"",
+      "valor": 6,
+      "relacao": "eq",
+      "declarado_em_20260830": 6
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"stolen source code\"",
+      "valor": 28,
+      "relacao": "eq",
+      "declarado_em_20260830": 28
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"source code was stolen\"",
+      "valor": 0,
+      "relacao": "eq",
+      "declarado_em_20260830": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"leaked source code\"",
+      "valor": 0,
+      "relacao": "eq",
+      "declarado_em_20260830": 0
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"exfiltrated source code\"",
+      "valor": 43,
+      "relacao": "eq",
+      "declarado_em_20260830": 43
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"source code leak\"",
+      "valor": 5,
+      "relacao": "eq",
+      "declarado_em_20260830": 5
+    },
+    {
+      "ramo": "ramo_codigo_fonte",
+      "q": "\"published our source code\"",
+      "valor": 0,
+      "relacao": "eq",
+      "declarado_em_20260830": 0
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"unauthorized release of pre-release\"",
+      "valor": 0,
+      "relacao": "eq",
+      "declarado_em_20260830": 0
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"unauthorized release of unreleased\"",
+      "valor": 0,
+      "relacao": "eq",
+      "declarado_em_20260830": 0
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"unreleased content\" \"unauthorized\"",
+      "valor": 6,
+      "relacao": "eq",
+      "declarado_em_20260830": 6
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"pre-release content\"",
+      "valor": 24,
+      "relacao": "eq",
+      "declarado_em_20260830": 24
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"pre-release materials\"",
+      "valor": 12,
+      "relacao": "eq",
+      "declarado_em_20260830": 12
+    },
+    {
+      "ramo": "ramo_material_pre_lancamento",
+      "q": "\"unreleased game\"",
+      "valor": 4,
+      "relacao": "eq",
+      "declarado_em_20260830": 4
+    }
+  ],
+  "rendimento_total_bruto": 397,
+  "estrategias_com_rendimento_zero": [
+    "\"unauthorized release of our source code\"",
+    "\"source code was stolen\"",
+    "\"leaked source code\"",
+    "\"published our source code\"",
+    "\"unauthorized release of pre-release\"",
+    "\"unauthorized release of unreleased\""
+  ],
+  "desfecho_representavel": true
+}

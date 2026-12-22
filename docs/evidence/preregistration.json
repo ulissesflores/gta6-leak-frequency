@@ -1,0 +1,60 @@
+{
+ "_about": "The preregistration is one append-only file. Section 7 collects dated amendments, appended after the text frozen on the first day. The file is withheld (docs/evidence/sealed-leaves.json, category working-material), so this register gives what a holder of the file can check: the hash of the bytes that precede each amendment. 'bytes' counts the bytes before the line break that precedes the amendment heading. A holder runs: head -c <bytes> PREREGISTRATION.md | sha256sum.",
+ "file": "data/PREREGISTRATION.md",
+ "bytes": 57356,
+ "sha256": "cff9233392ceabe692aaa7ab31e3eb20ed8a2924d1a7f7d34784983458cf9967",
+ "language": "Portuguese (the sealed text)",
+ "amendments": 6,
+ "amendment_dates": {
+  "1": "2026-08-28",
+  "2": "2026-09-01",
+  "3": "2026-09-01",
+  "4": "2026-09-02",
+  "5": "2026-09-03",
+  "6": "2026-09-04"
+ },
+ "prefix_before_any_amendment": {
+  "bytes": 12992,
+  "sha256": "31f3c4dedc17dd063bea1aef1bd60f0d84088d706d0236abc4bab3caa2c19649",
+  "note": "The first sealed state of the plan; the article cites it as the pair 12992 bytes and this hash."
+ },
+ "prefixes_before_each_amendment": [
+  {
+   "before_amendment": 1,
+   "amendment_date": "2026-08-28",
+   "bytes": 12992,
+   "sha256": "31f3c4dedc17dd063bea1aef1bd60f0d84088d706d0236abc4bab3caa2c19649"
+  },
+  {
+   "before_amendment": 2,
+   "amendment_date": "2026-09-01",
+   "bytes": 16546,
+   "sha256": "090e4ab06eaba27133be4dd6b01e0598f3243d64d7355ba8a84d58a0282312f9"
+  },
+  {
+   "before_amendment": 3,
+   "amendment_date": "2026-09-01",
+   "bytes": 28159,
+   "sha256": "1856a15e93c08fe959924bd24b7c2b4bfd7356c740227dfe1b5078aaecdd2e8d"
+  },
+  {
+   "before_amendment": 4,
+   "amendment_date": "2026-09-02",
+   "bytes": 32112,
+   "sha256": "2cc487313512ed5d3b9802fd4d2089fcf9b6e84293c29c7cae3d5859c37f9fe2"
+  },
+  {
+   "before_amendment": 5,
+   "amendment_date": "2026-09-03",
+   "bytes": 44446,
+   "sha256": "769787406753f974100b9b5afa8f941ed3aa72476d3fab71562a510d5141fe46"
+  },
+  {
+   "before_amendment": 6,
+   "amendment_date": "2026-09-04",
+   "bytes": 52083,
+   "sha256": "6caa250a7da67f9a285152da0474761fe8d0bf4439d7909a2b9573e2ae9c24e5"
+  }
+ ],
+ "limit": "These hashes show that the text before each amendment is the text that was frozen, not when it was frozen: no external timestamp was requested for them. See docs/adr/0004."
+}

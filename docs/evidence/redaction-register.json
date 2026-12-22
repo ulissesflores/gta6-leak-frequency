@@ -1,0 +1,218 @@
+{
+ "_about": "Redacted public copies of sealed files. 'sha256_before' is the sealed hash (the leaf of the run manifest), affirmed here and not verifiable without the original; 'sha256_after' is the hash of the copy this package ships, verified by verify_sealed_chain.py. The rules R1 to R5 are in tools/redact_public_copies.py and docs/adr/0007.",
+ "rules": {
+  "R1": "file name of a filing -> doc- + first 10 hex digits of the SHA-256 of the name",
+  "R2": "address of a document -> address of the folder of the filing",
+  "R3": "literal company sentence -> dropped (no hash, no length)",
+  "R4": "script comments, docstrings and example literals rewritten; same code",
+  "R5": "platform and interpreter strings of the manifest generalised",
+  "R6": "the sealed script is withheld; a public wrapper takes its path"
+ },
+ "files": [
+  {
+   "path": "data/frozen/candidatos-edgar.jsonl",
+   "sha256_before": "9700f6fc6e32e1d95b896396f3beb9b8b51ac17506eb3cd74d25d0ee108016b5",
+   "size_before": 98565,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:arquivo_edgar": 280,
+    "R1:id": 280
+   },
+   "serialization": "jsonl sort_keys=True ensure_ascii=False",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "bcb66bb0469003c7a507335b09b764e107a3f612a7b45c66d01a08700b654434",
+   "size_after": 95791
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v1b.jsonl",
+   "sha256_before": "9700f6fc6e32e1d95b896396f3beb9b8b51ac17506eb3cd74d25d0ee108016b5",
+   "size_before": 98565,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:arquivo_edgar": 280,
+    "R1:id": 280
+   },
+   "serialization": "jsonl sort_keys=True ensure_ascii=False",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "bcb66bb0469003c7a507335b09b764e107a3f612a7b45c66d01a08700b654434",
+   "size_after": 95791
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v2.jsonl",
+   "sha256_before": "350b7b8d5566b9e5def402faa014172d28be72a220004d17274a35a1eb2abedb",
+   "size_before": 273851,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:arquivo_edgar": 829,
+    "R1:id": 829
+   },
+   "serialization": "jsonl sort_keys=True ensure_ascii=False",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "550718298f6231a941b72da2f3956031f0b5686c72d9367ad750b366538da81c",
+   "size_after": 271809
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v3.jsonl",
+   "sha256_before": "62a3a21ffec37b2a6d013e50645499fee5424460838c99f6ed5d47ecca4ae9b5",
+   "size_before": 363830,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:arquivo_edgar": 1059,
+    "R1:id": 1059
+   },
+   "serialization": "jsonl sort_keys=True ensure_ascii=False",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "46eede5a07cee15ece5dc0c82a60bbd630b4c0f0ca8563d77e8221bbf71c1889",
+   "size_after": 357148
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-uniao.jsonl",
+   "sha256_before": "384d1a83fde64b706ac012281210307b35262f8ac75dd5ed06dad450ebb3927f",
+   "size_before": 727807,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:arquivo_edgar": 2141,
+    "R1:id": 2141
+   },
+   "serialization": "jsonl sort_keys=True ensure_ascii=False",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "c68fa1478be4fba66052c19fda3becee215dfbd47a0e0d23a5221d8c98161d05",
+   "size_after": 716677
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v2-resumo.json",
+   "sha256_before": "9c90f30ae90a695fa0d0a91395f116b2ff8d12476d66e58e62a17da66cc90441",
+   "size_before": 144678,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:documentos": 840
+   },
+   "serialization": "json indent=2 sort_keys=False ascii=False nl=True",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "d20ca6ff9892d6ced8f48db532aa66be69c73444e8f45f4f088629e1edb10928",
+   "size_after": 143629
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v2-resumo-corrigido.json",
+   "sha256_before": "c5490f13b5f8b375239527e36bf22cbbe6c474d39ecc6915229247bbbf346de4",
+   "size_before": 144809,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:documentos": 840
+   },
+   "serialization": "json indent=2 sort_keys=False ascii=False nl=True",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "f1aa670bc6278eae36bee953637ff7b9e600ec160612153b3ee5d30666f485ab",
+   "size_after": 143760
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v3-resumo.json",
+   "sha256_before": "23b7713b938caafe96a9d4980c32bee14572ab7c14c9ac50b6a0b55de2ebf08a",
+   "size_before": 127542,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:documentos": 1116
+   },
+   "serialization": "json indent=2 sort_keys=False ascii=False nl=True",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "523e9f6c9ff1976a774455b56b456b1f3453b208ca404973d88a15bb49ad14ea",
+   "size_after": 124057
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v3-resumo-corrigido.json",
+   "sha256_before": "98e7d4d636e8baceda15010f5755c8f6a2db9fda64a2e4f6ca91760b03a2b7e6",
+   "size_before": 127673,
+   "rules": [
+    "R1"
+   ],
+   "occurrences": {
+    "R1:documentos": 1116
+   },
+   "serialization": "json indent=2 sort_keys=False ascii=False nl=True",
+   "reason": "The file name of an exhibit of a public filing can be the name of a person (an individual contract); the name is replaced by an opaque stand-in and the address by the folder of the filing, so that no public copy names anyone. Accessions, counts and joins are unchanged.",
+   "sha256_after": "4d10eec7e4ddbeb1860769794c08eecc029b4d95ecada08761b42fafaac12541",
+   "size_after": 124188
+  },
+  {
+   "path": "data/frozen/recall-local-v2.json",
+   "sha256_before": "7dbe9b6169913537d02039ee63429cfb2f6fde1b22fdc27442785b922128b72c",
+   "size_before": 23171,
+   "rules": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "occurrences": {
+    "R1:id": 24,
+    "R2:url": 24,
+    "R3:frase": 24
+   },
+   "serialization": "json indent=2 sort_keys=False ascii=False nl=True",
+   "reason": "Literal sentences of company filings about access to source code are dropped, with no hash and no length of them; cells, counts and the result of the recall check are unchanged. The file names and addresses follow R1 and R2.",
+   "sha256_after": "44f629d866283e2b372f90eee5f3bb0e8325d63fa10ed68cff2abbc033565937",
+   "size_after": 18289
+  },
+  {
+   "path": "scripts/provenance_chain.py",
+   "sha256_before": "94f194e8cf0990f5c6e874c3b03db20379699a65c214ad39fc9028657ebe2369",
+   "size_before": 16252,
+   "rules": [
+    "R4"
+   ],
+   "fields": [
+    "comments",
+    "docstrings",
+    "example literals"
+   ],
+   "code_fingerprint_sha256": "9cd234ce7f9f89383f82ce46d56807ee2b8048b8e496a1c028da3622d2f757dc",
+   "reason": "Comments, docstrings and example literals of the working copy are rewritten for publication, and the code is the same (equal normalised syntax tree).",
+   "sha256_after": "15a8de92d57ddbaade0bc939fd9e64451232d1cc15df34aadc41885ade6603cb",
+   "size_after": 16282
+  },
+  {
+   "path": "scripts/verify_chain.py",
+   "sha256_before": "18ec838d04d5998006a1eacbcf63fb884b4e769ca5f550562561673ec7179b2d",
+   "size_before": 1438,
+   "rules": [
+    "R6"
+   ],
+   "fields": [
+    "whole file"
+   ],
+   "public_is_replacement": true,
+   "reason": "The sealed script of this name needs every sealed file on disk and is withheld. The file at this path is a public replacement that delegates to verify_sealed_chain.py; it is not the sealed script, and the sealed hash of the leaf is affirmed by the manifest.",
+   "sha256_after": "5d0d96278eb2cd791ad84d3475ad62088d91b577915117c60342f8d44b3f8735",
+   "size_after": 1873
+  },
+  {
+   "path": "runs/20261222T074926Z/manifest.json",
+   "sha256_before": "0016802b7ff5b0ff5ead1a73aab5ccfe5992008f3f1a77e8d0423f479e3f1628",
+   "size_before": 15710,
+   "rules": [
+    "R5"
+   ],
+   "fields": [
+    "contexto_informativo"
+   ],
+   "reason": "The manifest is the roof of the chain and never a leaf: its platform and interpreter strings are generalised and its ROOT and chain head are untouched.",
+   "sha256_after": "54f06ea6ac275b89fb6a74ace2094be0b6fe10181678812419194f2fd7db9a65",
+   "size_after": 15682
+  }
+ ]
+}

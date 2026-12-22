@@ -1,0 +1,211 @@
+{
+ "_about": "Transcribed frozen evidence (class 'transcribed'): three measurements made after the sealed run's inputs were frozen. They are written here in English with the logs' SHA-256; the logs are withheld and their SHA-256 is affirmed.",
+ "evidence_logs": [
+  {
+   "id": "recall_probe",
+   "sha256": "bd22f2a29a172ffedb723251e67861af909915ee4ca851056a69ae63ecfe3d4a",
+   "date": "2026-09-02",
+   "what": "Local recall probe of two candidate grammars against the preregistered referent",
+   "held": "withheld; hash affirmed"
+  },
+  {
+   "id": "development_footage",
+   "sha256": "6b3dd3de1ad25e7a106494bf1c0cbf2b4fde98cebaaf58dd0a0255df42365d55",
+   "date": "2026-09-02",
+   "what": "Counts of four footage phrases in the archive search",
+   "held": "withheld; hash affirmed"
+  },
+  {
+   "id": "litigation_by_cell",
+   "sha256": "3fa8b4b44b5153d18a8a14f0e4e19810f8f1035c1d7502809970499e8750675b",
+   "date": "2026-09-02",
+   "what": "Lexical litigation marker inside the matched sentences of the queue, by cell; this hash is also recorded inside the sealed results file",
+   "held": "withheld; hash affirmed"
+  }
+ ],
+ "prerelease_recall_probe": {
+  "referent_accession": "0001628280-22-028716",
+  "referent_cik": "0000946581",
+  "probe_control_present": [
+   "network intrusion",
+   "early development footage",
+   "the source code and game assets for our software",
+   "illegally accessed and downloaded confidential information"
+  ],
+  "probe_control_absent": [
+   "our source code was leaked",
+   "unreleased game was published",
+   "pre-release content was stolen"
+  ],
+  "probe_control_result": "OK",
+  "candidate_grammars": {
+   "pre-release vocabulary (pre-release and unreleased crossed with six nuclei, plus game assets)": {
+    "cells": 715,
+    "cells_matching_referent": 0
+   },
+   "the same plus umbrella objects of the regulatory genre": {
+    "cells": 990,
+    "cells_matching_referent": 1,
+    "matching_cells": [
+     "downloaded confidential information"
+    ]
+   }
+  }
+ },
+ "forbidden_modifier_measurement": [
+  {
+   "query": "development footage",
+   "raw": 69,
+   "in_window": 64,
+   "sic_7372": 8,
+   "organizations_by_cik": 1,
+   "contains_referent": true
+  },
+  {
+   "query": "early development footage",
+   "raw": 9,
+   "in_window": 7,
+   "sic_7372": 7,
+   "organizations_by_cik": 1,
+   "contains_referent": true
+  },
+  {
+   "query": "pre-release footage",
+   "raw": 0,
+   "in_window": 0,
+   "sic_7372": 0,
+   "organizations_by_cik": 0,
+   "contains_referent": false
+  },
+  {
+   "query": "unreleased footage",
+   "raw": 1,
+   "in_window": 1,
+   "sic_7372": 0,
+   "organizations_by_cik": 0,
+   "contains_referent": false
+  }
+ ],
+ "litigation_by_cell": {
+  "queue_filings": 1122,
+  "queue_organizations": 271,
+  "proxy": "lexical litigation marker inside the matched sentence; a declared proxy, not a criterion; undercounts because the screening keeps the sentence and not its paragraph",
+  "top_cells": [
+   {
+    "cell": "misappropriated trade secrets",
+    "sentences": 272,
+    "with_litigation": 183
+   },
+   {
+    "cell": "had access to confidential information",
+    "sentences": 192,
+    "with_litigation": 4
+   },
+   {
+    "cell": "obtained confidential information",
+    "sentences": 160,
+    "with_litigation": 0
+   },
+   {
+    "cell": "confidential information has been disclosed",
+    "sentences": 88,
+    "with_litigation": 0
+   },
+   {
+    "cell": "intellectual property has been obtained",
+    "sentences": 71,
+    "with_litigation": 0
+   },
+   {
+    "cell": "confidential information was disclosed",
+    "sentences": 46,
+    "with_litigation": 12
+   },
+   {
+    "cell": "misappropriated confidential information",
+    "sentences": 45,
+    "with_litigation": 17
+   },
+   {
+    "cell": "had access to trade secrets",
+    "sentences": 37,
+    "with_litigation": 1
+   },
+   {
+    "cell": "misappropriated intellectual property",
+    "sentences": 36,
+    "with_litigation": 31
+   },
+   {
+    "cell": "trade secrets have been disclosed",
+    "sentences": 34,
+    "with_litigation": 0
+   },
+   {
+    "cell": "obtained proprietary information",
+    "sentences": 34,
+    "with_litigation": 0
+   },
+   {
+    "cell": "published trade secrets",
+    "sentences": 34,
+    "with_litigation": 0
+   },
+   {
+    "cell": "obtained. trade secrets",
+    "sentences": 32,
+    "with_litigation": 0
+   },
+   {
+    "cell": "obtained intellectual property",
+    "sentences": 30,
+    "with_litigation": 0
+   },
+   {
+    "cell": "intellectual property was released",
+    "sentences": 26,
+    "with_litigation": 0
+   },
+   {
+    "cell": "obtained trade secrets",
+    "sentences": 24,
+    "with_litigation": 0
+   },
+   {
+    "cell": "intellectual property has been disclosed",
+    "sentences": 24,
+    "with_litigation": 0
+   },
+   {
+    "cell": "managed to access certain of our source code",
+    "sentences": 24,
+    "with_litigation": 0
+   },
+   {
+    "cell": "had access to proprietary information",
+    "sentences": 23,
+    "with_litigation": 0
+   },
+   {
+    "cell": "proprietary information has been disclosed",
+    "sentences": 22,
+    "with_litigation": 0
+   }
+  ],
+  "group_misappropriat": {
+   "cells": 7,
+   "sentences": 364,
+   "with_litigation": 238
+  },
+  "group_other": {
+   "cells": 43,
+   "sentences": 1021,
+   "with_litigation": 32
+  },
+  "referent_cell": {
+   "cell": "downloaded confidential information",
+   "sentences": 10,
+   "with_litigation": 0
+  }
+ }
+}

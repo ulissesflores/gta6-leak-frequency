@@ -1,0 +1,25 @@
+{
+  "_nota": "Triagem, nunca inclusão. OCORRIDO e DUVIDOSO vão para adjudicação humana contra os DOIS critérios da §3; HIPOTETICO é fator de risco.",
+  "candidatos": 2141,
+  "por_classe": {
+    "OCORRIDO": 719,
+    "DUVIDOSO": 403,
+    "HIPOTETICO": 1019,
+    "SEM_FRASE": 0
+  },
+  "marcadores_de_hipotetico": [
+    "if ",
+    "if,",
+    "could ",
+    "may ",
+    "might ",
+    "would ",
+    "risk that",
+    "were to",
+    "in the event",
+    "should we",
+    "potential",
+    "any unauthorized"
+  ],
+  "para_adjudicacao_humana": 1122
+}

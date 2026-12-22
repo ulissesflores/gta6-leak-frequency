@@ -1,0 +1,40 @@
+{
+ "source": "data/frozen/triagem-edgar-uniao.jsonl",
+ "source_sha256": "fabdd07448f772b112246e5cd3bc2346b020fbd9a8038720ec6ff17f537a2241",
+ "source_shipped": false,
+ "reason": "verbatim sentences from public filings can name private individuals",
+ "generator": "tools/extract_screening_index.py",
+ "filings": 2141,
+ "kept_sentences": 1385,
+ "by_class": {
+  "DUVIDOSO": 403,
+  "HIPOTETICO": 1019,
+  "OCORRIDO": 719
+ },
+ "document_names": "not published: the id keeps the accession and an opaque stand-in of the file name; the url points to the folder of the filing (docs/adr/0007)",
+ "release_cell": "released our source code",
+ "release_sentence_fields": {
+  "id": "public filing id, as in the index",
+  "entity": "registrant name as shown by the archive",
+  "form": "form type of the filing",
+  "file_date": "filing date (ISO 8601)",
+  "class": "lexical class given by the screening, unchanged",
+  "polarity": "negated or not_negated, by the lexical rule below; it annotates the sentence and does not change the class",
+  "sentence": "the sentence as filed"
+ },
+ "polarity_rule": "\\b(never|not|no|neither|nor|without|cannot)\\b|n't",
+ "fields": {
+  "id": "filing identifier: accession number, a colon and an opaque stand-in for the archive file name (doc- plus ten hex digits of the SHA-256 of the name; the name is not published)",
+  "cik": "registrant identifier assigned by the regulator (the organization)",
+  "entity": "registrant name as shown by the archive",
+  "form": "form type of the filing",
+  "file_date": "filing date (ISO 8601)",
+  "sic": "four-digit industry code of the registrant",
+  "url": "address of the folder of the filing in the public archive (not of a file in it)",
+  "doc_sha256": "SHA-256 of the filing text as retrieved",
+  "class": "LEXICAL class of the matched sentences by mood: OCORRIDO (past or present tense), DUVIDOSO (doubtful) or HIPOTETICO (hypothetical). A match of the filter is not an incident (docs/adr/0002); in particular a negated sentence can be classed OCORRIDO",
+  "strategies": "search queries that retrieved the filing",
+  "hypothetical_sentences": "number of sentences classed as hypothetical and not kept",
+  "cells": "number of kept sentences per matched cell (query target)"
+ }
+}

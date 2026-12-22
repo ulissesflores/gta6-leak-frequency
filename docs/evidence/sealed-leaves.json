@@ -1,0 +1,568 @@
+{
+ "_about": "Register of every leaf of the sealed hash chain (run manifest in runs/). Each leaf has one of three statuses. 'shipped': the file is in this package, byte for byte, and its hash must equal the leaf. 'redacted': the package ships a public copy made by a fixed rule (docs/evidence/redaction-register.json, docs/adr/0007); 'sha256' is the sealed hash, affirmed by the manifest and not verifiable here, and 'public_sha256' is the hash of the copy, verified here. 'withheld': the file is not in this package; the sealed hash comes from the manifest and is affirmed, not verified. Moving a file from withheld to shipped needs only the file and a status change.",
+ "run_id": "20261222T074926Z",
+ "leaves": [
+  {
+   "path": "env.json",
+   "stage": "environment",
+   "sha256": "2430d62308dfc168ff4c6a331749485330669f04eef803c71d4d7153bced26d6",
+   "size": 426,
+   "status": "shipped"
+  },
+  {
+   "path": "scripts/adjudica_serie.py",
+   "stage": "code",
+   "sha256": "2d54a69318fe7842090ce4489fe0f81fea9b707ecad371ea69507edf1183aca3",
+   "size": 20748,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/analise.py",
+   "stage": "code",
+   "sha256": "e412e4822ce3e53b1e6b7851aa813b5a2f5fe701e3c992cd045900d196407563",
+   "size": 8559,
+   "status": "withheld",
+   "category": "not-needed",
+   "reason": "Estimators for the trend analysis of the incidence series, which this version declares absent; no published number depends on it."
+  },
+  {
+   "path": "scripts/build_run.py",
+   "stage": "code",
+   "sha256": "59eec76fb8dae14e162c2adf4d1917ebb6fda3f8607e02b28c016859dac2137c",
+   "size": 4607,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/coleta_serie.py",
+   "stage": "code",
+   "sha256": "8dded0808eda94fc7e2c3ffab4f0eae41d881fb1e981ff00fdca0844d443f724",
+   "size": 13093,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/coleta_serie_v2.py",
+   "stage": "code",
+   "sha256": "70a51ac5f94a8b6fe261668454fef60a9dc26b1db94432253f467a4442fcc5b9",
+   "size": 9319,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/corrige_resumos.py",
+   "stage": "code",
+   "sha256": "f39503ce62c6267d557ac6ee324432227a85d90e7db6333ffd331aed82b71269",
+   "size": 6231,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/fix_docx_tables.py",
+   "stage": "code",
+   "sha256": "94be5646662f906f90f792245a589242ff72100d366239901a658e472a193ca5",
+   "size": 33162,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/make_export.py",
+   "stage": "code",
+   "sha256": "a901437e7145b12cedb8b6d77a43b40491835f99213fabee49428fbe9b36214a",
+   "size": 8052,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/make_figures.py",
+   "stage": "code",
+   "sha256": "8850848e7f88e10f084f45e115e346d2f382fff01a5bac3df13e0fcfb63ed514",
+   "size": 8899,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/make_run.py",
+   "stage": "code",
+   "sha256": "1fa6a5bda5bb86f48d5a082463b15bf2194071beddfafd33dbd5c8919db045bb",
+   "size": 28063,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/make_tables.py",
+   "stage": "code",
+   "sha256": "fef372418727b5c514ee2808ab53e7968c56a47b70e3395599fc260c714ccc14",
+   "size": 7453,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/medir_cobertura_edgar.py",
+   "stage": "code",
+   "sha256": "532cde13c05a0688c411674094379d357696710a81f094514c07cf1217ed0eb2",
+   "size": 4950,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/metadata_resumo.py",
+   "stage": "code",
+   "sha256": "98230f5d03d956bf07d33b67cd7d851015fbd9742d5f2f0166d34e07c7127fa8",
+   "size": 3018,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/prepara_adjudicacao.py",
+   "stage": "code",
+   "sha256": "eade2bda8737533479cfcdb29ee48dbd8c06ddff3cf342b858728c5cef6a7a5e",
+   "size": 4266,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/provenance_chain.py",
+   "stage": "code",
+   "sha256": "94f194e8cf0990f5c6e874c3b03db20379699a65c214ad39fc9028657ebe2369",
+   "size": 16252,
+   "status": "redacted",
+   "public_sha256": "15a8de92d57ddbaade0bc939fd9e64451232d1cc15df34aadc41885ade6603cb",
+   "public_size": 16282,
+   "redaction": "R4"
+  },
+  {
+   "path": "scripts/recall_local_v2.py",
+   "stage": "code",
+   "sha256": "dfc65163fdaa1c0559aa4f06e227f36bcdd3502df187828650ddada25f6da1bf",
+   "size": 8210,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/recontagem_liberacao_por_rodada.py",
+   "stage": "code",
+   "sha256": "611698e7bebf9145ee370ed71202c7ecd98c5cbe6462eaa5467f2124581b5626",
+   "size": 5573,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "scripts/retirar_um_criterio.py",
+   "stage": "code",
+   "sha256": "85824b3219f6efb593e9dd716a0d447e3de8f63fdf5ea90783fb0c54664df83f",
+   "size": 1801,
+   "status": "withheld",
+   "category": "not-needed",
+   "reason": "Reads the audit probe, which is withheld; the leave-one-out table is re-derived in recompute_results.py."
+  },
+  {
+   "path": "scripts/uniao_candidatos.py",
+   "stage": "code",
+   "sha256": "1060faec729c1551e6d3e3088b65d5637a7e4ad6d78d484c880ff8ba3e1f98a0",
+   "size": 2462,
+   "status": "shipped"
+  },
+  {
+   "path": "scripts/verify_chain.py",
+   "stage": "code",
+   "sha256": "18ec838d04d5998006a1eacbcf63fb884b4e769ca5f550562561673ec7179b2d",
+   "size": 1438,
+   "status": "redacted",
+   "public_sha256": "5d0d96278eb2cd791ad84d3475ad62088d91b577915117c60342f8d44b3f8735",
+   "public_size": 1873,
+   "redaction": "R6"
+  },
+  {
+   "path": "scripts/verify_figures.py",
+   "stage": "code",
+   "sha256": "27c67acab131a0bbe0e6a5aae8fa2d7a72d507e4230015cec1ae34082ca37638",
+   "size": 12567,
+   "status": "withheld",
+   "category": "not-needed",
+   "reason": "Needs the article text and the sealed results file, which are not shipped."
+  },
+  {
+   "path": "configs/estrategia-v2.json",
+   "stage": "config",
+   "sha256": "41d95336156eae2087cc7c97311712efba42d8f40719319e9a552aab20bb60d2",
+   "size": 4069,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "configs/estrategia-v3.json",
+   "stage": "config",
+   "sha256": "4876cc7a80024ade4d29cceb54136081c9206e445a74db17a2f63cf1c1e3e80e",
+   "size": 6522,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "configs/serie.json",
+   "stage": "config",
+   "sha256": "8c0c96c36b916ff4f6e1a79a592d3df4e61daf1580ddf2a3bc961bd33de811e4",
+   "size": 7336,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "configs/stages.json",
+   "stage": "config",
+   "sha256": "73a1f093a40ce2b701624d6987c98ca247223053b633998d9bf3329c866b47c6",
+   "size": 4631,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "data/PREREGISTRATION.md",
+   "stage": "prereg",
+   "sha256": "cff9233392ceabe692aaa7ab31e3eb20ed8a2924d1a7f7d34784983458cf9967",
+   "size": 57356,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed. The hash of the file and of the bytes before each of its six dated amendments are in docs/evidence/preregistration.json."
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-resumo.json",
+   "stage": "data",
+   "sha256": "10b2e429f54dae4e2efc3dbd95b6f3a9b974754fa1b06987ad8177f83bcbaac9",
+   "size": 3608,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-uniao.jsonl",
+   "stage": "data",
+   "sha256": "384d1a83fde64b706ac012281210307b35262f8ac75dd5ed06dad450ebb3927f",
+   "size": 727807,
+   "status": "redacted",
+   "public_sha256": "c68fa1478be4fba66052c19fda3becee215dfbd47a0e0d23a5221d8c98161d05",
+   "public_size": 716677,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v1b-resumo-corrigido.json",
+   "stage": "data",
+   "sha256": "59fb41e4891902c1383be4be7814dc54e0a09cf98404e4391b7b90eb881c2853",
+   "size": 3719,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v1b-resumo.json",
+   "stage": "data",
+   "sha256": "10b2e429f54dae4e2efc3dbd95b6f3a9b974754fa1b06987ad8177f83bcbaac9",
+   "size": 3608,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v1b.jsonl",
+   "stage": "data",
+   "sha256": "9700f6fc6e32e1d95b896396f3beb9b8b51ac17506eb3cd74d25d0ee108016b5",
+   "size": 98565,
+   "status": "redacted",
+   "public_sha256": "bcb66bb0469003c7a507335b09b764e107a3f612a7b45c66d01a08700b654434",
+   "public_size": 95791,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v2-resumo-corrigido.json",
+   "stage": "data",
+   "sha256": "c5490f13b5f8b375239527e36bf22cbbe6c474d39ecc6915229247bbbf346de4",
+   "size": 144809,
+   "status": "redacted",
+   "public_sha256": "f1aa670bc6278eae36bee953637ff7b9e600ec160612153b3ee5d30666f485ab",
+   "public_size": 143760,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v2-resumo.json",
+   "stage": "data",
+   "sha256": "9c90f30ae90a695fa0d0a91395f116b2ff8d12476d66e58e62a17da66cc90441",
+   "size": 144678,
+   "status": "redacted",
+   "public_sha256": "d20ca6ff9892d6ced8f48db532aa66be69c73444e8f45f4f088629e1edb10928",
+   "public_size": 143629,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v2.jsonl",
+   "stage": "data",
+   "sha256": "350b7b8d5566b9e5def402faa014172d28be72a220004d17274a35a1eb2abedb",
+   "size": 273851,
+   "status": "redacted",
+   "public_sha256": "550718298f6231a941b72da2f3956031f0b5686c72d9367ad750b366538da81c",
+   "public_size": 271809,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v3-resumo-corrigido.json",
+   "stage": "data",
+   "sha256": "98e7d4d636e8baceda15010f5755c8f6a2db9fda64a2e4f6ca91760b03a2b7e6",
+   "size": 127673,
+   "status": "redacted",
+   "public_sha256": "4d10eec7e4ddbeb1860769794c08eecc029b4d95ecada08761b42fafaac12541",
+   "public_size": 124188,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v3-resumo.json",
+   "stage": "data",
+   "sha256": "23b7713b938caafe96a9d4980c32bee14572ab7c14c9ac50b6a0b55de2ebf08a",
+   "size": 127542,
+   "status": "redacted",
+   "public_sha256": "523e9f6c9ff1976a774455b56b456b1f3453b208ca404973d88a15bb49ad14ea",
+   "public_size": 124057,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar-v3.jsonl",
+   "stage": "data",
+   "sha256": "62a3a21ffec37b2a6d013e50645499fee5424460838c99f6ed5d47ecca4ae9b5",
+   "size": 363830,
+   "status": "redacted",
+   "public_sha256": "46eede5a07cee15ece5dc0c82a60bbd630b4c0f0ca8563d77e8221bbf71c1889",
+   "public_size": 357148,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/candidatos-edgar.jsonl",
+   "stage": "data",
+   "sha256": "9700f6fc6e32e1d95b896396f3beb9b8b51ac17506eb3cd74d25d0ee108016b5",
+   "size": 98565,
+   "status": "redacted",
+   "public_sha256": "bcb66bb0469003c7a507335b09b764e107a3f612a7b45c66d01a08700b654434",
+   "public_size": 95791,
+   "redaction": "R1"
+  },
+  {
+   "path": "data/frozen/edgar-cobertura-anual.json",
+   "stage": "data",
+   "sha256": "840d77fc6e378325dfa7dc7aa742f94b2609b73cb364b315d340793c21a53be7",
+   "size": 5493,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/recall-local-v2.json",
+   "stage": "data",
+   "sha256": "7dbe9b6169913537d02039ee63429cfb2f6fde1b22fdc27442785b922128b72c",
+   "size": 23171,
+   "status": "redacted",
+   "public_sha256": "44f629d866283e2b372f90eee5f3bb0e8325d63fa10ed68cff2abbc033565937",
+   "public_size": 18289,
+   "redaction": "R1+R2+R3"
+  },
+  {
+   "path": "data/frozen/triagem-edgar-resumo.json",
+   "stage": "data",
+   "sha256": "00b24ea04fd7579bb50c70ad7ff87a6b2d2beee73b4bf7456e8c2a39a45e3403",
+   "size": 536,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/triagem-edgar-uniao-prev3-20260902-resumo.json",
+   "stage": "data",
+   "sha256": "d288dd07b40b8c5f1f05772ee546016e5010023a4087f51ae61d6679c32dc03e",
+   "size": 541,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/triagem-edgar-uniao-prev3-20260902.jsonl",
+   "stage": "data",
+   "sha256": "b7ab7ae870aacfc76fca5506a2841608f4e519da97d47a3758f459337ebab529",
+   "size": 657270,
+   "status": "withheld",
+   "category": "privacy-persons",
+   "reason": "Holds verbatim sentences from public filings that can name private individuals as parties to litigation; the package ships a sentence-free index derived from it (data/derived/)."
+  },
+  {
+   "path": "data/frozen/triagem-edgar-uniao-resumo.json",
+   "stage": "data",
+   "sha256": "0f434770be98ee7abc17d75aeef28c581aeb406bb2904c63d6ac25bc6e0a94b9",
+   "size": 545,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/triagem-edgar-uniao.jsonl",
+   "stage": "data",
+   "sha256": "fabdd07448f772b112246e5cd3bc2346b020fbd9a8038720ec6ff17f537a2241",
+   "size": 1971510,
+   "status": "withheld",
+   "category": "privacy-persons",
+   "reason": "Holds verbatim sentences from public filings that can name private individuals as parties to litigation; the package ships a sentence-free index derived from it (data/derived/)."
+  },
+  {
+   "path": "data/frozen/triagem-edgar-v2-resumo.json",
+   "stage": "data",
+   "sha256": "1b5325a7e9937941099832111eb20ee88eb37aa259a4fa7688d207ed1f96b6d9",
+   "size": 532,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/triagem-edgar-v2.jsonl",
+   "stage": "data",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "size": 0,
+   "status": "shipped"
+  },
+  {
+   "path": "data/frozen/triagem-edgar.jsonl",
+   "stage": "data",
+   "sha256": "61d79e7ec2853d491463f5b86fe9945a9e8ec737d1d7fa85b42d3a8afb4f1ddb",
+   "size": 173720,
+   "status": "withheld",
+   "category": "privacy-persons",
+   "reason": "Holds verbatim sentences from public filings that can name private individuals as parties to litigation; the package ships a sentence-free index derived from it (data/derived/)."
+  },
+  {
+   "path": "output/results.json",
+   "stage": "results",
+   "sha256": "c043ee4cb09965038121f795030060b93a5f90d30eabaf176f8c6a725404ccc8",
+   "size": 21260,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "output/figures/fig1_cobertura_anual.en.png",
+   "stage": "figures",
+   "sha256": "2d098870df93323c71582484c01279c70ed2139189b9deb2afbeccb65a355f65",
+   "size": 65319,
+   "status": "shipped"
+  },
+  {
+   "path": "output/figures/fig1_cobertura_anual.en.svg",
+   "stage": "figures",
+   "sha256": "d0dfed1a0b7b3b79120b8fc7818ed421f357811b5bbe820870b1ca181be0be43",
+   "size": 43901,
+   "status": "shipped"
+  },
+  {
+   "path": "output/figures/fig1_cobertura_anual.pt-br.png",
+   "stage": "figures",
+   "sha256": "758ca3dd4a8d5b2cf51503aa2b290ec156d3d62fb4429b8022e7f2dac5b8d290",
+   "size": 68976,
+   "status": "shipped"
+  },
+  {
+   "path": "output/figures/fig1_cobertura_anual.pt-br.svg",
+   "stage": "figures",
+   "sha256": "e800347e4700ab6a339a4d701d5cd4adc9c11e4a694d09057f570e7eb43840b9",
+   "size": 44332,
+   "status": "shipped"
+  },
+  {
+   "path": "output/figures/fig2_assimetria_de_liberacao.en.png",
+   "stage": "figures",
+   "sha256": "19b573414ec9fa04b6b688c73b5b87970d25b7ad3e79d7df71f59a4539023653",
+   "size": 58152,
+   "status": "shipped"
+  },
+  {
+   "path": "output/figures/fig2_assimetria_de_liberacao.en.svg",
+   "stage": "figures",
+   "sha256": "9caeebddd5aca530d0fd04720c64d32930e7d1140a2b6f3c83f25063396b8ae0",
+   "size": 35857,
+   "status": "shipped"
+  },
+  {
+   "path": "output/figures/fig2_assimetria_de_liberacao.pt-br.png",
+   "stage": "figures",
+   "sha256": "786a1fa0eaf6c9d9c8ff8201c40946384e843514c839a9a85abc68d72349834e",
+   "size": 67310,
+   "status": "shipped"
+  },
+  {
+   "path": "output/figures/fig2_assimetria_de_liberacao.pt-br.svg",
+   "stage": "figures",
+   "sha256": "f465718c208421b4d7fbf8976b94720a43785f0bf39880384c96d038029ad62c",
+   "size": 39317,
+   "status": "shipped"
+  },
+  {
+   "path": "output/tables/tab1_casamentos.en.md",
+   "stage": "tables",
+   "sha256": "c32f6586ca3919d04b9a150a2f63d1545cc4328acde3674c136ccf45551397f6",
+   "size": 1025,
+   "status": "shipped"
+  },
+  {
+   "path": "output/tables/tab1_casamentos.pt-br.md",
+   "stage": "tables",
+   "sha256": "9a99ec85c31433fb40909948fcd43c577ed839632f14597d4f22d4eda07d2226",
+   "size": 1067,
+   "status": "shipped"
+  },
+  {
+   "path": "output/tables/tab2_busca_por_rodada.en.md",
+   "stage": "tables",
+   "sha256": "e75f66665d8136479f4f8eff14eb67655b31cf80484dfd7f61d930f96f1a7bff",
+   "size": 1172,
+   "status": "shipped"
+  },
+  {
+   "path": "output/tables/tab2_busca_por_rodada.pt-br.md",
+   "stage": "tables",
+   "sha256": "9384673f997f0923c6c9be95b85253b224229fd962625d7ed6e27b0b9f9e70e8",
+   "size": 1195,
+   "status": "withheld",
+   "category": "working-material",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The file is working material and is not published."
+  },
+  {
+   "path": "docs/paper/paper-final-en.docx",
+   "stage": "paper",
+   "sha256": "8d6f8490072bd295b6e0a9a60fa4c0ae4bb40c2360a0c2111e38a3e0dd44af2c",
+   "size": 90554,
+   "status": "withheld",
+   "category": "not-before-doi",
+   "reason": "The article PDF and DOCX are published only with the DOI."
+  },
+  {
+   "path": "docs/paper/paper-final-en.pdf",
+   "stage": "paper",
+   "sha256": "985e2825112ea5c0cfc78c233e4413cd1f114912033f412fee1cee901ef42635",
+   "size": 540390,
+   "status": "withheld",
+   "category": "not-before-doi",
+   "reason": "The article PDF and DOCX are published only with the DOI."
+  },
+  {
+   "path": "docs/paper/paper-final.docx",
+   "stage": "paper",
+   "sha256": "6be01b8c89950ef74a44be66deae67fbac50586df771490d2a24363a588ba6a6",
+   "size": 93037,
+   "status": "withheld",
+   "category": "not-before-doi",
+   "reason": "The article PDF and DOCX are published only with the DOI."
+  },
+  {
+   "path": "docs/paper/paper-final.pdf",
+   "stage": "paper",
+   "sha256": "f472ed04312699f899bd1632e4c7ddbc3b0d23b2072c43b8dd9371cb5c30513f",
+   "size": 593040,
+   "status": "withheld",
+   "category": "not-before-doi",
+   "reason": "The article PDF and DOCX are published only with the DOI."
+  }
+ ]
+}

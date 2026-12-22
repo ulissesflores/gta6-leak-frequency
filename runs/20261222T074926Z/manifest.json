@@ -1,0 +1,434 @@
+{
+  "run_id": "20261222T074926Z",
+  "notes": "Final export of both editions.",
+  "contexto_informativo": {
+    "platform": "macOS",
+    "python": "Python 3"
+  },
+  "provenance": {
+    "hash_alg": "sha256",
+    "domain_separation": {
+      "leaf": "0x00",
+      "node": "0x01",
+      "link": "0x02"
+    },
+    "stage_order": [
+      "environment",
+      "code",
+      "config",
+      "prereg",
+      "data",
+      "results",
+      "figures",
+      "tables",
+      "paper"
+    ],
+    "stages": [
+      {
+        "name": "environment",
+        "kind": "file",
+        "nfiles": 1,
+        "hash": "2430d62308dfc168ff4c6a331749485330669f04eef803c71d4d7153bced26d6",
+        "leaves": [
+          {
+            "path": "env.json",
+            "sha256": "2430d62308dfc168ff4c6a331749485330669f04eef803c71d4d7153bced26d6",
+            "size": 426
+          }
+        ]
+      },
+      {
+        "name": "code",
+        "kind": "tree",
+        "nfiles": 21,
+        "hash": "92703a6900493bf243ccf53c22b2d3c134959d799ced34ab0496f7a605fdf8c7",
+        "leaves": [
+          {
+            "path": "scripts/adjudica_serie.py",
+            "sha256": "2d54a69318fe7842090ce4489fe0f81fea9b707ecad371ea69507edf1183aca3",
+            "size": 20748
+          },
+          {
+            "path": "scripts/analise.py",
+            "sha256": "e412e4822ce3e53b1e6b7851aa813b5a2f5fe701e3c992cd045900d196407563",
+            "size": 8559
+          },
+          {
+            "path": "scripts/build_run.py",
+            "sha256": "59eec76fb8dae14e162c2adf4d1917ebb6fda3f8607e02b28c016859dac2137c",
+            "size": 4607
+          },
+          {
+            "path": "scripts/coleta_serie.py",
+            "sha256": "8dded0808eda94fc7e2c3ffab4f0eae41d881fb1e981ff00fdca0844d443f724",
+            "size": 13093
+          },
+          {
+            "path": "scripts/coleta_serie_v2.py",
+            "sha256": "70a51ac5f94a8b6fe261668454fef60a9dc26b1db94432253f467a4442fcc5b9",
+            "size": 9319
+          },
+          {
+            "path": "scripts/corrige_resumos.py",
+            "sha256": "f39503ce62c6267d557ac6ee324432227a85d90e7db6333ffd331aed82b71269",
+            "size": 6231
+          },
+          {
+            "path": "scripts/fix_docx_tables.py",
+            "sha256": "94be5646662f906f90f792245a589242ff72100d366239901a658e472a193ca5",
+            "size": 33162
+          },
+          {
+            "path": "scripts/make_export.py",
+            "sha256": "a901437e7145b12cedb8b6d77a43b40491835f99213fabee49428fbe9b36214a",
+            "size": 8052
+          },
+          {
+            "path": "scripts/make_figures.py",
+            "sha256": "8850848e7f88e10f084f45e115e346d2f382fff01a5bac3df13e0fcfb63ed514",
+            "size": 8899
+          },
+          {
+            "path": "scripts/make_run.py",
+            "sha256": "1fa6a5bda5bb86f48d5a082463b15bf2194071beddfafd33dbd5c8919db045bb",
+            "size": 28063
+          },
+          {
+            "path": "scripts/make_tables.py",
+            "sha256": "fef372418727b5c514ee2808ab53e7968c56a47b70e3395599fc260c714ccc14",
+            "size": 7453
+          },
+          {
+            "path": "scripts/medir_cobertura_edgar.py",
+            "sha256": "532cde13c05a0688c411674094379d357696710a81f094514c07cf1217ed0eb2",
+            "size": 4950
+          },
+          {
+            "path": "scripts/metadata_resumo.py",
+            "sha256": "98230f5d03d956bf07d33b67cd7d851015fbd9742d5f2f0166d34e07c7127fa8",
+            "size": 3018
+          },
+          {
+            "path": "scripts/prepara_adjudicacao.py",
+            "sha256": "eade2bda8737533479cfcdb29ee48dbd8c06ddff3cf342b858728c5cef6a7a5e",
+            "size": 4266
+          },
+          {
+            "path": "scripts/provenance_chain.py",
+            "sha256": "94f194e8cf0990f5c6e874c3b03db20379699a65c214ad39fc9028657ebe2369",
+            "size": 16252
+          },
+          {
+            "path": "scripts/recall_local_v2.py",
+            "sha256": "dfc65163fdaa1c0559aa4f06e227f36bcdd3502df187828650ddada25f6da1bf",
+            "size": 8210
+          },
+          {
+            "path": "scripts/recontagem_liberacao_por_rodada.py",
+            "sha256": "611698e7bebf9145ee370ed71202c7ecd98c5cbe6462eaa5467f2124581b5626",
+            "size": 5573
+          },
+          {
+            "path": "scripts/retirar_um_criterio.py",
+            "sha256": "85824b3219f6efb593e9dd716a0d447e3de8f63fdf5ea90783fb0c54664df83f",
+            "size": 1801
+          },
+          {
+            "path": "scripts/uniao_candidatos.py",
+            "sha256": "1060faec729c1551e6d3e3088b65d5637a7e4ad6d78d484c880ff8ba3e1f98a0",
+            "size": 2462
+          },
+          {
+            "path": "scripts/verify_chain.py",
+            "sha256": "18ec838d04d5998006a1eacbcf63fb884b4e769ca5f550562561673ec7179b2d",
+            "size": 1438
+          },
+          {
+            "path": "scripts/verify_figures.py",
+            "sha256": "27c67acab131a0bbe0e6a5aae8fa2d7a72d507e4230015cec1ae34082ca37638",
+            "size": 12567
+          }
+        ]
+      },
+      {
+        "name": "config",
+        "kind": "tree",
+        "nfiles": 4,
+        "hash": "57d7878ab754e5c85d4ee495352781dddf4b04877b62b64445d0c4494a9c447d",
+        "leaves": [
+          {
+            "path": "configs/estrategia-v2.json",
+            "sha256": "41d95336156eae2087cc7c97311712efba42d8f40719319e9a552aab20bb60d2",
+            "size": 4069
+          },
+          {
+            "path": "configs/estrategia-v3.json",
+            "sha256": "4876cc7a80024ade4d29cceb54136081c9206e445a74db17a2f63cf1c1e3e80e",
+            "size": 6522
+          },
+          {
+            "path": "configs/serie.json",
+            "sha256": "8c0c96c36b916ff4f6e1a79a592d3df4e61daf1580ddf2a3bc961bd33de811e4",
+            "size": 7336
+          },
+          {
+            "path": "configs/stages.json",
+            "sha256": "73a1f093a40ce2b701624d6987c98ca247223053b633998d9bf3329c866b47c6",
+            "size": 4631
+          }
+        ]
+      },
+      {
+        "name": "prereg",
+        "kind": "tree",
+        "nfiles": 1,
+        "hash": "cacb01a45ea03f1833915cd70e3a236cbe532be27d5a8026f0b9cf474560fb65",
+        "leaves": [
+          {
+            "path": "data/PREREGISTRATION.md",
+            "sha256": "cff9233392ceabe692aaa7ab31e3eb20ed8a2924d1a7f7d34784983458cf9967",
+            "size": 57356
+          }
+        ]
+      },
+      {
+        "name": "data",
+        "kind": "tree",
+        "nfiles": 22,
+        "hash": "cadfce4ea9375097a75d05dad1e0f8e8969752d0c6eac5e8e863416db3d4e213",
+        "leaves": [
+          {
+            "path": "data/frozen/candidatos-edgar-resumo.json",
+            "sha256": "10b2e429f54dae4e2efc3dbd95b6f3a9b974754fa1b06987ad8177f83bcbaac9",
+            "size": 3608
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-uniao.jsonl",
+            "sha256": "384d1a83fde64b706ac012281210307b35262f8ac75dd5ed06dad450ebb3927f",
+            "size": 727807
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v1b-resumo-corrigido.json",
+            "sha256": "59fb41e4891902c1383be4be7814dc54e0a09cf98404e4391b7b90eb881c2853",
+            "size": 3719
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v1b-resumo.json",
+            "sha256": "10b2e429f54dae4e2efc3dbd95b6f3a9b974754fa1b06987ad8177f83bcbaac9",
+            "size": 3608
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v1b.jsonl",
+            "sha256": "9700f6fc6e32e1d95b896396f3beb9b8b51ac17506eb3cd74d25d0ee108016b5",
+            "size": 98565
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v2-resumo-corrigido.json",
+            "sha256": "c5490f13b5f8b375239527e36bf22cbbe6c474d39ecc6915229247bbbf346de4",
+            "size": 144809
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v2-resumo.json",
+            "sha256": "9c90f30ae90a695fa0d0a91395f116b2ff8d12476d66e58e62a17da66cc90441",
+            "size": 144678
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v2.jsonl",
+            "sha256": "350b7b8d5566b9e5def402faa014172d28be72a220004d17274a35a1eb2abedb",
+            "size": 273851
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v3-resumo-corrigido.json",
+            "sha256": "98e7d4d636e8baceda15010f5755c8f6a2db9fda64a2e4f6ca91760b03a2b7e6",
+            "size": 127673
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v3-resumo.json",
+            "sha256": "23b7713b938caafe96a9d4980c32bee14572ab7c14c9ac50b6a0b55de2ebf08a",
+            "size": 127542
+          },
+          {
+            "path": "data/frozen/candidatos-edgar-v3.jsonl",
+            "sha256": "62a3a21ffec37b2a6d013e50645499fee5424460838c99f6ed5d47ecca4ae9b5",
+            "size": 363830
+          },
+          {
+            "path": "data/frozen/candidatos-edgar.jsonl",
+            "sha256": "9700f6fc6e32e1d95b896396f3beb9b8b51ac17506eb3cd74d25d0ee108016b5",
+            "size": 98565
+          },
+          {
+            "path": "data/frozen/edgar-cobertura-anual.json",
+            "sha256": "840d77fc6e378325dfa7dc7aa742f94b2609b73cb364b315d340793c21a53be7",
+            "size": 5493
+          },
+          {
+            "path": "data/frozen/recall-local-v2.json",
+            "sha256": "7dbe9b6169913537d02039ee63429cfb2f6fde1b22fdc27442785b922128b72c",
+            "size": 23171
+          },
+          {
+            "path": "data/frozen/triagem-edgar-resumo.json",
+            "sha256": "00b24ea04fd7579bb50c70ad7ff87a6b2d2beee73b4bf7456e8c2a39a45e3403",
+            "size": 536
+          },
+          {
+            "path": "data/frozen/triagem-edgar-uniao-prev3-20260902-resumo.json",
+            "sha256": "d288dd07b40b8c5f1f05772ee546016e5010023a4087f51ae61d6679c32dc03e",
+            "size": 541
+          },
+          {
+            "path": "data/frozen/triagem-edgar-uniao-prev3-20260902.jsonl",
+            "sha256": "b7ab7ae870aacfc76fca5506a2841608f4e519da97d47a3758f459337ebab529",
+            "size": 657270
+          },
+          {
+            "path": "data/frozen/triagem-edgar-uniao-resumo.json",
+            "sha256": "0f434770be98ee7abc17d75aeef28c581aeb406bb2904c63d6ac25bc6e0a94b9",
+            "size": 545
+          },
+          {
+            "path": "data/frozen/triagem-edgar-uniao.jsonl",
+            "sha256": "fabdd07448f772b112246e5cd3bc2346b020fbd9a8038720ec6ff17f537a2241",
+            "size": 1971510
+          },
+          {
+            "path": "data/frozen/triagem-edgar-v2-resumo.json",
+            "sha256": "1b5325a7e9937941099832111eb20ee88eb37aa259a4fa7688d207ed1f96b6d9",
+            "size": 532
+          },
+          {
+            "path": "data/frozen/triagem-edgar-v2.jsonl",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size": 0
+          },
+          {
+            "path": "data/frozen/triagem-edgar.jsonl",
+            "sha256": "61d79e7ec2853d491463f5b86fe9945a9e8ec737d1d7fa85b42d3a8afb4f1ddb",
+            "size": 173720
+          }
+        ]
+      },
+      {
+        "name": "results",
+        "kind": "tree",
+        "nfiles": 1,
+        "hash": "c8bc1105f7c176a6f447124d285f08afb8f94e9cb038ebeaca75885e97a1abc1",
+        "leaves": [
+          {
+            "path": "output/results.json",
+            "sha256": "c043ee4cb09965038121f795030060b93a5f90d30eabaf176f8c6a725404ccc8",
+            "size": 21260
+          }
+        ]
+      },
+      {
+        "name": "figures",
+        "kind": "tree",
+        "nfiles": 8,
+        "hash": "fb8ce44ced8a31163b20b8a330e40a00b385e871f376abfc8f81f00e798ce6fe",
+        "leaves": [
+          {
+            "path": "output/figures/fig1_cobertura_anual.en.png",
+            "sha256": "2d098870df93323c71582484c01279c70ed2139189b9deb2afbeccb65a355f65",
+            "size": 65319
+          },
+          {
+            "path": "output/figures/fig1_cobertura_anual.en.svg",
+            "sha256": "d0dfed1a0b7b3b79120b8fc7818ed421f357811b5bbe820870b1ca181be0be43",
+            "size": 43901
+          },
+          {
+            "path": "output/figures/fig1_cobertura_anual.pt-br.png",
+            "sha256": "758ca3dd4a8d5b2cf51503aa2b290ec156d3d62fb4429b8022e7f2dac5b8d290",
+            "size": 68976
+          },
+          {
+            "path": "output/figures/fig1_cobertura_anual.pt-br.svg",
+            "sha256": "e800347e4700ab6a339a4d701d5cd4adc9c11e4a694d09057f570e7eb43840b9",
+            "size": 44332
+          },
+          {
+            "path": "output/figures/fig2_assimetria_de_liberacao.en.png",
+            "sha256": "19b573414ec9fa04b6b688c73b5b87970d25b7ad3e79d7df71f59a4539023653",
+            "size": 58152
+          },
+          {
+            "path": "output/figures/fig2_assimetria_de_liberacao.en.svg",
+            "sha256": "9caeebddd5aca530d0fd04720c64d32930e7d1140a2b6f3c83f25063396b8ae0",
+            "size": 35857
+          },
+          {
+            "path": "output/figures/fig2_assimetria_de_liberacao.pt-br.png",
+            "sha256": "786a1fa0eaf6c9d9c8ff8201c40946384e843514c839a9a85abc68d72349834e",
+            "size": 67310
+          },
+          {
+            "path": "output/figures/fig2_assimetria_de_liberacao.pt-br.svg",
+            "sha256": "f465718c208421b4d7fbf8976b94720a43785f0bf39880384c96d038029ad62c",
+            "size": 39317
+          }
+        ]
+      },
+      {
+        "name": "tables",
+        "kind": "tree",
+        "nfiles": 4,
+        "hash": "53b570da3583aabf4a0143523fe55d38c71b12c3c827b1cc288f2933d2c0f856",
+        "leaves": [
+          {
+            "path": "output/tables/tab1_casamentos.en.md",
+            "sha256": "c32f6586ca3919d04b9a150a2f63d1545cc4328acde3674c136ccf45551397f6",
+            "size": 1025
+          },
+          {
+            "path": "output/tables/tab1_casamentos.pt-br.md",
+            "sha256": "9a99ec85c31433fb40909948fcd43c577ed839632f14597d4f22d4eda07d2226",
+            "size": 1067
+          },
+          {
+            "path": "output/tables/tab2_busca_por_rodada.en.md",
+            "sha256": "e75f66665d8136479f4f8eff14eb67655b31cf80484dfd7f61d930f96f1a7bff",
+            "size": 1172
+          },
+          {
+            "path": "output/tables/tab2_busca_por_rodada.pt-br.md",
+            "sha256": "9384673f997f0923c6c9be95b85253b224229fd962625d7ed6e27b0b9f9e70e8",
+            "size": 1195
+          }
+        ]
+      },
+      {
+        "name": "paper",
+        "kind": "tree",
+        "nfiles": 4,
+        "hash": "940390088bc950c8f1c1685aa58a26846821d797cb639113239a91f812a8094b",
+        "leaves": [
+          {
+            "path": "docs/paper/paper-final-en.docx",
+            "sha256": "8d6f8490072bd295b6e0a9a60fa4c0ae4bb40c2360a0c2111e38a3e0dd44af2c",
+            "size": 90554
+          },
+          {
+            "path": "docs/paper/paper-final-en.pdf",
+            "sha256": "985e2825112ea5c0cfc78c233e4413cd1f114912033f412fee1cee901ef42635",
+            "size": 540390
+          },
+          {
+            "path": "docs/paper/paper-final.docx",
+            "sha256": "6be01b8c89950ef74a44be66deae67fbac50586df771490d2a24363a588ba6a6",
+            "size": 93037
+          },
+          {
+            "path": "docs/paper/paper-final.pdf",
+            "sha256": "f472ed04312699f899bd1632e4c7ddbc3b0d23b2072c43b8dd9371cb5c30513f",
+            "size": 593040
+          }
+        ]
+      }
+    ],
+    "prev_chain_head": "e507909b47f65399d86193c08a816d9099abe7c61cf2c141e059a6879a5103d0",
+    "root": "fd466cb46d2721f96c452a8feb7ca9d4925ae1b45c1feea75b3b18e79f42ee0b",
+    "chain_head": "32b77f551752ce47e022d1adbfb9cc2a1a463fa40df8dd68a6f637d6f6d134e2"
+  }
+}
