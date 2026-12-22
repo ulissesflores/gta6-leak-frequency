@@ -1,0 +1,32 @@
+{
+  "title": "Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)",
+  "version": "0.1.0",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Flores, Carlos Ulisses",
+      "affiliation": "Codex Hash Research Laboratory, Codex Hash Ltda., Brazil",
+      "orcid": "0000-0002-6034-7765"
+    }
+  ],
+  "description": "Replication package of the article \"Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind\" (Codex Hash Research Report 2026-05). The hypothesis that such leaks are becoming more frequent presupposes a series that no audited instrument provides. The package ships the sealed hash chain of the study, the frozen search and screening data that can be published, the records of the audit of six candidate instruments against eight preregistered criteria, and checks that recompute from them the counts of the article (2141 filings screened, 1122 in a human adjudication queue from 271 organizations) and tie every printed number to its source. The files that cannot be published are withheld, each with its sealed SHA-256 and the reason.",
+  "keywords": [
+    "source code leak",
+    "preregistration",
+    "measurement instrument",
+    "hash provenance",
+    "EDGAR",
+    "video game industry"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/ulissesflores/gta6-leak-frequency",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Version 0.1.0, prepared 2026-12-22. Licences: code Apache-2.0, text, data and figures CC BY 4.0 (NOTICE, REUSE.toml); this record's licence field holds CC BY 4.0, the one identifier the field takes, and the code under Apache-2.0 travels in the same package (LICENSE). Third-party phrases quoted in data/audit/instrument-audit.json, data/audit/probes.json and data/derived/release-cell-sentences.jsonl (20 quotations, each with its source) are outside both licences (NOTICE); the Free TSA certificates and replies in timestamps/ are third-party files as well. The Codex Hash Research Laboratory mark (assets/brand/lab-lockup-*.png) is all rights reserved and outside both licences (LICENSES/LicenseRef-Codex-Hash-mark.txt). Author profiles: website https://ulissesflores.com, Lattes CV https://lattes.cnpq.br/6905246706890561."
+}
