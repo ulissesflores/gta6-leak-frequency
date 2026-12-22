@@ -1,0 +1,1464 @@
+{
+ "_about": "Every number the article prints, with its printed text, numeric value, tolerance, evidence class and the key of a JSON file of this package that holds it. 'sealed_path' is the key of the <!-- num:KEY --> marker in the article's text, which points at the sealed results file; 'anchor' is the sentence of the article that carries the number. Classes: recomputed, transcribed, sealed (see verify_paper_numbers.py). The hash of the file that holds each number is not repeated per entry: every source file is listed in SHA256SUMS, and the sealed ones are checked by verify_sealed_chain.py, so a changed file breaks the seal before it can change a number. Entries N088 and N089 (first and last year of the incident database) carry no 'anchor': the final text no longer prints the span '1971 to 2026', and the two values stay only because N087 (the empty years of the whole span) is computed from them.",
+ "article": "docs/paper/paper-final-en.md",
+ "numbers": [
+  {
+   "id": "N001",
+   "claim": "Number of dated amendments to the preregistration in force",
+   "sealed_path": "emenda_vigente",
+   "printed": "6",
+   "value": 6,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "docs/evidence/preregistration.json",
+    "field": "amendments"
+   }
+  },
+  {
+   "id": "N002",
+   "claim": "Calendar years of the observation window",
+   "sealed_path": "cobertura_anual_do_corpus.anos",
+   "printed": "25",
+   "value": 25,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "coverage.years"
+   }
+  },
+  {
+   "id": "N003",
+   "claim": "First year of the window",
+   "sealed_path": "janela.inicio",
+   "printed": "2001",
+   "value": 2001,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "coverage.first_year"
+   }
+  },
+  {
+   "id": "N004",
+   "claim": "Last year of the window",
+   "sealed_path": "janela.fim",
+   "printed": "2025",
+   "value": 2025,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "coverage.last_year"
+   }
+  },
+  {
+   "id": "N005",
+   "claim": "Round v1b: declared strategies",
+   "sealed_path": "busca.rodadas.0.estrategias_enumeradas",
+   "printed": "17",
+   "value": 17,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v1b.space_enumerated"
+   }
+  },
+  {
+   "id": "N006",
+   "claim": "Round v2: cells of the grammar",
+   "sealed_path": "busca.rodadas.1.celulas_enumeradas",
+   "printed": "386",
+   "value": 386,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v2.space_enumerated"
+   }
+  },
+  {
+   "id": "N007",
+   "claim": "Round v3: cells of the grammar",
+   "sealed_path": "busca.rodadas.2.celulas_enumeradas",
+   "printed": "275",
+   "value": 275,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v3.space_enumerated"
+   }
+  },
+  {
+   "id": "N008",
+   "claim": "Round v3: raw results",
+   "sealed_path": "busca.rodadas.2.bruto_total",
+   "printed": "26710",
+   "value": 26710,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v3.raw_total"
+   }
+  },
+  {
+   "id": "N009",
+   "claim": "Distinct candidate filings in the union of the three rounds",
+   "sealed_path": "busca.uniao.candidatos_distintos",
+   "printed": "2141",
+   "value": 2141,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "union.distinct_candidates"
+   }
+  },
+  {
+   "id": "N010",
+   "claim": "Organizations (by registrant identifier) in the union",
+   "sealed_path": "busca.uniao.organizacoes_por_cik",
+   "printed": "332",
+   "value": 332,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "union.organizations"
+   }
+  },
+  {
+   "id": "N011",
+   "claim": "Positive control: occurrences of the referent in the union",
+   "sealed_path": "controle_positivo_da_cadeia.enumerado_na_uniao",
+   "printed": "1",
+   "value": 1,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "referent.enumerated_in_union"
+   }
+  },
+  {
+   "id": "N012",
+   "claim": "Positive control: occurrences of the referent in the screening",
+   "sealed_path": "controle_positivo_da_cadeia.presente_na_triagem",
+   "printed": "1",
+   "value": 1,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "referent.present_in_screening"
+   }
+  },
+  {
+   "id": "N013",
+   "claim": "Lowest annual count of the archive (2009)",
+   "sealed_path": "cobertura_anual_do_corpus.por_ano.2009.valor",
+   "printed": "3233",
+   "value": 3233,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "coverage.min_count"
+   }
+  },
+  {
+   "id": "N014",
+   "claim": "Highest uncapped annual count (2025)",
+   "sealed_path": "cobertura_anual_do_corpus.por_ano.2025.valor",
+   "printed": "8899",
+   "value": 8899,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "coverage.max_count"
+   }
+  },
+  {
+   "id": "N015",
+   "claim": "Annual count that hits the archive's cap (2021)",
+   "sealed_path": "cobertura_anual_do_corpus.por_ano.2021.valor",
+   "printed": "10000",
+   "value": 10000,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "coverage.cap_value"
+   }
+  },
+  {
+   "id": "N016",
+   "claim": "Filings screened in the union",
+   "sealed_path": "casamentos.triados_na_uniao",
+   "printed": "2141",
+   "value": 2141,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.filings"
+   }
+  },
+  {
+   "id": "N017",
+   "claim": "Filings in the human adjudication queue",
+   "sealed_path": "casamentos.na_fila_de_adjudicacao_humana",
+   "printed": "1122",
+   "value": 1122,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.queue_filings"
+   }
+  },
+  {
+   "id": "N018",
+   "claim": "Organizations in the queue",
+   "sealed_path": "casamentos.organizacoes_por_cik_na_fila",
+   "printed": "271",
+   "value": 271,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.organizations_in_queue"
+   }
+  },
+  {
+   "id": "N019",
+   "claim": "Organizations in the screened union",
+   "sealed_path": "casamentos.organizacoes_por_cik_na_uniao",
+   "printed": "332",
+   "value": 332,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.organizations_in_union"
+   }
+  },
+  {
+   "id": "N020",
+   "claim": "Filings screened as OCCURRED",
+   "sealed_path": "casamentos.por_classe.OCORRIDO",
+   "printed": "719",
+   "value": 719,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.by_class.OCORRIDO"
+   }
+  },
+  {
+   "id": "N021",
+   "claim": "Filings screened as DOUBTFUL",
+   "sealed_path": "casamentos.por_classe.DUVIDOSO",
+   "printed": "403",
+   "value": 403,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.by_class.DUVIDOSO"
+   }
+  },
+  {
+   "id": "N022",
+   "claim": "Filings screened as HYPOTHETICAL",
+   "sealed_path": "casamentos.por_classe.HIPOTETICO",
+   "printed": "1019",
+   "value": 1019,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.by_class.HIPOTETICO"
+   }
+  },
+  {
+   "id": "N023",
+   "claim": "Round v1b: zero-yield strategies",
+   "sealed_path": "busca.rodadas.0.com_rendimento_zero_no_recorte",
+   "printed": "11",
+   "value": 11,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v1b.zero_yield"
+   }
+  },
+  {
+   "id": "N024",
+   "claim": "Round v1b: distinct candidates",
+   "sealed_path": "busca.rodadas.0.candidatos_distintos",
+   "printed": "280",
+   "value": 280,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v1b.distinct_candidates"
+   }
+  },
+  {
+   "id": "N025",
+   "claim": "Round v1b: organizations",
+   "sealed_path": "busca.rodadas.0.organizacoes_por_cik",
+   "printed": "13",
+   "value": 13,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v1b.organizations"
+   }
+  },
+  {
+   "id": "N026",
+   "claim": "Round v2: zero-yield cells",
+   "sealed_path": "busca.rodadas.1.com_rendimento_zero_no_recorte",
+   "printed": "378",
+   "value": 378,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v2.zero_yield"
+   }
+  },
+  {
+   "id": "N027",
+   "claim": "Round v2: distinct candidates",
+   "sealed_path": "busca.rodadas.1.candidatos_distintos",
+   "printed": "829",
+   "value": 829,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v2.distinct_candidates"
+   }
+  },
+  {
+   "id": "N028",
+   "claim": "Round v2: organizations",
+   "sealed_path": "busca.rodadas.1.organizacoes_por_cik",
+   "printed": "84",
+   "value": 84,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v2.organizations"
+   }
+  },
+  {
+   "id": "N029",
+   "claim": "Round v3: zero-yield cells",
+   "sealed_path": "busca.rodadas.2.com_rendimento_zero_no_recorte",
+   "printed": "236",
+   "value": 236,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v3.zero_yield"
+   }
+  },
+  {
+   "id": "N030",
+   "claim": "Round v3: distinct candidates",
+   "sealed_path": "busca.rodadas.2.candidatos_distintos",
+   "printed": "1059",
+   "value": 1059,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v3.distinct_candidates"
+   }
+  },
+  {
+   "id": "N031",
+   "claim": "Round v3: organizations",
+   "sealed_path": "busca.rodadas.2.organizacoes_por_cik",
+   "printed": "268",
+   "value": 268,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v3.organizations"
+   }
+  },
+  {
+   "id": "N032",
+   "claim": "Round v2: cells in the contrast",
+   "sealed_path": "assimetria_de_liberacao.celulas_totais",
+   "printed": "386",
+   "value": 386,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.cells"
+   }
+  },
+  {
+   "id": "N033",
+   "claim": "Round v2: cells with a release verb",
+   "sealed_path": "assimetria_de_liberacao.celulas_com_verbo_de_liberacao",
+   "printed": "105",
+   "value": 105,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.release_cells"
+   }
+  },
+  {
+   "id": "N034",
+   "claim": "Round v2: release-verb cells that yielded a document",
+   "sealed_path": "assimetria_de_liberacao.dessas_com_rendimento_no_recorte",
+   "printed": "1",
+   "value": 1,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.release_cells_yielding"
+   }
+  },
+  {
+   "id": "N035",
+   "claim": "Round v2: cells without a release verb",
+   "sealed_path": "assimetria_de_liberacao.celulas_sem_verbo_de_liberacao",
+   "printed": "281",
+   "value": 281,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.other_cells"
+   }
+  },
+  {
+   "id": "N036",
+   "claim": "Round v2: cells without a release verb that yielded a document",
+   "sealed_path": "assimetria_de_liberacao.dessas_sem_verbo_com_rendimento_no_recorte",
+   "printed": "7",
+   "value": 7,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.other_cells_yielding"
+   }
+  },
+  {
+   "id": "N037",
+   "claim": "Instruments audited and disqualified",
+   "printed": "6",
+   "value": 6,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "harness_and_probes.instruments_disqualified"
+   },
+   "anchor": "Box 1 in section 3.2: **6 of 6 instruments disqual"
+  },
+  {
+   "id": "N038",
+   "claim": "Instruments audited",
+   "printed": "6",
+   "value": 6,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "harness_and_probes.instruments_audited"
+   },
+   "anchor": "Box 1 in section 3.2: **6 of 6 instruments disqual"
+  },
+  {
+   "id": "N039",
+   "claim": "Criteria of the preregistration",
+   "printed": "eight",
+   "value": 8,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "harness_and_probes.criteria"
+   },
+   "anchor": "against the preregistration's eight criteria"
+  },
+  {
+   "id": "N040",
+   "claim": "Controls of the harness passed",
+   "printed": "10",
+   "value": 10,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "harness_and_probes.controls_passed"
+   },
+   "anchor": "the harness passes 10 of 10 controls"
+  },
+  {
+   "id": "N041",
+   "claim": "Controls of the harness run",
+   "printed": "10",
+   "value": 10,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "harness_and_probes.controls"
+   },
+   "anchor": "the harness passes 10 of 10 controls"
+  },
+  {
+   "id": "N042",
+   "claim": "Cells of the pre-release vocabulary variant",
+   "printed": "715",
+   "value": 715,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "harness_and_probes.prerelease_cells"
+   },
+   "anchor": "the pre-release vocabulary (715 queries)"
+  },
+  {
+   "id": "N043",
+   "claim": "Pre-release variant cells that match the referent",
+   "printed": "none",
+   "value": 0,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "harness_and_probes.prerelease_cells_matching"
+   },
+   "anchor": "would have 715 cells and **none** matches the referent document"
+  },
+  {
+   "id": "N044",
+   "claim": "Candidates of the first two rounds",
+   "printed": "1084",
+   "value": 1084,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "referent.candidates_in_first_two_rounds"
+   },
+   "anchor": "zero among the 1084 candidates"
+  },
+  {
+   "id": "N045",
+   "claim": "Occurrences of the referent among the first two rounds' candidates",
+   "printed": "zero",
+   "value": 0,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "referent.found_in_first_two_rounds"
+   },
+   "anchor": "zero among the 1084 candidates"
+  },
+  {
+   "id": "N046",
+   "claim": "Filings of the single-organization footage query",
+   "printed": "7",
+   "value": 7,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "harness_and_probes.footage_query_filings"
+   },
+   "anchor": "they yield 7 filings from a single organization"
+  },
+  {
+   "id": "N047",
+   "claim": "Filings of the queue that match a source-code query",
+   "printed": "63",
+   "value": 63,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "source_code_object.filings"
+   },
+   "anchor": "only 63 matched by a query about source code"
+  },
+  {
+   "id": "N048",
+   "claim": "Sentences of those filings",
+   "printed": "66",
+   "value": 66,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "source_code_object.sentences"
+   },
+   "anchor": "63 filings (66 sentences) from 7 companies"
+  },
+  {
+   "id": "N049",
+   "claim": "Companies behind those filings",
+   "printed": "7",
+   "value": 7,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "source_code_object.companies"
+   },
+   "anchor": "63 filings (66 sentences) from 7 companies"
+  },
+  {
+   "id": "N050",
+   "claim": "Sentences of the queue",
+   "printed": "1385",
+   "value": 1385,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.kept_sentences"
+   },
+   "anchor": "over the denominator of 1385 sentences of the 1122-filing queue"
+  },
+  {
+   "id": "N051",
+   "claim": "Release-verb cells in the queue",
+   "printed": "15",
+   "value": 15,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "queue_release_cells.cells"
+   },
+   "anchor": "In the adjudication queue, 15 release-verb cells add up to 312 of the 1385 sentences, in 264 filings"
+  },
+  {
+   "id": "N052",
+   "claim": "Sentences of the release-verb cells",
+   "printed": "312",
+   "value": 312,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "queue_release_cells.sentences"
+   },
+   "anchor": "15 release-verb cells add up to 312 of the 1385 sentences, in 264 filings"
+  },
+  {
+   "id": "N053",
+   "claim": "Filings of the release-verb cells",
+   "printed": "264",
+   "value": 264,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "queue_release_cells.filings"
+   },
+   "anchor": "add up to 312 of the 1385 sentences, in 264 filings"
+  },
+  {
+   "id": "N054",
+   "claim": "Release-verb cells from round v3",
+   "printed": "13",
+   "value": 13,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "queue_release_cells.cells_by_round.v3"
+   },
+   "anchor": "264 filings; 13 are from v3"
+  },
+  {
+   "id": "N055",
+   "claim": "Identical sentences of the one v2 release cell",
+   "printed": "13",
+   "value": 13,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "escrow_sentences.sentences"
+   },
+   "anchor": "contributes 13 identical sentences"
+  },
+  {
+   "id": "N056",
+   "claim": "Access-side occurrences (round v2, no release verb)",
+   "printed": "827",
+   "value": 827,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.occurrences_total"
+   },
+   "anchor": "773 of the 827 occurrences are `HYPOTHETICAL`"
+  },
+  {
+   "id": "N057",
+   "claim": "Access-side occurrences that are hypothetical",
+   "printed": "773",
+   "value": 773,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.occurrences_by_class.HIPOTETICO"
+   },
+   "anchor": "773 of the 827 occurrences are `HYPOTHETICAL`"
+  },
+  {
+   "id": "N058",
+   "claim": "Access-side occurrences that reach the queue",
+   "printed": "54",
+   "value": 54,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.queue_occurrences"
+   },
+   "anchor": "the 54 that reach the queue (43 distinct filings) come from 6 companies"
+  },
+  {
+   "id": "N059",
+   "claim": "Filings of those occurrences",
+   "printed": "43",
+   "value": 43,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.queue_filings"
+   },
+   "anchor": "the 54 that reach the queue (43 distinct filings) come from 6 companies"
+  },
+  {
+   "id": "N060",
+   "claim": "Companies behind them",
+   "printed": "6",
+   "value": 6,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.queue_companies"
+   },
+   "anchor": "(43 distinct filings) come from 6 companies, 24 of them from a single cell"
+  },
+  {
+   "id": "N061",
+   "claim": "Occurrences in the largest cell",
+   "printed": "24",
+   "value": 24,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.largest_cell_occurrences"
+   },
+   "anchor": "come from 6 companies, 24 of them from a single cell"
+  },
+  {
+   "id": "N062",
+   "claim": "Release-verb cells of round v3",
+   "printed": "75",
+   "value": 75,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.release_cells"
+   },
+   "anchor": "13 of the 75 release-verb cells yielded a document, against 26 of the 200 without one"
+  },
+  {
+   "id": "N063",
+   "claim": "Release-verb cells of round v3 that yielded",
+   "printed": "13",
+   "value": 13,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.release_cells_yielding"
+   },
+   "anchor": "13 of the 75 release-verb cells yielded a document, against 26 of the 200 without one"
+  },
+  {
+   "id": "N064",
+   "claim": "Other cells of round v3",
+   "printed": "200",
+   "value": 200,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.other_cells"
+   },
+   "anchor": "against 26 of the 200 without one"
+  },
+  {
+   "id": "N065",
+   "claim": "Other cells of round v3 that yielded",
+   "printed": "26",
+   "value": 26,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.other_cells_yielding"
+   },
+   "anchor": "against 26 of the 200 without one"
+  },
+  {
+   "id": "N066",
+   "claim": "Fisher exact p, round v2 (two-sided)",
+   "printed": ".69",
+   "value": 0.69,
+   "tol": 0.005,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.fisher_p"
+   },
+   "anchor": "two-tailed Fisher's exact test of ***p* = .69**"
+  },
+  {
+   "id": "N067",
+   "claim": "Fisher exact p, round v3 (two-sided)",
+   "printed": ".44",
+   "value": 0.44,
+   "tol": 0.005,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.fisher_p"
+   },
+   "anchor": "(17% against 13%; two-tailed Fisher *p* = .44)"
+  },
+  {
+   "id": "N068",
+   "claim": "Yield rate of release-verb cells, round v3 (percent)",
+   "printed": "17",
+   "value": 17,
+   "tol": 0.5,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.release_rate_pct"
+   },
+   "anchor": "(17% against 13%; two-tailed Fisher *p* = .44)"
+  },
+  {
+   "id": "N069",
+   "claim": "Yield rate of other cells, round v3 (percent)",
+   "printed": "13",
+   "value": 13,
+   "tol": 0.5,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.other_rate_pct"
+   },
+   "anchor": "(17% against 13%; two-tailed Fisher *p* = .44)"
+  },
+  {
+   "id": "N070",
+   "claim": "Queue filings in the packaged-software class (SIC 7372)",
+   "printed": "2139",
+   "value": 2139,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "screening.sic_7372_filings"
+   },
+   "anchor": "2141 screened filings, 2139"
+  },
+  {
+   "id": "N071",
+   "claim": "Litigation proxy: rate in the cell with most matches (percent)",
+   "printed": "67",
+   "value": 67,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "litigation.highest_yield_cell_pct"
+   },
+   "anchor": "the cell with the most matches runs **67%**"
+  },
+  {
+   "id": "N072",
+   "claim": "Litigation proxy: rate in the cell with 36 sentences (percent)",
+   "printed": "86",
+   "value": 86,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "litigation.top_rate_cell_pct"
+   },
+   "anchor": "86% is the rate for a cell with 36 sentences"
+  },
+  {
+   "id": "N073",
+   "claim": "Litigation proxy: sentences of that cell",
+   "printed": "36",
+   "value": 36,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "litigation.top_rate_cell_sentences"
+   },
+   "anchor": "86% is the rate for a cell with 36 sentences"
+  },
+  {
+   "id": "N074",
+   "claim": "Litigation proxy: cells with the verb misappropriat*",
+   "printed": "7",
+   "value": 7,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "data/audit/probes.json",
+    "field": "litigation_by_cell.group_misappropriat.cells"
+   },
+   "anchor": "the 7 cells with the verb *misappropriat\\** sum to **65%**"
+  },
+  {
+   "id": "N075",
+   "claim": "Litigation proxy: rate in the misappropriat* cells (percent)",
+   "printed": "65",
+   "value": 65,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "litigation.group_misappropriat_pct"
+   },
+   "anchor": "sum to **65%** (238 of 364 sentences)"
+  },
+  {
+   "id": "N076",
+   "claim": "Litigation proxy: marked sentences in those cells",
+   "printed": "238",
+   "value": 238,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "data/audit/probes.json",
+    "field": "litigation_by_cell.group_misappropriat.with_litigation"
+   },
+   "anchor": "sum to **65%** (238 of 364 sentences)"
+  },
+  {
+   "id": "N077",
+   "claim": "Litigation proxy: sentences in those cells",
+   "printed": "364",
+   "value": 364,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "data/audit/probes.json",
+    "field": "litigation_by_cell.group_misappropriat.sentences"
+   },
+   "anchor": "sum to **65%** (238 of 364 sentences)"
+  },
+  {
+   "id": "N078",
+   "claim": "Litigation proxy: other cells",
+   "printed": "43",
+   "value": 43,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "data/audit/probes.json",
+    "field": "litigation_by_cell.group_other.cells"
+   },
+   "anchor": "the other 43 cells sum to **3%** (32 of 1021)"
+  },
+  {
+   "id": "N079",
+   "claim": "Litigation proxy: rate in the other cells (percent)",
+   "printed": "3",
+   "value": 3,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "litigation.group_other_pct"
+   },
+   "anchor": "the other 43 cells sum to **3%** (32 of 1021)"
+  },
+  {
+   "id": "N080",
+   "claim": "Litigation proxy: marked sentences in the other cells",
+   "printed": "32",
+   "value": 32,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "data/audit/probes.json",
+    "field": "litigation_by_cell.group_other.with_litigation"
+   },
+   "anchor": "the other 43 cells sum to **3%** (32 of 1021)"
+  },
+  {
+   "id": "N081",
+   "claim": "Litigation proxy: sentences in the other cells",
+   "printed": "1021",
+   "value": 1021,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "data/audit/probes.json",
+    "field": "litigation_by_cell.group_other.sentences"
+   },
+   "anchor": "the other 43 cells sum to **3%** (32 of 1021)"
+  },
+  {
+   "id": "N082",
+   "claim": "Litigation proxy: rate over the whole queue (percent)",
+   "printed": "19.5",
+   "value": 19.5,
+   "tol": 0.05,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "litigation.rate_pct"
+   },
+   "anchor": "the rate is **19.5%**"
+  },
+  {
+   "id": "N083",
+   "claim": "VCDB incidents with the Source code variety",
+   "printed": "20",
+   "value": 20,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.source_code_incidents"
+   },
+   "anchor": "gives 20 incidents with the `Source code` variety, spread across 9 distinct years"
+  },
+  {
+   "id": "N084",
+   "claim": "Distinct years of those incidents",
+   "printed": "9",
+   "value": 9,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.source_code_distinct_years"
+   },
+   "anchor": "gives 20 incidents with the `Source code` variety, spread across 9 distinct years"
+  },
+  {
+   "id": "N085",
+   "claim": "Those incidents inside the window",
+   "printed": "19",
+   "value": 19,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.source_code_in_window"
+   },
+   "anchor": "19, in 8 years, within the window"
+  },
+  {
+   "id": "N086",
+   "claim": "Years of those incidents inside the window",
+   "printed": "8",
+   "value": 8,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.source_code_years_in_window"
+   },
+   "anchor": "19, in 8 years, within the window"
+  },
+  {
+   "id": "N087",
+   "claim": "Empty years of the whole database",
+   "printed": "23",
+   "value": 23,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.empty_years_in_span"
+   },
+   "anchor": "the 23 empty years of the whole database"
+  },
+  {
+   "id": "N088",
+   "claim": "First year of the database",
+   "printed": "1971",
+   "value": 1971,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "data/audit/vcdb-count.json",
+    "field": "year_min"
+   }
+  },
+  {
+   "id": "N089",
+   "claim": "Last year of the database",
+   "printed": "2026",
+   "value": 2026,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "data/audit/vcdb-count.json",
+    "field": "year_max"
+   }
+  },
+  {
+   "id": "N090",
+   "claim": "Window years with at least one VCDB incident",
+   "printed": "25",
+   "value": 25,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.window_years_with_incident"
+   },
+   "anchor": "there is an incident in all 25 years"
+  },
+  {
+   "id": "N091",
+   "claim": "Hash of the results stage (prefix as printed)",
+   "printed": "c8bc1105f7c176a6f447124d285f08afb8f94e9cb038ebeaca75885e97a1abc1",
+   "value": "c8bc1105f7c176a6f447124d285f08afb8f94e9cb038ebeaca75885e97a1abc1",
+   "tol": 0,
+   "class": "sealed",
+   "source": {
+    "file": "output/chain-verification.json",
+    "field": "stages.results.hash"
+   },
+   "anchor": "hashes to   `c8bc1105f7c176a6f447124d285f08afb8f94e9cb038ebeaca75885e97a1abc1`"
+  },
+  {
+   "id": "N092",
+   "claim": "Hash of the data stage",
+   "printed": "cadfce4ea9375097a75d05dad1e0f8e8969752d0c6eac5e8e863416db3d4e213",
+   "value": "cadfce4ea9375097a75d05dad1e0f8e8969752d0c6eac5e8e863416db3d4e213",
+   "tol": 0,
+   "class": "sealed",
+   "source": {
+    "file": "output/chain-verification.json",
+    "field": "stages.data.hash"
+   },
+   "anchor": "hashes to   `cadfce4ea9375097a75d05dad1e0f8e8969752d0c6eac5e8e863416db3d4e213`"
+  },
+  {
+   "id": "N093",
+   "claim": "Hash of the screened referent document (prefix as printed)",
+   "printed": "484d11a9",
+   "value": "484d11a9",
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "referent.document_sha256"
+   },
+   "anchor": "`sha256` `484d11a9…`",
+   "match": "prefix"
+  },
+  {
+   "id": "N094",
+   "claim": "Configuration hash of round v1b (prefix as printed)",
+   "printed": "8c0c96c36b91",
+   "value": "8c0c96c36b91",
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v1b.config_sha256"
+   },
+   "anchor": "`8c0c96c36b91…`",
+   "match": "prefix"
+  },
+  {
+   "id": "N095",
+   "claim": "Configuration hash of round v2 (prefix as printed)",
+   "printed": "41d95336156e",
+   "value": "41d95336156e",
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v2.config_sha256"
+   },
+   "anchor": "`41d95336156e…`",
+   "match": "prefix"
+  },
+  {
+   "id": "N096",
+   "claim": "Configuration hash of round v3 (prefix as printed)",
+   "printed": "4876cc7a8002",
+   "value": "4876cc7a8002",
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "rounds.v3.config_sha256"
+   },
+   "anchor": "`4876cc7a8002…`",
+   "match": "prefix"
+  },
+  {
+   "id": "N097",
+   "claim": "Accession number of the referent",
+   "printed": "0001628280-22-028716",
+   "value": "0001628280-22-028716",
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "referent.accession"
+   },
+   "anchor": "accession number* 0001628280-22-028716"
+  },
+  {
+   "id": "N098",
+   "claim": "Registrant identifier of the referent",
+   "printed": "0000946581",
+   "value": "0000946581",
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "referent.cik"
+   },
+   "anchor": "CIK 0000946581"
+  },
+  {
+   "id": "N099",
+   "claim": "Source code incidents with data_disclosure Yes",
+   "printed": "20",
+   "value": 20,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.source_code_data_disclosure_yes"
+   },
+   "anchor": "in the 20 incidents, `data_disclosure` is"
+  },
+  {
+   "id": "N100",
+   "claim": "Source code incidents with the Publishing error variety",
+   "printed": "1",
+   "value": 1,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.source_code_publishing_error"
+   },
+   "anchor": "`Publishing error` appears in 1 and posting on a personal forum in 0"
+  },
+  {
+   "id": "N101",
+   "claim": "Source code incidents with posting on a personal forum",
+   "printed": "0",
+   "value": 0,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.source_code_posted_on_personal_forum"
+   },
+   "anchor": "posting on a personal forum in 0 ("
+  },
+  {
+   "id": "N102",
+   "claim": "Round v2: rate of cells with a release verb that yielded (percent)",
+   "printed": "0.95",
+   "value": 0.95,
+   "tol": 0.005,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.release_rate_pct"
+   },
+   "anchor": "that is 0.95% against 2.5%"
+  },
+  {
+   "id": "N103",
+   "claim": "Round v2: rate of cells without a release verb that yielded (percent)",
+   "printed": "2.5",
+   "value": 2.5,
+   "tol": 0.05,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.other_rate_pct"
+   },
+   "anchor": "that is 0.95% against 2.5%"
+  },
+  {
+   "id": "N104",
+   "claim": "Round v2: ratio between the two rates",
+   "printed": "2.6",
+   "value": 2.6,
+   "tol": 0.05,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.rate_ratio"
+   },
+   "anchor": "roughly 2.6 times, not 105 times"
+  },
+  {
+   "id": "N105",
+   "claim": "Round v3: rate of cells with a release verb that yielded (percent)",
+   "printed": "17",
+   "value": 17,
+   "tol": 0.5,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.release_rate_pct"
+   },
+   "anchor": "(17% against 13%; two-tailed Fisher"
+  },
+  {
+   "id": "N106",
+   "claim": "Round v3: rate of cells without a release verb that yielded (percent)",
+   "printed": "13",
+   "value": 13,
+   "tol": 0.5,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v3.other_rate_pct"
+   },
+   "anchor": "(17% against 13%; two-tailed Fisher"
+  },
+  {
+   "id": "N107",
+   "claim": "Access-side queue occurrences classified OCCURRED",
+   "printed": "10",
+   "value": 10,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.occurrences_by_class.OCORRIDO"
+   },
+   "anchor": "(10 `OCCURRED`, 44 `DOUBTFUL`)"
+  },
+  {
+   "id": "N108",
+   "claim": "Access-side queue occurrences classified DOUBTFUL",
+   "printed": "44",
+   "value": 44,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.occurrences_by_class.DUVIDOSO"
+   },
+   "anchor": "(10 `OCCURRED`, 44 `DOUBTFUL`)"
+  },
+  {
+   "id": "N109",
+   "claim": "VCDB incidents in 2013",
+   "printed": "1939",
+   "value": 1939,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.count_2013"
+   },
+   "anchor": "1939 incidents in 2013, 6 in 2022, 749 in 2023, 10 in 2024"
+  },
+  {
+   "id": "N110",
+   "claim": "VCDB incidents in 2022",
+   "printed": "6",
+   "value": 6,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.count_2022"
+   },
+   "anchor": "1939 incidents in 2013, 6 in 2022, 749 in 2023, 10 in 2024"
+  },
+  {
+   "id": "N111",
+   "claim": "VCDB incidents in 2023",
+   "printed": "749",
+   "value": 749,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.count_2023"
+   },
+   "anchor": "1939 incidents in 2013, 6 in 2022, 749 in 2023, 10 in 2024"
+  },
+  {
+   "id": "N112",
+   "claim": "VCDB incidents in 2024",
+   "printed": "10",
+   "value": 10,
+   "tol": 0,
+   "class": "transcribed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "vcdb.count_2024"
+   },
+   "anchor": "1939 incidents in 2013, 6 in 2022, 749 in 2023, 10 in 2024"
+  }
+ ]
+}

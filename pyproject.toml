@@ -1,0 +1,40 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+#
+# Project metadata and tool settings for the replication package. The two sealed scripts under
+# scripts/ (provenance_chain.py and uniao_candidatos.py) are excluded from linting and docstring
+# coverage: reformatting them would change files whose SHA-256 is a leaf of the sealed chain
+# (docs/code-reference.md documents each of them).
+
+[project]
+name = "gta6-leak-frequency"
+version = "0.1.0"
+description = "Replication package: an audit of the instruments that would measure the frequency of source-code and pre-release leaks"
+requires-python = ">=3.11"
+license = "Apache-2.0 AND CC-BY-4.0"
+authors = [{ name = "Carlos Ulisses Flores" }]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["scripts/provenance_chain.py", "scripts/uniao_candidatos.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "D"]
+ignore = ["D203", "D213"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*.py" = ["D103", "D100", "D101", "D102", "D104"]
+"colab/*.ipynb" = ["E501"]  # a shell command split with a backslash is fragile in a notebook
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.interrogate]
+fail-under = 100
+ignore-init-method = true  # numpy style: constructor parameters live in the class docstring
+exclude = ["scripts/provenance_chain.py", "scripts/uniao_candidatos.py"]
+verbose = 1
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

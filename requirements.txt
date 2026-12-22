@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+# The study's own code uses only the Python standard library; pytest runs the tests.
+pytest==9.2.0

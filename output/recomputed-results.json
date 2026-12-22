@@ -1,0 +1,264 @@
+{
+ "access_side": {
+  "largest_cell": "managed to access certain of our source code",
+  "largest_cell_occurrences": 24,
+  "occurrences_by_class": {
+   "DUVIDOSO": 44,
+   "HIPOTETICO": 773,
+   "OCORRIDO": 10
+  },
+  "occurrences_total": 827,
+  "queue_companies": 6,
+  "queue_filings": 43,
+  "queue_occurrences": 54
+ },
+ "coverage": {
+  "cap_value": 10000,
+  "capped_years": [
+   2021
+  ],
+  "empty_years": 0,
+  "first_year": 2001,
+  "last_year": 2025,
+  "max_count": 8899,
+  "max_year": 2025,
+  "min_count": 3233,
+  "min_year": 2009,
+  "years": 25
+ },
+ "escrow_sentences": {
+  "classes": [
+   "OCORRIDO"
+  ],
+  "distinct_texts": 1,
+  "entities": 1,
+  "filings": 13,
+  "sentences": 13,
+  "text": "We have never released our source code from escrow."
+ },
+ "harness_and_probes": {
+  "controls": 10,
+  "controls_negative": 8,
+  "controls_passed": 10,
+  "criteria": 8,
+  "footage_query_filings": 7,
+  "footage_query_organizations": 1,
+  "instruments_audited": 6,
+  "instruments_disqualified": 6,
+  "prerelease_cells": 715,
+  "prerelease_cells_matching": 0,
+  "umbrella_cells": 990,
+  "umbrella_cells_matching": 1
+ },
+ "leave_one_out": {
+  "article": {
+   "K1": [],
+   "K2": [],
+   "K3": [],
+   "K4": [],
+   "K5": [],
+   "K6": [],
+   "K7": [
+    "EuRepoC"
+   ],
+   "K7b": []
+  },
+  "probe": {
+   "K1": [],
+   "K2": [],
+   "K3": [],
+   "K4": [],
+   "K5": [],
+   "K6": [],
+   "K7": [
+    "EuRepoC"
+   ],
+   "K7b": []
+  }
+ },
+ "litigation": {
+  "group_misappropriat_pct": 65,
+  "group_other_pct": 3,
+  "highest_yield_cell_pct": 67,
+  "queue_filings": 1122,
+  "rate_pct": 19.5,
+  "sentences": 1385,
+  "top_rate_cell": "misappropriated intellectual property",
+  "top_rate_cell_pct": 86,
+  "top_rate_cell_sentences": 36,
+  "total_equals_index": true,
+  "transcribed_cells_equal_index": true,
+  "with_litigation": 270
+ },
+ "queue_release_cells": {
+  "cells": 15,
+  "cells_by_round": {
+   "none": 1,
+   "v2": 1,
+   "v3": 13
+  },
+  "filings": 264,
+  "sentences": 312
+ },
+ "referent": {
+  "accession": "0001628280-22-028716",
+  "candidates_in_first_two_rounds": 1084,
+  "cik": "0000946581",
+  "class_in_screening": "OCORRIDO",
+  "document_sha256": "484d11a9eb3b8d5f8b6fedd7cb62b827ff443f192aa29885cf88fff8dba4694c",
+  "enumerated_in_union": 1,
+  "found_in_first_two_rounds": 0,
+  "occurrences_by_round": {
+   "v1b": 0,
+   "v2": 0,
+   "v3": 1
+  },
+  "present_in_screening": 1,
+  "retrieved_by": [
+   "\"downloaded confidential information\""
+  ]
+ },
+ "release_contrast": {
+  "v2": {
+   "cells": 386,
+   "fisher_p": 0.689,
+   "other_cells": 281,
+   "other_cells_yielding": 7,
+   "other_rate_pct": 2.49,
+   "rate_ratio": 2.6,
+   "release_cells": 105,
+   "release_cells_yielding": 1,
+   "release_rate_pct": 0.95,
+   "yielding_release_cells": [
+    "\"released our source code\""
+   ]
+  },
+  "v3": {
+   "cells": 275,
+   "fisher_p": 0.437,
+   "other_cells": 200,
+   "other_cells_yielding": 26,
+   "other_rate_pct": 13.0,
+   "rate_ratio": 0.8,
+   "release_cells": 75,
+   "release_cells_yielding": 13,
+   "release_rate_pct": 17.33,
+   "yielding_release_cells": [
+    "\"confidential information was disclosed\"",
+    "\"confidential information was released\"",
+    "\"confidential information has been disclosed\"",
+    "\"confidential information has been leaked\"",
+    "\"proprietary information has been disclosed\"",
+    "\"trade secrets were disclosed\"",
+    "\"trade secrets have been disclosed\"",
+    "\"trade secrets have been published\"",
+    "\"intellectual property was released\"",
+    "\"intellectual property has been disclosed\"",
+    "\"published trade secrets\"",
+    "\"published intellectual property\"",
+    "\"released intellectual property\""
+   ]
+  }
+ },
+ "rounds": {
+  "v1b": {
+   "config_declared_on": "2026-08-30",
+   "config_sha256": "8c0c96c36b916ff4f6e1a79a592d3df4e61daf1580ddf2a3bc961bd33de811e4",
+   "distinct_candidates": 280,
+   "distinct_candidates_from_list": 280,
+   "enumeration": "list of declared strategies",
+   "in_window_total": 280,
+   "organizations": 13,
+   "organizations_from_list": 13,
+   "raw_total": 397,
+   "space_enumerated": 17,
+   "space_run": null,
+   "zero_yield": 11
+  },
+  "v2": {
+   "config_declared_on": "2026-09-01",
+   "config_sha256": "41d95336156eae2087cc7c97311712efba42d8f40719319e9a552aab20bb60d2",
+   "distinct_candidates": 829,
+   "distinct_candidates_from_list": 829,
+   "enumeration": "generating grammar",
+   "in_window_total": 840,
+   "organizations": 84,
+   "organizations_from_list": 84,
+   "raw_total": 1620,
+   "space_enumerated": 386,
+   "space_run": 386,
+   "zero_yield": 378
+  },
+  "v3": {
+   "config_declared_on": "2026-09-02",
+   "config_sha256": "4876cc7a80024ade4d29cceb54136081c9206e445a74db17a2f63cf1c1e3e80e",
+   "distinct_candidates": 1059,
+   "distinct_candidates_from_list": 1059,
+   "enumeration": "generating grammar",
+   "in_window_total": 1116,
+   "organizations": 268,
+   "organizations_from_list": 268,
+   "raw_total": 26710,
+   "space_enumerated": 275,
+   "space_run": 275,
+   "zero_yield": 236
+  }
+ },
+ "schema": 1,
+ "screening": {
+  "by_class": {
+   "DUVIDOSO": 403,
+   "HIPOTETICO": 1019,
+   "OCORRIDO": 719
+  },
+  "cells_in_queue": 50,
+  "filings": 2141,
+  "kept_sentences": 1385,
+  "organizations_in_queue": 271,
+  "organizations_in_union": 332,
+  "queue_filings": 1122,
+  "queue_sentences": 1385,
+  "same_ids_as_union_list": true,
+  "sic_7372_filings": 2139,
+  "sic_7372_in_queue": 1122,
+  "sic_other_filings": {
+   "3572": 1,
+   "7373": 1
+  }
+ },
+ "source_code_object": {
+  "companies": 7,
+  "filings": 63,
+  "queue_filings": 1122,
+  "queue_sentences": 1385,
+  "sentences": 66
+ },
+ "union": {
+  "distinct_candidates": 2141,
+  "equals_union_of_round_lists": true,
+  "organizations": 332,
+  "sum_of_rounds": 2168
+ },
+ "vcdb": {
+  "by_year_sum": 10047,
+  "count_2013": 1939,
+  "count_2022": 6,
+  "count_2023": 749,
+  "count_2024": 10,
+  "empty_years_in_span": 23,
+  "empty_years_in_window": 0,
+  "incidents": 10047,
+  "personal_incidents": 4042,
+  "secrets_incidents": 300,
+  "source_code_data_disclosure_yes": 20,
+  "source_code_distinct_years": 9,
+  "source_code_in_window": 19,
+  "source_code_incidents": 20,
+  "source_code_posted_on_personal_forum": 0,
+  "source_code_publishing_error": 1,
+  "source_code_years_in_window": 8,
+  "span_years": 56,
+  "window_years_with_incident": 25,
+  "years_with_incident": 33
+ }
+}

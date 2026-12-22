@@ -1,0 +1,48 @@
+{
+ "chain_head": "32b77f551752ce47e022d1adbfb9cc2a1a463fa40df8dd68a6f637d6f6d134e2",
+ "leaves": 66,
+ "leaves_affirmed_by_manifest_only": 32,
+ "leaves_recomputed_from_files": 22,
+ "leaves_redacted_public_copy_verified": 12,
+ "prev_chain_head": "e507909b47f65399d86193c08a816d9099abe7c61cf2c141e059a6879a5103d0",
+ "root": "fd466cb46d2721f96c452a8feb7ca9d4925ae1b45c1feea75b3b18e79f42ee0b",
+ "run_id": "20261222T074926Z",
+ "stages": {
+  "code": {
+   "hash": "92703a6900493bf243ccf53c22b2d3c134959d799ced34ab0496f7a605fdf8c7",
+   "leaves": 21
+  },
+  "config": {
+   "hash": "57d7878ab754e5c85d4ee495352781dddf4b04877b62b64445d0c4494a9c447d",
+   "leaves": 4
+  },
+  "data": {
+   "hash": "cadfce4ea9375097a75d05dad1e0f8e8969752d0c6eac5e8e863416db3d4e213",
+   "leaves": 22
+  },
+  "environment": {
+   "hash": "2430d62308dfc168ff4c6a331749485330669f04eef803c71d4d7153bced26d6",
+   "leaves": 1
+  },
+  "figures": {
+   "hash": "fb8ce44ced8a31163b20b8a330e40a00b385e871f376abfc8f81f00e798ce6fe",
+   "leaves": 8
+  },
+  "paper": {
+   "hash": "940390088bc950c8f1c1685aa58a26846821d797cb639113239a91f812a8094b",
+   "leaves": 4
+  },
+  "prereg": {
+   "hash": "cacb01a45ea03f1833915cd70e3a236cbe532be27d5a8026f0b9cf474560fb65",
+   "leaves": 1
+  },
+  "results": {
+   "hash": "c8bc1105f7c176a6f447124d285f08afb8f94e9cb038ebeaca75885e97a1abc1",
+   "leaves": 1
+  },
+  "tables": {
+   "hash": "53b570da3583aabf4a0143523fe55d38c71b12c3c827b1cc288f2933d2c0f856",
+   "leaves": 4
+  }
+ }
+}
