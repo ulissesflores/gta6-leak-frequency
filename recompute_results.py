@@ -60,6 +60,8 @@ AUDIT = ROOT / "data" / "audit"
 OUTPUT = ROOT / "output" / "recomputed-results.json"
 
 RELEASE_VERBS = ("disclosed", "published", "released", "leaked")
+# Family label of the one v2 query outside the grammar (an audit superset), as frozen.
+AUDIT_FAMILY = "superconjunto de auditoria"
 REFERENT_ACCESSION = "0001628280-22-028716"
 REFERENT_CIK = "0000946581"
 NOT_HYPOTHETICAL = ("OCORRIDO", "DUVIDOSO")
@@ -219,8 +221,22 @@ def release_contrast(round_name: str) -> dict:
     y_with = [c for c in with_verb if c["dentro_do_recorte"] > 0]
     y_without = [c for c in without if c["dentro_do_recorte"] > 0]
     rv, cv, rs, sv = len(y_with), len(with_verb), len(y_without), len(without)
+    audit = [c for c in cells if c.get("familia") == AUDIT_FAMILY]
+    grammar_without = [c for c in without if c.get("familia") != AUDIT_FAMILY]
+    gs = len([c for c in grammar_without if c["dentro_do_recorte"] > 0])
+    gv = len(grammar_without)
     return {
         "cells": len(cells),
+        "grammar_cells": len(cells) - len(audit),
+        "audit_query_cells": len(audit),
+        "audit_query_documents_in_window": sum(c["dentro_do_recorte"] for c in audit),
+        "without_audit_query": {
+            "other_cells": gv,
+            "other_cells_yielding": gs,
+            "other_rate_pct": round(100 * gs / gv, 2),
+            "rate_ratio": round((gs / gv) / (rv / cv), 2),
+            "fisher_p": round(fisher_two_sided(rv, cv - rv, gs, gv - gs), 3),
+        },
         "release_cells": cv,
         "release_cells_yielding": rv,
         "other_cells": sv,
@@ -296,6 +312,7 @@ def queue_release_cells(rows: list[dict], origin: dict[str, list[str]]) -> dict:
         "sentences": sum(sentences[c] for c in release),
         "filings": len(set().union(*(filings[c] for c in release))),
         "cells_by_round": dict(sorted(where.items())),
+        "cells_exact_queries": len(release) - where.get("none", 0),
     }
 
 
@@ -314,14 +331,21 @@ def access_side(rows: list[dict]) -> dict:
     """
     cells = read_json(FROZEN / "candidatos-edgar-v2-resumo-corrigido.json")["por_celula"]
     without = {norm_cell(c["q"]) for c in cells if not has_release_verb(c["q"])}
+    audit = {norm_cell(c["q"]) for c in cells if c.get("familia") == AUDIT_FAMILY}
     by_class: Counter = Counter()
+    by_class_grammar: Counter = Counter()
     per_cell: Counter = Counter()
     companies: set[str] = set()
     filings: set[str] = set()
+    audit_occurrences = 0
     for r in rows:
         for q in r["strategies"]:
             if norm_cell(q) in without:
                 by_class[r["class"]] += 1
+                if norm_cell(q) in audit:
+                    audit_occurrences += 1
+                else:
+                    by_class_grammar[r["class"]] += 1
                 if r["class"] != "HIPOTETICO":
                     companies.add(r["cik"])
                     filings.add(r["id"])
@@ -335,6 +359,11 @@ def access_side(rows: list[dict]) -> dict:
         "queue_companies": len(companies),
         "largest_cell": top_cell,
         "largest_cell_occurrences": top_n,
+        "audit_query_occurrences": audit_occurrences,
+        "without_audit_query": {
+            "occurrences_by_class": dict(sorted(by_class_grammar.items())),
+            "occurrences_total": sum(by_class_grammar.values()),
+        },
     }
 
 

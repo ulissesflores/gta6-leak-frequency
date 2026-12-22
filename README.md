@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-en-dark.svg">
-  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it. 6 of 6 instruments disqualified, 10 of 10 controls pass, a negative result; preregistered criteria, SHA-256 hash chain, 112 article numbers tied to their source">
+  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it. 6 of 6 instruments disqualified, 10 of 10 controls pass, a negative result; preregistered criteria, SHA-256 hash chain, 122 article numbers tied to their source">
 </picture>
 
 <h3>No audited instrument counts leaks of source code and pre-release material, so the claim that such leaks are becoming more frequent has no series to test it. This package holds the sealed evidence, the frozen data that can be published and every check, so you do not have to take the author's word for it.</h3>
@@ -12,7 +12,7 @@
 [![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![Data and text: CC BY 4.0](https://img.shields.io/badge/data_%26_text-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 or later](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![804 tests passing](https://img.shields.io/badge/tests-804_passing-brightgreen.svg)](tests/)
+[![829 tests passing](https://img.shields.io/badge/tests-829_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![REUSE compliant](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
@@ -31,7 +31,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/demo/verify-dark.gif">
-  <img src="assets/demo/verify-light.gif" width="100%" alt="Terminal recording: make_provenance.py --verify confirms the package seal, then run_all.py recomputes the sealed chain, rebuilds the union of the three searches, recomputes every count, checks the 112 article numbers, runs the tests and ends with ALL STEPS PASSED, 1 skipped (input withheld)">
+  <img src="assets/demo/verify-light.gif" width="100%" alt="Terminal recording: make_provenance.py --verify confirms the package seal, then run_all.py recomputes the sealed chain, rebuilds the union of the three searches, recomputes every count, checks the 122 article numbers, runs the tests and ends with ALL STEPS PASSED, 1 skipped (input withheld)">
 </picture>
 <p align="center"><sub>Real run, recorded with <a href="https://github.com/charmbracelet/vhs">vhs</a> from the scripts in <a href="assets/demo">assets/demo</a> after the final seal. The terminal is in English in every language.</sub></p>
 
@@ -61,7 +61,7 @@ Appendix B of the article lists what ships and what is withheld; the same regist
 1. **A negative result with custody.** Six candidate instruments audited against eight criteria of the preregistration: 6 of 6 disqualified. Each verdict is anchored in a phrase of the instrument's own documentation, with the document's address and SHA-256 ([`data/audit/`](data/audit/)).
 2. **An audit probe that can fail.** 10 of 10 controls pass, among them one that injects a REAL verdict into an instrument and must reopen the question (exit code 2), and 715 pre-release queries do not match the one known case.
 3. **Counts that are not incidents.** A declared-filter search of the public SEC archive screened 2141 filing documents (1935 distinct filings, by accession number) and put 1122 of them (982 filings), from 271 organizations, in a human adjudication queue. The package calls them matches; nobody has adjudicated them.
-4. **A package that checks itself.** The sealed run's hash chain is recomputed from the shipped files (22 of 66 leaves from shipped files and 12 from redacted public copies; the other 32 are only affirmed by the manifest), and 112 numbers of the article are tied to a source file (74 recomputed, 36 transcribed evidence, 2 sealed hashes).
+4. **A package that checks itself.** The sealed run's hash chain is recomputed from the shipped files (22 of 66 leaves from shipped files and 12 from redacted public copies; the other 32 are only affirmed by the manifest), and 122 numbers of the article are tied to a source file (84 recomputed, 36 transcribed evidence, 2 sealed hashes).
 
 ## At a glance
 
@@ -92,10 +92,10 @@ Expected output (the time varies; the screening step is skipped because it needs
 [PASS   ] union of the rounds: union of the three rounds identical, byte for byte, to the frozen union
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
-[PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 804 passed in <seconds>s
+[PASS   ] paper numbers: paper numbers: 122 of 122 hold ({'recomputed': 84, 'transcribed': 36, 'sealed': 2})
+[PASS   ] tests: 829 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash 3683c5e6e21714541aa48b52dc5d25df62d416a93ad0a094fb0d5c3d0a69d2fa
+provenance verified: 75 files, chain_hash 85dcac0741eaf190ae7181ae8432d0aba7ab0c5a80070550cae9971a80ca8e29
 ```
 
 To check only the seal (standard library, seconds): `python3 -I make_provenance.py --verify`.
@@ -128,7 +128,7 @@ Every number above is an entry of [`paper_numbers.json`](paper_numbers.json), ti
 |---|---|
 | None of the six audited instruments satisfies the 8 criteria; each disqualification is anchored in the instrument's own documentation | That these six are all the instruments that exist (the list is enumerated, not exhaustive), or that all eight criteria were applied before the audit: part of their use was recorded by an amendment after it |
 | The audit probe passes 10 of 10 controls | That the probe judges relevance: whether an anchor supports a failure remains the author's judgement |
-| 2141 filing documents matched a declared filter and 1122 await human adjudication | That any of them is an incident, a breach or a leak of source code: nobody adjudicated them, and at least 19.5% of the queue's sentences carry litigation language (a lexical proxy) |
+| 2141 filing documents matched a declared filter and 1122 await human adjudication | That any of them is an incident, a breach or a leak of source code: nobody adjudicated them, and about 19.5% of the queue's sentences carry litigation language (a lexical proxy that may undercount or overcount; its false-positive rate was not measured) |
 | The series that "such leaks are becoming more frequent" presupposes does not exist in the audited space | Any estimate of frequency, trend or risk; no incidence series is published, and the exploratory figures carry no inference |
 | The shipped code recomputes every `recomputed` number and the sealed chain from the shipped files | That the search, the screening or the audit can be repeated here: they are frozen evidence, and 36 numbers are transcribed from it |
 
@@ -138,10 +138,10 @@ Every number above is an entry of [`paper_numbers.json`](paper_numbers.json), ti
 
 Three layers and one limit. None of them asks you to trust the author:
 
-1. **Sealed run.** [`runs/`](runs/) holds the manifest with the nine-stage hash chain of the study. `verify_sealed_chain.py` recomputes each stage, the ROOT and the chain head from the leaves: 22 of 66 leaves from shipped files, 12 more from redacted public copies (each checked against the hash of the copy, the sealed hash being affirmed by the manifest; the file names of archive documents are replaced by opaque ids, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); the other 32 are withheld and only affirmed by the manifest. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) says why for each one: 22 are working files (the preregistration among them), 3 hold verbatim filing sentences that may name individuals, 4 are article files that wait for the DOI, 3 are not needed to recompute a number.
+1. **Sealed run.** [`runs/`](runs/) holds the manifest with the nine-stage hash chain of the study. `verify_sealed_chain.py` recomputes each stage, the ROOT and the chain head from the leaves: 22 of 66 leaves from shipped files, 12 more from redacted public copies (each checked against the hash of the copy, the sealed hash being affirmed by the manifest; the file names of archive documents are replaced by opaque ids, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); the other 32 are withheld and only affirmed by the manifest. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) says why for each one: 22 are working files (the preregistration among them), 3 hold verbatim filing sentences that may name individuals, 4 are article files of the sealed run, replaced by the editions in `docs/article/`, 3 are not needed to recompute a number.
 2. **Package seal.** [`SHA256SUMS`](SHA256SUMS) covers 75 files (data, evidence records, tests, checkers) and [`output/provenance.json`](output/provenance.json) holds its chain hash; `python3 -I make_provenance.py --verify` recomputes both with the standard library. The art and the recording in `assets/` stay outside the seal, because the recording shows the chain hash.
-3. **Printed numbers.** [`paper_numbers.json`](paper_numbers.json) ties 112 numbers of the article to a source: 74 recomputed, 36 transcribed (frozen evidence that cannot be re-run offline: the check is that article and record agree, not that the measurement repeats) and 2 sealed hashes.
-4. **Limit.** The seals prove integrity, not date: the sealed chain carries no external timestamp (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); only the last two amendments of the preregistration were stamped, on 2026-12-22, by hash alone with two services (OpenTimestamps, whose proofs are complete, with Bitcoin block attestations, and RFC 3161), in [`timestamps/`](timestamps/README.md). The commits are signed with an SSH key; GitHub shows "Verified" only once that key is registered in the author's account. Release tags are signed with the same key. The preregistration text stays withheld; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) gives the hash of the file and of the bytes before each of its 6 amendments, which show that the text before each amendment is the text that was frozen, not when.
+3. **Printed numbers.** [`paper_numbers.json`](paper_numbers.json) ties 122 numbers of the article to a source: 84 recomputed, 36 transcribed (frozen evidence that cannot be re-run offline: the check is that article and record agree, not that the measurement repeats) and 2 sealed hashes.
+4. **Limit.** The seals prove integrity, not date: the sealed chain carries no external timestamp (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); only the last three amendments of the preregistration (7, 8 and 9) were stamped, on 2026-12-22, by hash alone with two services (OpenTimestamps, whose proofs are complete, with Bitcoin block attestations, and RFC 3161), in [`timestamps/`](timestamps/README.md). The commits are signed with an SSH key; GitHub shows "Verified" only once that key is registered in the author's account. Release tags are signed with the same key. The preregistration text stays withheld; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) gives the hash of the file and of the bytes before each of its 6 amendments, which show that the text before each amendment is the text that was frozen, not when.
 
 ## Layout
 
@@ -155,7 +155,7 @@ data/frozen/                    search results and screening summaries (redacted
 data/derived/                   screening index without sentences, derived from a withheld file
 data/audit/                     records of the instrument audit, the VCDB count and the recall probes
 data/README.md                  data dictionary: what each file is and how to read the class of a filing
-timestamps/                     public timestamps of amendments 7 and 8 (hashes only) and how to verify them
+timestamps/                     public timestamps of amendments 7, 8 and 9 (hashes only) and how to verify them
 scripts/, tools/                the sealed scripts that ship (byte for byte, one redacted), the chain-check wrapper; the screening-index extractor and the redaction tool
 docs/evidence/                  register of sealed leaves, of redacted copies and the preregistration prefix hashes
 docs/adr/                       decisions, one per file

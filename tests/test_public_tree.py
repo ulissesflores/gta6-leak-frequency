@@ -134,12 +134,12 @@ def test_positive_control_the_file_name_check_fires_on_a_listed_name():
 # pinned by the MD5 of the file that carries its DOI (the Zenodo deposit is permanent).
 ARTICLE_DIR = "docs/article/"
 ARTICLE_FILES = {
-    ARTICLE_DIR + "wanted-the-number-nobody-has.en.pdf": "d329f83cfb407920feb0b110131443a8",
-    ARTICLE_DIR + "wanted-the-number-nobody-has.en.docx": "8b20571f74f2ef883aa29eaf9d3c302a",
+    ARTICLE_DIR + "wanted-the-number-nobody-has.en.pdf": "2747e5de333d168f0e6cbfff641e7ff9",
+    ARTICLE_DIR + "wanted-the-number-nobody-has.en.docx": "f833e862450e9658c6acf8677327717f",
     ARTICLE_DIR
-    + "procurado-o-numero-que-ninguem-tem.pt-BR.pdf": "aaa774fb054d2208b501a3e41aa43b19",
+    + "procurado-o-numero-que-ninguem-tem.pt-BR.pdf": "6dee64cc6033ff43332c4273ee8b7ec8",
     ARTICLE_DIR
-    + "procurado-o-numero-que-ninguem-tem.pt-BR.docx": "538ccf05c53bbfb9d98b567c22af2777",
+    + "procurado-o-numero-que-ninguem-tem.pt-BR.docx": "2b13f8543d3a4d7caad2973ee6409db9",
 }
 
 
@@ -386,9 +386,9 @@ def listed_binary_files(notice):
 
 
 def test_binary_files_are_exactly_the_18_listed_in_the_notice():
-    """The tracked binary files are exactly the 18 that the NOTICE table lists."""
+    """The tracked binary files are exactly the 21 that the NOTICE table lists."""
     listed = listed_binary_files((ROOT / "NOTICE").read_text(encoding="utf-8"))
-    assert len(listed) == 18
+    assert len(listed) == 21
     assert binary_files() == listed
 
 

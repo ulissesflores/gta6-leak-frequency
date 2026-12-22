@@ -69,7 +69,7 @@
   },
   {
    "id": "N006",
-   "claim": "Round v2: cells of the grammar",
+   "claim": "Round v2: cells enumerated (385 of the grammar plus one audit query)",
    "sealed_path": "busca.rodadas.1.celulas_enumeradas",
    "printed": "386",
    "value": 386,
@@ -654,7 +654,7 @@
   },
   {
    "id": "N051",
-   "claim": "Release-verb cells in the queue",
+   "claim": "Release-verb textual forms in the queue (14 are exact queries)",
    "printed": "15",
    "value": 15,
    "tol": 0,
@@ -663,11 +663,11 @@
     "file": "output/recomputed-results.json",
     "field": "queue_release_cells.cells"
    },
-   "anchor": "In the adjudication queue, 15 release-verb cells add up to 312 of the 1385 sentences, in 264 filings"
+   "anchor": "In the adjudication queue, 15 release-verb textual forms"
   },
   {
    "id": "N052",
-   "claim": "Sentences of the release-verb cells",
+   "claim": "Sentences of the release-verb textual forms",
    "printed": "312",
    "value": 312,
    "tol": 0,
@@ -676,11 +676,11 @@
     "file": "output/recomputed-results.json",
     "field": "queue_release_cells.sentences"
    },
-   "anchor": "15 release-verb cells add up to 312 of the 1385 sentences, in 264 filings"
+   "anchor": "add up to 312 of the 1385 sentences, in 264 filings"
   },
   {
    "id": "N053",
-   "claim": "Filings of the release-verb cells",
+   "claim": "Filing documents of the release-verb textual forms",
    "printed": "264",
    "value": 264,
    "tol": 0,
@@ -728,7 +728,7 @@
     "file": "output/recomputed-results.json",
     "field": "access_side.occurrences_total"
    },
-   "anchor": "773 of the 827 occurrences are `HYPOTHETICAL`"
+   "anchor": "The 827 occurrences of the v2 cells without a release verb are not 827 independent findings"
   },
   {
    "id": "N057",
@@ -741,7 +741,7 @@
     "file": "output/recomputed-results.json",
     "field": "access_side.occurrences_by_class.HIPOTETICO"
    },
-   "anchor": "773 of the 827 occurrences are `HYPOTHETICAL`"
+   "anchor": "including all 773 `HYPOTHETICAL`"
   },
   {
    "id": "N058",
@@ -754,7 +754,7 @@
     "file": "output/recomputed-results.json",
     "field": "access_side.queue_occurrences"
    },
-   "anchor": "the 54 that reach the queue (43 distinct filings) come from 6 companies"
+   "anchor": "The queue holds 54 occurrences in 43 filings"
   },
   {
    "id": "N059",
@@ -767,7 +767,7 @@
     "file": "output/recomputed-results.json",
     "field": "access_side.queue_filings"
    },
-   "anchor": "the 54 that reach the queue (43 distinct filings) come from 6 companies"
+   "anchor": "The queue holds 54 occurrences in 43 filings"
   },
   {
    "id": "N060",
@@ -780,7 +780,7 @@
     "file": "output/recomputed-results.json",
     "field": "access_side.queue_companies"
    },
-   "anchor": "(43 distinct filings) come from 6 companies, 24 of them from a single cell"
+   "anchor": "in 43 filings from 6 companies"
   },
   {
    "id": "N061",
@@ -793,7 +793,7 @@
     "file": "output/recomputed-results.json",
     "field": "access_side.largest_cell_occurrences"
    },
-   "anchor": "come from 6 companies, 24 of them from a single cell"
+   "anchor": "accounts for 24"
   },
   {
    "id": "N062",
@@ -850,15 +850,15 @@
   {
    "id": "N066",
    "claim": "Fisher exact p, round v2 (two-sided)",
-   "printed": ".69",
-   "value": 0.69,
-   "tol": 0.005,
+   "printed": ".689",
+   "value": 0.689,
+   "tol": 0.0005,
    "class": "recomputed",
    "source": {
     "file": "output/recomputed-results.json",
     "field": "release_contrast.v2.fisher_p"
    },
-   "anchor": "two-tailed Fisher's exact test of ***p* = .69**"
+   "anchor": "two-tailed Fisher's exact test of ***p* = .689**"
   },
   {
    "id": "N067",
@@ -901,7 +901,7 @@
   },
   {
    "id": "N070",
-   "claim": "Queue filings in the packaged-software class (SIC 7372)",
+   "claim": "Screened filings in the packaged-software class (SIC 7372), whole union (the queue has 1122, all of them in this class)",
    "printed": "2139",
    "value": 2139,
    "tol": 0,
@@ -1393,7 +1393,7 @@
     "file": "output/recomputed-results.json",
     "field": "access_side.occurrences_by_class.OCORRIDO"
    },
-   "anchor": "(10 `OCCURRED`, 44 `DOUBTFUL`)"
+   "anchor": "54 and 10 with the audit query"
   },
   {
    "id": "N108",
@@ -1406,7 +1406,7 @@
     "file": "output/recomputed-results.json",
     "field": "access_side.occurrences_by_class.DUVIDOSO"
    },
-   "anchor": "(10 `OCCURRED`, 44 `DOUBTFUL`)"
+   "anchor": "(9 `OCCURRED`, 44 `DOUBTFUL`; 54 and 10"
   },
   {
    "id": "N109",
@@ -1459,6 +1459,136 @@
     "field": "vcdb.count_2024"
    },
    "anchor": "1939 incidents in 2013, 6 in 2022, 749 in 2023, 10 in 2024"
+  },
+  {
+   "id": "N113",
+   "claim": "Round v2: cells of the sealed grammar (without the audit query)",
+   "printed": "385",
+   "value": 385,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.grammar_cells"
+   },
+   "anchor": "385 from the grammar and one audit query outside it"
+  },
+  {
+   "id": "N114",
+   "claim": "Round v2, without the audit query: cells without a release verb that yielded",
+   "printed": "6",
+   "value": 6,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.without_audit_query.other_cells_yielding"
+   },
+   "anchor": "without it, 6 of 280 cells yielded (2.14%)"
+  },
+  {
+   "id": "N115",
+   "claim": "Round v2, without the audit query: cells without a release verb",
+   "printed": "280",
+   "value": 280,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.without_audit_query.other_cells"
+   },
+   "anchor": "without it, 6 of 280 cells yielded (2.14%)"
+  },
+  {
+   "id": "N116",
+   "claim": "Round v2, without the audit query: yield rate of the other cells (percent)",
+   "printed": "2.14",
+   "value": 2.14,
+   "tol": 0.005,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.without_audit_query.other_rate_pct"
+   },
+   "anchor": "without it, 6 of 280 cells yielded (2.14%)"
+  },
+  {
+   "id": "N117",
+   "claim": "Round v2, without the audit query: ratio between the two rates",
+   "printed": "2.25",
+   "value": 2.25,
+   "tol": 0.005,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.without_audit_query.rate_ratio"
+   },
+   "anchor": "the ratio between rates is 2.25"
+  },
+  {
+   "id": "N118",
+   "claim": "Round v2, without the audit query: Fisher exact p (two-sided)",
+   "printed": ".679",
+   "value": 0.679,
+   "tol": 0.0005,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "release_contrast.v2.without_audit_query.fisher_p"
+   },
+   "anchor": "the Fisher *p* is .679"
+  },
+  {
+   "id": "N119",
+   "claim": "Access side: occurrences that come from the audit query",
+   "printed": "774",
+   "value": 774,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.audit_query_occurrences"
+   },
+   "anchor": "774 come from one audit query"
+  },
+  {
+   "id": "N120",
+   "claim": "Access side without the audit query: occurrences",
+   "printed": "53",
+   "value": 53,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.without_audit_query.occurrences_total"
+   },
+   "anchor": "Without it there are 53 occurrences"
+  },
+  {
+   "id": "N121",
+   "claim": "Access side without the audit query: occurrences classified OCCURRED",
+   "printed": "9",
+   "value": 9,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "access_side.without_audit_query.occurrences_by_class.OCORRIDO"
+   },
+   "anchor": "(44 `DOUBTFUL`, 9 `OCCURRED`, none hypothetical)"
+  },
+  {
+   "id": "N122",
+   "claim": "Release-verb cells in the queue that are exact queries of a round",
+   "printed": "14",
+   "value": 14,
+   "tol": 0,
+   "class": "recomputed",
+   "source": {
+    "file": "output/recomputed-results.json",
+    "field": "queue_release_cells.cells_exact_queries"
+   },
+   "anchor": "(14 exact queries: the form"
   }
  ]
 }

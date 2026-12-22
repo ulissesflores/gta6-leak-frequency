@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-it-dark.svg">
-  <img src="assets/brand/banner-it-light.svg" width="100%" alt="Frequenza delle fughe di codice sorgente e di materiale pre-rilascio: un audit degli strumenti che la misurerebbero. 6 su 6 strumenti squalificati, 10 su 10 controlli superati, un risultato negativo; criteri preregistrati, catena di hash SHA-256, 112 numeri dell'articolo legati alla fonte">
+  <img src="assets/brand/banner-it-light.svg" width="100%" alt="Frequenza delle fughe di codice sorgente e di materiale pre-rilascio: un audit degli strumenti che la misurerebbero. 6 su 6 strumenti squalificati, 10 su 10 controlli superati, un risultato negativo; criteri preregistrati, catena di hash SHA-256, 122 numeri dell'articolo legati alla fonte">
 </picture>
 
 <h3>Nessuno strumento sottoposto ad audit conta le fughe di codice sorgente e di materiale pre-rilascio, quindi non esiste una serie di dati che consenta di verificare l'affermazione che tali fughe siano sempre più frequenti. Questo pacchetto raccoglie l'evidenza sigillata, i dati congelati che si possono pubblicare e tutte le verifiche, così non dovete fidarvi della parola dell'autore.</h3>
@@ -12,7 +12,7 @@
 [![Codice: Apache-2.0](https://img.shields.io/badge/codice-Apache--2.0-blue.svg)](LICENSE)
 [![Dati e testo: CC BY 4.0](https://img.shields.io/badge/dati_e_testo-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 o successivo](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![804 test superati](https://img.shields.io/badge/test-804_passing-brightgreen.svg)](tests/)
+[![829 test superati](https://img.shields.io/badge/test-829_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![Conforme a REUSE](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
@@ -33,7 +33,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/demo/verify-dark.gif">
-  <img src="assets/demo/verify-light.gif" width="100%" alt="Registrazione del terminale: make_provenance.py --verify conferma il sigillo del pacchetto; poi run_all.py ricalcola la catena sigillata, ricostruisce l'unione delle tre ricerche, ricalcola ogni conteggio, verifica i 112 numeri dell'articolo, esegue i test e termina con ALL STEPS PASSED, 1 skipped (input withheld)">
+  <img src="assets/demo/verify-light.gif" width="100%" alt="Registrazione del terminale: make_provenance.py --verify conferma il sigillo del pacchetto; poi run_all.py ricalcola la catena sigillata, ricostruisce l'unione delle tre ricerche, ricalcola ogni conteggio, verifica i 122 numeri dell'articolo, esegue i test e termina con ALL STEPS PASSED, 1 skipped (input withheld)">
 </picture>
 <p align="center"><sub>Esecuzione reale, registrata con <a href="https://github.com/charmbracelet/vhs">vhs</a> dagli script in <a href="assets/demo">assets/demo</a> dopo il sigillo finale. Il terminale è in inglese in tutte le lingue.</sub></p>
 
@@ -63,7 +63,7 @@ L'Appendice B dell'articolo elenca ciò che viene distribuito e ciò che non vie
 1. **Un risultato negativo con una catena di custodia documentata.** Sei strumenti candidati sottoposti ad audit rispetto a otto criteri della preregistrazione: 6 su 6 squalificati. Ogni verdetto è ancorato a una frase della documentazione dello strumento stesso, con l'indirizzo e lo SHA-256 del documento ([`data/audit/`](data/audit/)).
 2. **Uno strumento di verifica dell'audit che può fallire.** 10 su 10 controlli sono superati, tra cui uno che inietta un verdetto `REAL` in uno strumento e deve riaprire la questione (codice di uscita 2), e 715 interrogazioni pre-rilascio non corrispondono all'unico caso noto.
 3. **Conteggi che non sono incidenti.** Una ricerca per filtro dichiarato nell'archivio pubblico della SEC ha vagliato 2141 documenti (1935 depositi distinti) e ne ha messi 1122 (982 depositi), di 271 organizzazioni, in una coda di valutazione umana. Il pacchetto li chiama corrispondenze; nessuno li ha valutati.
-4. **Un pacchetto che si verifica da solo.** La catena di hash dell'esecuzione sigillata viene ricalcolata dai file distribuiti (22 foglie su 66 dai file distribuiti e 12 da copie pubbliche con dati identificativi oscurati; le altre 32 hanno hash dichiarati dal manifest e non verificabili localmente), e 112 numeri dell'articolo sono legati a un file sorgente (74 ricalcolati, 36 trascritti dalle evidenze documentali, 2 hash sigillati).
+4. **Un pacchetto che si verifica da solo.** La catena di hash dell'esecuzione sigillata viene ricalcolata dai file distribuiti (22 foglie su 66 dai file distribuiti e 12 da copie pubbliche con dati identificativi oscurati; le altre 32 hanno hash dichiarati dal manifest e non verificabili localmente), e 122 numeri dell'articolo sono legati a un file sorgente (84 ricalcolati, 36 trascritti dalle evidenze documentali, 2 hash sigillati).
 
 ## In sintesi
 
@@ -94,10 +94,10 @@ Output atteso (il tempo varia; la fase di selezione viene omessa perché richied
 [PASS   ] union of the rounds: union of the three rounds identical, byte for byte, to the frozen union
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
-[PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 804 passed in <seconds>s
+[PASS   ] paper numbers: paper numbers: 122 of 122 hold ({'recomputed': 84, 'transcribed': 36, 'sealed': 2})
+[PASS   ] tests: 829 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash 3683c5e6e21714541aa48b52dc5d25df62d416a93ad0a094fb0d5c3d0a69d2fa
+provenance verified: 75 files, chain_hash 85dcac0741eaf190ae7181ae8432d0aba7ab0c5a80070550cae9971a80ca8e29
 ```
 
 Per verificare solo il sigillo (libreria standard, secondi): `python3 -I make_provenance.py --verify`.
@@ -130,7 +130,7 @@ Ogni numero qui sopra è una voce di [`paper_numbers.json`](paper_numbers.json),
 |---|---|
 | Nessuno dei sei strumenti sottoposti ad audit soddisfa gli 8 criteri; ogni squalifica è ancorata alla documentazione dello strumento stesso | Che questi sei siano tutti gli strumenti esistenti (l'elenco è esplicito ma non esaustivo), o che tutti e otto i criteri siano stati applicati prima dell'audit: parte del loro uso è stata registrata da un emendamento successivo |
 | Lo strumento di verifica dell'audit supera 10 su 10 controlli | Che lo strumento giudichi la pertinenza: spetta all'autore stabilire se il passo citato giustifichi il giudizio di non conformità |
-| 2141 documenti hanno soddisfatto i criteri di un filtro dichiarato e 1122 attendono la valutazione umana | Che uno qualsiasi sia un incidente, una violazione o una fuga di codice sorgente: nessuno li ha valutati, e almeno il 19,5% delle frasi della coda contiene terminologia relativa a controversie legali (un indicatore lessicale) |
+| 2141 documenti hanno soddisfatto i criteri di un filtro dichiarato e 1122 attendono la valutazione umana | Che uno qualsiasi sia un incidente, una violazione o una fuga di codice sorgente: nessuno li ha valutati, e circa il 19,5% delle frasi della coda contiene terminologia relativa a controversie legali (un indicatore lessicale che può sottostimare o sovrastimare; il tasso di falsi positivi non è stato misurato) |
 | La serie temporale presupposta dall'affermazione secondo cui tali fughe sono sempre più frequenti non esiste nello spazio sottoposto ad audit | Alcuna stima di frequenza, tendenza o rischio; nessuna serie di incidenza è pubblicata, e i dati esplorativi non consentono di trarre conclusioni inferenziali |
 | Il codice distribuito ricalcola ogni numero `recomputed` e la catena sigillata dai file distribuiti | Che la ricerca, il vaglio o l'audit si possano ripetere qui: sono evidenza congelata, e 36 numeri ne sono trascritti |
 
@@ -140,10 +140,10 @@ Ogni numero qui sopra è una voce di [`paper_numbers.json`](paper_numbers.json),
 
 Tre livelli e un limite. Nessuno chiede di fidarsi dell'autore:
 
-1. **Esecuzione sigillata.** [`runs/`](runs/) contiene il manifesto con la catena di hash a nove fasi dello studio. `verify_sealed_chain.py` ricalcola ogni fase, il ROOT e la testa della catena dalle foglie: 22 foglie su 66 provengono da file distribuiti, altre 12 da copie pubbliche con dati identificativi oscurati (ciascuna verificata con l'hash della copia, mentre l'hash sigillato è affermato dal manifesto; i nomi di file dei documenti diventano identificatori opachi, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); le altre 32 sono trattenute, con hash dichiarati dal manifest e non verificabili localmente. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) indica il motivo di ciascuna: 22 sono file di lavoro (la preregistrazione tra questi), 3 contengono frasi letterali di documenti che possono nominare persone, 4 sono file dell'articolo che attendono il DOI, 3 non servono per ricalcolare un numero.
+1. **Esecuzione sigillata.** [`runs/`](runs/) contiene il manifesto con la catena di hash a nove fasi dello studio. `verify_sealed_chain.py` ricalcola ogni fase, il ROOT e la testa della catena dalle foglie: 22 foglie su 66 provengono da file distribuiti, altre 12 da copie pubbliche con dati identificativi oscurati (ciascuna verificata con l'hash della copia, mentre l'hash sigillato è affermato dal manifesto; i nomi di file dei documenti diventano identificatori opachi, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); le altre 32 sono trattenute, con hash dichiarati dal manifest e non verificabili localmente. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) indica il motivo di ciascuna: 22 sono file di lavoro (la preregistrazione tra questi), 3 contengono frasi letterali di documenti che possono nominare persone, 4 sono file dell'articolo dell'esecuzione sigillata, sostituiti dalle edizioni in `docs/article/`, 3 non servono per ricalcolare un numero.
 2. **Sigillo del pacchetto.** [`SHA256SUMS`](SHA256SUMS) copre 75 file (dati, registri di evidenza, test, verificatori) e [`output/provenance.json`](output/provenance.json) contiene il suo hash di catena; `python3 -I make_provenance.py --verify` ricalcola entrambi con la sola libreria standard. L'arte e la registrazione in `assets/` restano fuori dal sigillo, perché la registrazione mostra l'hash di catena.
-3. **Numeri stampati.** [`paper_numbers.json`](paper_numbers.json) lega 112 numeri dell'articolo a una fonte: 74 ricalcolati, 36 trascritti (evidenza congelata che non si può rifare offline: si verifica che articolo e registro concordino, non che la misura si ripeta) e 2 hash sigillati.
-4. **Limite.** I sigilli provano l'integrità, non la data: la catena sigillata non ha un marcatore temporale esterno (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); solo gli ultimi due emendamenti della preregistrazione sono stati marcati, il 2026-12-22, con il solo hash e su due servizi (OpenTimestamps, le cui prove sono complete, con attestazione in blocchi Bitcoin, e RFC 3161), in [`timestamps/`](timestamps/README.md). I commit sono firmati con una chiave SSH; GitHub mostra "Verified" solo quando quella chiave è registrata nell'account dell'autore. I tag di release sono firmati con la stessa chiave. Il testo della preregistrazione non viene reso pubblico; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) riporta l'hash del file e quello dei byte che precedono ciascuno dei suoi 6 emendamenti, i quali mostrano che il testo precedente a ogni emendamento è quello che fu congelato, non quando.
+3. **Numeri stampati.** [`paper_numbers.json`](paper_numbers.json) lega 122 numeri dell'articolo a una fonte: 84 ricalcolati, 36 trascritti (evidenza congelata che non si può rifare offline: si verifica che articolo e registro concordino, non che la misura si ripeta) e 2 hash sigillati.
+4. **Limite.** I sigilli provano l'integrità, non la data: la catena sigillata non ha un marcatore temporale esterno (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); solo gli ultimi tre emendamenti della preregistrazione (7, 8 e 9) sono stati marcati, il 2026-12-22, con il solo hash e su due servizi (OpenTimestamps, le cui prove sono complete, con attestazione in blocchi Bitcoin, e RFC 3161), in [`timestamps/`](timestamps/README.md). I commit sono firmati con una chiave SSH; GitHub mostra "Verified" solo quando quella chiave è registrata nell'account dell'autore. I tag di release sono firmati con la stessa chiave. Il testo della preregistrazione non viene reso pubblico; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) riporta l'hash del file e quello dei byte che precedono ciascuno dei suoi 6 emendamenti, i quali mostrano che il testo precedente a ogni emendamento è quello che fu congelato, non quando.
 
 ## Struttura
 
@@ -157,7 +157,7 @@ data/frozen/                    risultati di ricerca e riepiloghi di vaglio (cop
 data/derived/                   indice di vaglio senza frasi, derivato da un file trattenuto
 data/audit/                     registri dell'audit degli strumenti, del conteggio VCDB e delle sonde di recall
 data/README.md                  dizionario dei dati: che cos'è ogni file e come leggere la classe di un documento
-timestamps/                     marcature temporali pubbliche degli emendamenti 7 e 8 (solo hash) e come verificarle
+timestamps/                     marcature temporali pubbliche degli emendamenti 7, 8 e 9 (solo hash) e come verificarle
 scripts/, tools/                gli script sigillati che si distribuiscono (byte per byte, uno con informazioni omesse) e il wrapper di verifica della catena; l'estrattore dell'indice di vaglio e lo strumento di oscuramento dei dati
 docs/evidence/                  registro delle foglie sigillate, delle copie con dati identificativi oscurati e hash dei prefissi della preregistrazione
 docs/adr/                       decisioni, una per file

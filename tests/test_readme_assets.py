@@ -16,8 +16,8 @@ them with the entries of ``paper_numbers.json``, which are themselves tied to th
 - card (c): 2141 filings (N016), 719, 403 and 1019 by class (N020 to N022), 1122 in the human
   queue (N017) from 271 organizations (N018);
 - card (d), exploratory: 63 queue filings with a source-code query (N047), 1 of 105 against 7 of
-  281 (N033 to N036), Fisher p of 0.69 (N066);
-- banner footer: the number of article numbers tied to a source (112, with their three classes);
+  281 (N033 to N036), Fisher p of 0.69 (N066, printed .689 in the article);
+- banner footer: the number of article numbers tied to a source (122, with their three classes);
 - audit figure: the failed criteria of each instrument, in the probe reading and in the text
   reading, as in the audit file, and the cross-check with Box 1 of the article.
 
@@ -76,7 +76,7 @@ TITLES = {
     "it": "Ricercato: il numero che nessuno ha. La fuga di GTA VI e sei strumenti che non contano fughe di questo tipo",
     "he": "מבוקש: המספר שאין לאף אחד. הדלפת GTA VI ושישה מכשירי מדידה שאינם סופרים הדלפות מסוג זה",
 }
-HEADLINE = ("2141", "1122", "271", "715", "63", "719", "403", "1019", "112", "74", "36")
+HEADLINE = ("2141", "1122", "271", "715", "63", "719", "403", "1019", "122", "84", "36")
 
 
 def _make_brand():
@@ -133,13 +133,15 @@ def test_exploratory_card_matches_the_article():
     with_verb, with_yield, without, without_yield, p = D["release"]
     assert (with_verb, with_yield) == (_value("N033"), _value("N034")) == (105, 1)
     assert (without, without_yield) == (_value("N035"), _value("N036")) == (281, 7)
-    assert round(p, 2) == _value("N066") == 0.69
+    assert (
+        round(p, 2) == round(_value("N066"), 2) == 0.69
+    )  # the card shows two places, the article three
 
 
 def test_article_number_inventory_counts():
-    """The banner footer counts 112 article numbers: 74 recomputed, 36 transcribed, 2 sealed."""
-    assert D["article_numbers"] == len(NUMBERS) == 112
-    assert D["article_numbers_by_class"] == {"recomputed": 74, "transcribed": 36, "sealed": 2}
+    """The banner footer counts 122 article numbers: 84 recomputed, 36 transcribed, 2 sealed."""
+    assert D["article_numbers"] == len(NUMBERS) == 122
+    assert D["article_numbers_by_class"] == {"recomputed": 84, "transcribed": 36, "sealed": 2}
 
 
 def test_audit_figure_matches_box_1_of_the_article():

@@ -535,7 +535,7 @@
    "size": 90554,
    "status": "withheld",
    "category": "superseded",
-   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B."
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ from it in the version line, the DOI paragraph and the Amendment 9 line of the Technical Note, one verb tense in Appendix B, the Introduction paragraph on the case, one added reference, two file paths, and the wording fixes of the final reader round (see docs/article/EDITIONS.json)."
   },
   {
    "path": "docs/paper/paper-final-en.pdf",
@@ -544,7 +544,7 @@
    "size": 540390,
    "status": "withheld",
    "category": "superseded",
-   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B."
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ from it in the version line, the DOI paragraph and the Amendment 9 line of the Technical Note, one verb tense in Appendix B, the Introduction paragraph on the case, one added reference, two file paths, and the wording fixes of the final reader round (see docs/article/EDITIONS.json)."
   },
   {
    "path": "docs/paper/paper-final.docx",
@@ -553,7 +553,7 @@
    "size": 93037,
    "status": "withheld",
    "category": "superseded",
-   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B."
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ from it in the version line, the DOI paragraph and the Amendment 9 line of the Technical Note, one verb tense in Appendix B, the Introduction paragraph on the case, one added reference, two file paths, and the wording fixes of the final reader round (see docs/article/EDITIONS.json)."
   },
   {
    "path": "docs/paper/paper-final.pdf",
@@ -562,7 +562,7 @@
    "size": 593040,
    "status": "withheld",
    "category": "superseded",
-   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B."
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ from it in the version line, the DOI paragraph and the Amendment 9 line of the Technical Note, one verb tense in Appendix B, the Introduction paragraph on the case, one added reference, two file paths, and the wording fixes of the final reader round (see docs/article/EDITIONS.json)."
   }
  ]
 }

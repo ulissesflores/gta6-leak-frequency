@@ -89,7 +89,7 @@
  "litigation_by_cell": {
   "queue_filings": 1122,
   "queue_organizations": 271,
-  "proxy": "lexical litigation marker inside the matched sentence; a declared proxy, not a criterion; undercounts because the screening keeps the sentence and not its paragraph",
+  "proxy": "lexical litigation marker inside the matched sentence; a declared proxy, not a criterion; may undercount (the screening keeps the sentence and not its paragraph) or overcount (a marker in a sentence that is not litigation); its false-positive rate was not measured",
   "top_cells": [
    {
     "cell": "misappropriated trade secrets",

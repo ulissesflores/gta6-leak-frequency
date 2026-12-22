@@ -1379,7 +1379,7 @@ z
     </g>
    </g>
    <g id="text_4">
-    <!-- Critérios pré-registrados · cadeia de hash SHA-256 · 112 números do artigo ligados à fonte -->
+    <!-- Critérios pré-registrados · cadeia de hash SHA-256 · 122 números do artigo ligados à fonte -->
     <g style="fill: #57606a" transform="translate(232 190) scale(0.14 -0.14)">
      <defs>
       <path id="DejaVuSans-26" d="M 4122 4306 
@@ -1714,7 +1714,7 @@ z
      <use xlink:href="#DejaVuSans-79" transform="translate(2565.359375 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(2597.140625 0)"/>
      <use xlink:href="#DejaVuSans-14" transform="translate(2628.921875 0)"/>
-     <use xlink:href="#DejaVuSans-14" transform="translate(2692.546875 0)"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(2692.546875 0)"/>
      <use xlink:href="#DejaVuSans-15" transform="translate(2756.171875 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(2819.796875 0)"/>
      <use xlink:href="#DejaVuSans-51" transform="translate(2851.578125 0)"/>

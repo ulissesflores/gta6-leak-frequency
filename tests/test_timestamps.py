@@ -9,7 +9,7 @@ or ``python run_all.py`` for the full run.
 
 Status
 ------
-Written on 2026-12-22 with the timestamps of amendments 7 and 8; runs offline (it checks that the
+Written on 2026-12-22 with the timestamps of amendments 7, 8 and 9; runs offline (it checks that the
 digest of each hash file is inside its OpenTimestamps proof and its RFC 3161 request and reply, not
 the signatures: ``timestamps/README.md`` has the commands for those).
 
@@ -25,7 +25,7 @@ import pytest
 from common import ROOT
 
 FOLDER = ROOT / "timestamps"
-AMENDMENTS = ("07", "08")
+AMENDMENTS = ("07", "08", "09")
 
 
 def hash_file(n):
@@ -57,10 +57,10 @@ def test_the_stamped_object_is_the_hash_file(n):
         assert digest in raw, suffix
 
 
-def test_the_two_amendments_have_different_hashes_and_the_text_is_not_shipped():
-    """The two hashes differ, and no file carries the text of an amendment."""
-    first, second = (hash_file(n).read_text().split()[0] for n in AMENDMENTS)
-    assert first != second
+def test_the_amendments_have_different_hashes_and_the_text_is_not_shipped():
+    """The hashes differ, and no file carries the text of an amendment."""
+    hashes = [hash_file(n).read_text().split()[0] for n in AMENDMENTS]
+    assert len(set(hashes)) == len(hashes)
     assert not [p for p in FOLDER.iterdir() if p.suffix == ".md" and p.name != "README.md"]
 
 

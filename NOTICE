@@ -87,7 +87,7 @@ package and carry no copyright claim of its author. Free TSA's pages declare no 
 the files (checked 2026-12-22 at https://freetsa.org/index_en.php and
 https://freetsa.org/freetsa.html), so none is stated here (LICENSES/LicenseRef-Third-Party-Certificate.txt).
 
-Binary files. The package ships exactly these 18 binary files, each for a stated purpose; a test
+Binary files. The package ships exactly these 21 binary files, each for a stated purpose; a test
 (tests/test_public_tree.py) fails if any other binary file appears in the tree.
 
 | Path | Kind | Purpose |
@@ -106,10 +106,13 @@ Binary files. The package ships exactly these 18 binary files, each for a stated
 | assets/demo/verify-dark.gif | GIF | recording of the verification, dark terminal |
 | timestamps/AMENDMENT-07-2026-12-22.md.sha256.ots | OpenTimestamps proof | time proof of the hash of amendment 7 |
 | timestamps/AMENDMENT-08-2026-12-22.md.sha256.ots | OpenTimestamps proof | time proof of the hash of amendment 8 |
+| timestamps/AMENDMENT-09-2026-12-22.md.sha256.ots | OpenTimestamps proof | time proof of the hash of amendment 9 |
 | timestamps/AMENDMENT-07-2026-12-22.md.sha256.tsq | RFC 3161 request | request for the time stamp of amendment 7 |
 | timestamps/AMENDMENT-08-2026-12-22.md.sha256.tsq | RFC 3161 request | request for the time stamp of amendment 8 |
+| timestamps/AMENDMENT-09-2026-12-22.md.sha256.tsq | RFC 3161 request | request for the time stamp of amendment 9 |
 | timestamps/AMENDMENT-07-2026-12-22.md.sha256.tsr | RFC 3161 reply | signed time stamp of amendment 7 |
 | timestamps/AMENDMENT-08-2026-12-22.md.sha256.tsr | RFC 3161 reply | signed time stamp of amendment 8 |
+| timestamps/AMENDMENT-09-2026-12-22.md.sha256.tsr | RFC 3161 reply | signed time stamp of amendment 9 |
 
 Not distributed: the PDF and DOCX of the article in the sealed run (replaced by the editions in docs/article/), the preregistration file and the other
 sealed files listed as withheld in docs/evidence/sealed-leaves.json (the file gives, for each, the

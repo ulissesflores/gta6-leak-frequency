@@ -1,5 +1,6 @@
 {
  "access_side": {
+  "audit_query_occurrences": 774,
   "largest_cell": "managed to access certain of our source code",
   "largest_cell_occurrences": 24,
   "occurrences_by_class": {
@@ -10,7 +11,14 @@
   "occurrences_total": 827,
   "queue_companies": 6,
   "queue_filings": 43,
-  "queue_occurrences": 54
+  "queue_occurrences": 54,
+  "without_audit_query": {
+   "occurrences_by_class": {
+    "DUVIDOSO": 44,
+    "OCORRIDO": 9
+   },
+   "occurrences_total": 53
+  }
  },
  "coverage": {
   "cap_value": 10000,
@@ -97,6 +105,7 @@
    "v2": 1,
    "v3": 13
   },
+  "cells_exact_queries": 14,
   "filings": 264,
   "sentences": 312
  },
@@ -120,8 +129,11 @@
  },
  "release_contrast": {
   "v2": {
+   "audit_query_cells": 1,
+   "audit_query_documents_in_window": 774,
    "cells": 386,
    "fisher_p": 0.689,
+   "grammar_cells": 385,
    "other_cells": 281,
    "other_cells_yielding": 7,
    "other_rate_pct": 2.49,
@@ -129,13 +141,23 @@
    "release_cells": 105,
    "release_cells_yielding": 1,
    "release_rate_pct": 0.95,
+   "without_audit_query": {
+    "fisher_p": 0.679,
+    "other_cells": 280,
+    "other_cells_yielding": 6,
+    "other_rate_pct": 2.14,
+    "rate_ratio": 2.25
+   },
    "yielding_release_cells": [
     "\"released our source code\""
    ]
   },
   "v3": {
+   "audit_query_cells": 0,
+   "audit_query_documents_in_window": 0,
    "cells": 275,
    "fisher_p": 0.437,
+   "grammar_cells": 275,
    "other_cells": 200,
    "other_cells_yielding": 26,
    "other_rate_pct": 13.0,
@@ -143,6 +165,13 @@
    "release_cells": 75,
    "release_cells_yielding": 13,
    "release_rate_pct": 17.33,
+   "without_audit_query": {
+    "fisher_p": 0.437,
+    "other_cells": 200,
+    "other_cells_yielding": 26,
+    "other_rate_pct": 13.0,
+    "rate_ratio": 0.75
+   },
    "yielding_release_cells": [
     "\"confidential information was disclosed\"",
     "\"confidential information was released\"",
