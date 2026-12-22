@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Replication outputs (rebuilt by run_all.py; never sealed)
+output/replication/
+
+# The article enters only with its DOI (the Zenodo deposit is permanent)
+docs/paper/
+docs/**/*.pdf
+docs/**/*.docx
+
+# OS
+.DS_Store
+
+# Local environment of uv (the package has no installable code; requirements.lock is the lock)
+uv.lock

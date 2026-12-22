@@ -1,0 +1,119 @@
+Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it.
+Replication package: the sealed hash chain of the study, the frozen search and screening data that
+can be published, the records of the instrument audit, and the checks that recompute every number
+of the article from these files.
+Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+
+Licenses (see LICENSES/):
+- Code (every .py, .sh and .ipynb file, and every .yml file except the three issue forms below,
+  including the sealed scripts under scripts/): Apache-2.0 (LICENSES/Apache-2.0.txt; copy in LICENSE).
+- Text, tables, figures and data (the README, REPRODUCIBILITY.md, docs/, the JSON and JSONL data,
+  the SVG and PNG figures, the Markdown tables), and the three issue forms
+  .github/ISSUE_TEMPLATE/config.yml, bug_report.yml and result_mismatch.yml, which are community text
+  and carry a CC-BY-4.0 header although they are .yml files: CC-BY-4.0 (LICENSES/CC-BY-4.0.txt).
+  The Code of Conduct (CODE_OF_CONDUCT.md and its translations in docs/community/) adapts the
+  Contributor Covenant 2.1 (CC BY 4.0, Coraline Ada Ehmke) and carries her copyright as well; the
+  other community files are the author's own.
+
+Codex Hash Research Laboratory mark (assets/brand/lab-lockup-light.png, the laboratory's original
+file, and assets/brand/lab-lockup-dark.png, derived from it by assets/brand/make_brand.py): all
+rights reserved; outside the Apache-2.0 and CC-BY-4.0 licenses (LICENSES/LicenseRef-Codex-Hash-mark.txt).
+The README art drawn by code (banners, finding cards, audit figure) and the terminal recordings
+(assets/demo/*.gif) are CC-BY-4.0; the VHS scripts next to them are code (Apache-2.0).
+
+Third-party material. The search and screening data come from the public full-text search of the
+U.S. Securities and Exchange Commission's EDGAR archive and carry the identifiers, dates and
+counts the search returned, not the filings themselves. Three data files quote third-party text,
+each short and verbatim, to let a reader check a claim: data/audit/instrument-audit.json (a phrase
+from each document the audit read), data/audit/probes.json (the control phrases taken from the
+quarterly report the study starts from) and data/derived/release-cell-sentences.jsonl (one
+sentence, repeated in 13 filings of one company). Each document is identified by its address or
+accession number and is not redistributed. Those 20 quotations (table below) are the property of
+their authors and are OUTSIDE the licence of this package: the CC-BY-4.0 of the data covers the
+author's own records, counts and field values, not these quotations, which are reproduced only to
+let the claim be checked. The VERIS Community Database is published under CC-BY-SA-4.0; its tarball is not
+redistributed, only the counts measured on it.
+
+Quoted third-party phrases. Rows 1 to 15 are in data/audit/instrument-audit.json (`anchors`;
+criteria K1 to K7b of the audit); rows 16 to 20 are described after the table:
+
+| # | Criterion | Phrase (verbatim, 25 words at most) | Author, year, work | Address |
+|---|---|---|---|---|
+| 1 | K7 | "Attack conducted by nation state" | EuRepoC (European Repository of Cyber Incidents), 2023, Codebook, version 1.2 | https://eurepoc.eu/wp-content/uploads/2023/07/EuRepoC_Codebook_1_2.pdf |
+| 2 | K7 | "For private / commercial targets: non-sensitive information" | EuRepoC (European Repository of Cyber Incidents), 2023, Codebook, version 1.2 | https://eurepoc.eu/wp-content/uploads/2023/07/EuRepoC_Codebook_1_2.pdf |
+| 3 | K5 | "all registrants other than smaller reporting companies must begin complying on December 18, 2023" | U.S. Securities and Exchange Commission, 2023, Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure, Release 33-11216 (final rule) | https://www.sec.gov/files/rules/final/2023/33-11216.pdf |
+| 4 | K7 | "any cybersecurity incident they experience that is determined to be material" | U.S. Securities and Exchange Commission, 2023, Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure, Release 33-11216 (final rule) | https://www.sec.gov/files/rules/final/2023/33-11216.pdf |
+| 5 | K6 | "Complainant is identified as the individual filing a complaint." | Federal Bureau of Investigation, Internet Crime Complaint Center, 2025, Internet Crime Report 2024 | https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf |
+| 6 | K4 | "Statistics are an assessment taken at a point in time, which may change." | Federal Bureau of Investigation, Internet Crime Complaint Center, 2025, Internet Crime Report 2024 | https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf |
+| 7 | K7b | "All location-based reports are generated from information entered when known/provided by the complainant." | Federal Bureau of Investigation, Internet Crime Complaint Center, 2025, Internet Crime Report 2024 | https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf |
+| 8 | K4 | "we make no claim that the findings of this report are representative of all data breaches in all organizations at all times" | Verizon, 2025, Data Breach Investigations Report (2025 edition) | https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf |
+| 9 | K4 | "Because data contributors come and go" | Verizon, 2025, Data Breach Investigations Report (2025 edition) | https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf |
+| 10 | K6 | "All contributors received instruction to omit any information that might identify organizations or individuals involved." | Verizon, 2025, Data Breach Investigations Report (2025 edition) | https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf |
+| 11 | K4 | "WARNING ON SAMPLING" | VERIS Community Database project (Verizon Risk Team, GitHub vz-risk), undated, VCDB README | https://raw.githubusercontent.com/vz-risk/VCDB/master/README.md |
+| 12 | K4 | "Most VCDB issues are chosen randomly (with a preferences for those in the last year), however we specifically select healthcare issues and some priority incidents." | VERIS Community Database project (Verizon Risk Team, GitHub vz-risk), undated, VCDB README | https://raw.githubusercontent.com/vz-risk/VCDB/master/README.md |
+| 13 | K1 | "Encoded by AI" | VERIS Community Database project (Verizon Risk Team, GitHub vz-risk), undated, VCDB README | https://raw.githubusercontent.com/vz-risk/VCDB/master/README.md |
+| 14 | K7 | "events which have or could have resulted in significant financial judgments or financial loss to corporate entities." | Advisen Ltd. (Zywave), 2017, Advisen Cyber Dataset (product sheet) | https://www.advisenltd.com/wp-content/uploads/2017/01/201701_Advisen-Cyber-Dataset.pdf |
+| 15 | K3 | "the Cyber Data Feeds will be refreshed on a monthly basis and delivered in Excel." | Advisen Ltd. (Zywave), 2017, Advisen Cyber Dataset (product sheet) | https://www.advisenltd.com/wp-content/uploads/2017/01/201701_Advisen-Cyber-Dataset.pdf |
+| 16 | release cell | "We have never released our source code from escrow." | ForgeRock, Inc., 2021 to 2023, registration statements (DRS/A, S-1, S-1/A, 424B4) and annual and quarterly reports (10-K, 10-Q), 13 filings; accession numbers in data/derived/release-cell-sentences.jsonl | https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001543916 |
+| 17 | probe control | "network intrusion" | Take-Two Interactive Software, Inc., 2022, Form 10-Q for the period ended September 30, 2022 (accession no. 0001628280-22-028716) | https://www.sec.gov/Archives/edgar/data/946581/000162828022028716/ttwo-20220930.htm |
+| 18 | probe control | "early development footage" | same document as row 17 | same address as row 17 |
+| 19 | probe control | "the source code and game assets for our software" | same document as row 17 | same address as row 17 |
+| 20 | probe control | "illegally accessed and downloaded confidential information" | same document as row 17 | same address as row 17 |
+
+Row 16 is the sentence found in data/derived/release-cell-sentences.jsonl (field `sentence`; its
+13 rows are 13 filings of the same company, each identified there by accession number and date).
+Rows 17 to 20 are the four control phrases listed in data/audit/probes.json (field
+`probe_control_present`), the phrases the recall probe of the study had to find again in that
+quarterly report; the four phrases of the same file listed as absent (`probe_control_absent`) are
+the author's own wording, not quotations.
+
+Rows 8 to 10 were checked in the 2025 edition of the report (SHA-256 6e0affcc35112764b60cb2d24659366d5eb40b634e88e360a0a395da3d7d02f0);
+the 2017 edition (https://www.verizon.com/business/resources/reports/2017/2017_dbir.pdf) is the other source the audit lists for that instrument and also
+holds rows 8 and 10. The SEC release is a work of the United States government.
+
+Each quotation is a short phrase of a public document, kept verbatim because the audit tests the
+exact wording (a probe checks that the phrase is found where the table says); each carries its
+source, and none is longer than the check needs. The exclusion from the licences applies to every
+occurrence of these quotations in the package,
+wherever it appears (the data files above, the results, the documentation and the tests), not
+only to the file named in the table.
+
+Free TSA certificates and replies. timestamps/freetsa-cacert.pem and timestamps/freetsa-tsa.crt are
+public certificates issued by Free TSA (https://freetsa.org), redistributed unmodified so that the
+RFC 3161 replies in timestamps/ can be verified; the two replies (timestamps/*.tsr) were signed by
+Free TSA and embed those certificates, so they are covered by the same statement. All four files are
+outside the Apache-2.0 and CC-BY-4.0 licences of this
+package and carry no copyright claim of its author. Free TSA's pages declare no licence or terms for
+the files (checked 2026-12-22 at https://freetsa.org/index_en.php and
+https://freetsa.org/freetsa.html), so none is stated here (LICENSES/LicenseRef-Third-Party-Certificate.txt).
+
+Binary files. The package ships exactly these 14 binary files, each for a stated purpose; a test
+(tests/test_public_tree.py) fails if any other binary file appears in the tree.
+
+| Path | Kind | Purpose |
+|---|---|---|
+| assets/brand/lab-lockup-light.png | PNG | laboratory mark (all rights reserved) |
+| assets/brand/lab-lockup-dark.png | PNG | laboratory mark, dark variant |
+| output/figures/fig1_cobertura_anual.en.png | PNG | sealed figure 1, English |
+| output/figures/fig1_cobertura_anual.pt-br.png | PNG | sealed figure 1, Portuguese |
+| output/figures/fig2_assimetria_de_liberacao.en.png | PNG | sealed figure 2, English |
+| output/figures/fig2_assimetria_de_liberacao.pt-br.png | PNG | sealed figure 2, Portuguese |
+| assets/demo/verify-light.gif | GIF | recording of the verification, light terminal |
+| assets/demo/verify-dark.gif | GIF | recording of the verification, dark terminal |
+| timestamps/AMENDMENT-07-2026-12-22.md.sha256.ots | OpenTimestamps proof | time proof of the hash of amendment 7 |
+| timestamps/AMENDMENT-08-2026-12-22.md.sha256.ots | OpenTimestamps proof | time proof of the hash of amendment 8 |
+| timestamps/AMENDMENT-07-2026-12-22.md.sha256.tsq | RFC 3161 request | request for the time stamp of amendment 7 |
+| timestamps/AMENDMENT-08-2026-12-22.md.sha256.tsq | RFC 3161 request | request for the time stamp of amendment 8 |
+| timestamps/AMENDMENT-07-2026-12-22.md.sha256.tsr | RFC 3161 reply | signed time stamp of amendment 7 |
+| timestamps/AMENDMENT-08-2026-12-22.md.sha256.tsr | RFC 3161 reply | signed time stamp of amendment 8 |
+
+Not distributed: the article PDF and DOCX before its DOI, the preregistration file and the other
+sealed files listed as withheld in docs/evidence/sealed-leaves.json (the file gives, for each, the
+SHA-256 of the sealed run and the reason it stays out), the sentence-level screening file
+(replaced by the derived index in data/derived/), and the third-party documents above.
+
+The same policy, file by file and machine-readable, is in REUSE.toml (https://reuse.software).
+
+Independent study. This package is not affiliated with, sponsored by or endorsed by Rockstar Games or
+Take-Two Interactive; the trademarks belong to their owners. The repository contains no leaked material,
+points to none and accepts none (see CONTRIBUTING.md).

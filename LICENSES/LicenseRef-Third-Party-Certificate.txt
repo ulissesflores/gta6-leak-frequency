@@ -1,0 +1,14 @@
+Third-party public certificates of the Free TSA time stamping authority (https://freetsa.org).
+
+The files timestamps/freetsa-cacert.pem and timestamps/freetsa-tsa.crt were issued by Free TSA, not by
+the author of this package, and are redistributed here unmodified, only so that a reader can verify the
+RFC 3161 time stamp replies in timestamps/ with `openssl ts -verify`. The two replies themselves
+(timestamps/*.tsr) were produced and signed by Free TSA and embed the same certificates, so they are
+covered by this text as well; the files they stamp (the SHA-256 digests) are the author's. Free TSA publishes them at
+https://freetsa.org as public certificates for verifying its time stamps; its pages
+(https://freetsa.org/index_en.php and https://freetsa.org/freetsa.html, read on 2026-12-22) declare no
+licence or terms of use for the two certificate files and set no restriction on redistributing them.
+
+No licence is granted here by this package. These four files are outside the Apache-2.0 and CC-BY-4.0
+licences of the package and carry no copyright claim of its author. Use the current certificates from
+https://freetsa.org for anything beyond checking the replies shipped here.

@@ -1,0 +1,80 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+#
+# Machine-readable copy of the licence policy in NOTICE (https://reuse.software). It covers the
+# files that cannot carry an SPDX header: data, figures, hashes, and the scripts under scripts/,
+# which are sealed in the hash chain and never edited to add a header. When several annotations
+# match a file, the last one wins; with precedence "closest", a header inside the file takes
+# precedence.
+version = 1
+
+# Text, tables, figures and data: CC-BY-4.0 (default for every file). The quoted third-party
+# phrases inside data/audit/instrument-audit.json, data/audit/probes.json and
+# data/derived/release-cell-sentences.jsonl cannot be annotated on their own: those files are
+# CC-BY-4.0 for the author's own records and NOTICE lists, with their sources, the phrases that
+# stay outside it.
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Carlos Ulisses Flores (Codex Hash Ltda.)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Code and configuration: Apache-2.0. The three issue forms under .github/ISSUE_TEMPLATE/ are
+# community text and carry a CC-BY-4.0 header, which wins here ("closest"); NOTICE lists them.
+[[annotations]]
+path = [
+  "**/*.py",
+  "**/*.sh",
+  "**/*.ipynb",
+  "**/*.yml",
+  "**/*.toml",
+  ".gitignore",
+  "requirements.txt",
+  "requirements.lock",
+  ".github/requirements/*.txt",
+  ".github/requirements/*.in",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Carlos Ulisses Flores (Codex Hash Ltda.)"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Sealed scripts: this file decides, whatever their text happens to contain.
+[[annotations]]
+path = "scripts/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Carlos Ulisses Flores (Codex Hash Ltda.)"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Third-party public certificates (Free TSA): issued by someone else, redistributed unmodified for
+# verifying the RFC 3161 replies, outside both licences of the package. The two RFC 3161 replies
+# (*.tsr) embed those certificates and the time-stamp token signed by the authority, so they sit
+# outside both licences too. The issuer declares no licence on https://freetsa.org (checked
+# 2026-12-22), so none is invented: LICENSES/ explains the situation.
+[[annotations]]
+path = [
+  "timestamps/freetsa-cacert.pem",
+  "timestamps/freetsa-tsa.crt",
+  "timestamps/*.tsr",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "Free TSA (https://freetsa.org), certificates published by the issuer and redistributed unmodified"
+SPDX-License-Identifier = "LicenseRef-Third-Party-Certificate"
+
+# Laboratory mark: all rights reserved, outside both licences.
+[[annotations]]
+path = "assets/brand/lab-lockup-*.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Codex Hash Ltda."
+SPDX-License-Identifier = "LicenseRef-Codex-Hash-mark"
+
+# Code of Conduct: the Contributor Covenant 2.1 text (CC BY 4.0, Coraline Ada Ehmke) and its
+# translations. The other community files (CONTRIBUTING and its translations, the pull-request
+# template, the issue forms) are the author's own and fall under the CC-BY-4.0 default above.
+[[annotations]]
+path = [
+  "CODE_OF_CONDUCT.md",
+  "docs/community/CODE_OF_CONDUCT.*.md",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["2014 Coraline Ada Ehmke", "2026 Carlos Ulisses Flores (Codex Hash Ltda.)"]
+SPDX-License-Identifier = "CC-BY-4.0"

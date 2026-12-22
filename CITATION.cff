@@ -1,0 +1,164 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)"
+type: dataset
+version: 0.1.0
+date-released: "2026-12-22"
+authors:
+  - family-names: Flores
+    given-names: Carlos Ulisses
+    affiliation: "Codex Hash Research Laboratory, Codex Hash Ltda., Brazil"
+    orcid: "https://orcid.org/0000-0002-6034-7765"
+repository-code: "https://github.com/ulissesflores/gta6-leak-frequency"
+url: "https://ulissesflores.com"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+abstract: >
+  Replication package of the article "Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind" (Codex Hash Research Report 2026-05). The hypothesis that such leaks are becoming more frequent presupposes a series that no audited instrument provides. The package ships the sealed hash chain of the study, the frozen search and screening data that can be published, the records of the audit of six candidate instruments against eight preregistered criteria, and checks that recompute from them the counts of the article (2141 filings screened, 1122 in a human adjudication queue from 271 organizations) and tie every printed number to its source. The files that cannot be published are withheld, each with its sealed SHA-256 and the reason.
+keywords:
+  - source code leak
+  - preregistration
+  - measurement instrument
+  - hash provenance
+  - EDGAR
+  - video game industry
+references:
+  - type: article
+    authors:
+      - family-names: Avanzi
+        given-names: B.
+      - family-names: Tan
+        given-names: X.
+      - family-names: Taylor
+        given-names: G.
+      - family-names: Wong
+        given-names: B.
+    title: "On the evolution of data breach reporting patterns and frequency in the United States: A cross-state analysis"
+    journal: North American Actuarial Journal
+    volume: "29"
+    issue: "4"
+    start: 833
+    end: 864
+    year: 2025
+    doi: "10.1080/10920277.2025.2457491"
+  - type: article
+    authors:
+      - family-names: Edwards
+        given-names: B.
+      - family-names: Hofmeyr
+        given-names: S.
+      - family-names: Forrest
+        given-names: S.
+    title: "Hype and heavy tails: A closer look at data breaches"
+    journal: Journal of Cybersecurity
+    volume: "2"
+    issue: "1"
+    year: 2016
+    doi: "10.1093/cybsec/tyw003"
+  - type: article
+    authors:
+      - family-names: Kostyuk
+        given-names: N.
+      - family-names: Lee
+        given-names: K.
+      - family-names: Lindsay
+        given-names: J.
+    title: "Coding conflict: Bias and visibility in cyber-incident data construction"
+    journal: International Studies Quarterly
+    volume: "70"
+    issue: "4"
+    year: 2026
+    doi: "10.1093/isq/sqag080"
+  - type: article
+    authors:
+      - family-names: Rethlefsen
+        given-names: M. L.
+      - family-names: Kirtley
+        given-names: S.
+      - family-names: Waffenschmidt
+        given-names: S.
+      - family-names: Ayala
+        given-names: A. P.
+      - family-names: Moher
+        given-names: D.
+      - family-names: Page
+        given-names: M. J.
+      - family-names: Koffel
+        given-names: J. B.
+      - name: PRISMA-S Group
+    title: "PRISMA-S: An extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews"
+    journal: Systematic Reviews
+    volume: "10"
+    year: 2021
+    doi: "10.1186/s13643-020-01542-z"
+  - type: report
+    authors:
+      - name: Take-Two Interactive Software, Inc.
+    title: "Form 10-Q: Quarterly report for the quarterly period ended September 30, 2022"
+    institution: 
+      name: U.S. Securities and Exchange Commission
+    year: 2022
+    notes: "Accession no. 0001628280-22-028716"
+    url: "https://www.sec.gov/Archives/edgar/data/946581/000162828022028716/ttwo-20220930.htm"
+  - type: article
+    authors:
+      - family-names: van den Akker
+        given-names: O. R.
+      - family-names: Weston
+        given-names: S. J.
+      - family-names: Campbell
+        given-names: L.
+      - family-names: Chopik
+        given-names: W. J.
+      - family-names: Damian
+        given-names: R. I.
+      - family-names: Davis-Kean
+        given-names: P. E.
+      - family-names: Hall
+        given-names: A. N.
+      - family-names: Kosie
+        given-names: J. E.
+      - family-names: Kruse
+        given-names: E.
+      - family-names: Olsen
+        given-names: J.
+      - family-names: Ritchie
+        given-names: S. J.
+      - family-names: Valentine
+        given-names: K. D.
+      - family-names: van 't Veer
+        given-names: A. E.
+      - family-names: Bakker
+        given-names: M.
+    title: "Preregistration of secondary data analysis: A template and tutorial"
+    journal: Meta-Psychology
+    volume: "5"
+    year: 2021
+    doi: "10.15626/MP.2020.2625"
+  - type: article
+    authors:
+      - family-names: Vićić
+        given-names: J.
+      - family-names: Baram
+        given-names: G.
+      - family-names: Gartzke
+        given-names: E.
+    title: 'What lurks beneath the tip of the iceberg? Exploring the "missingness" problem in cyber events data'
+    journal: International Interactions
+    volume: "52"
+    issue: "2"
+    start: 185
+    end: 212
+    year: 2026
+    doi: "10.1080/03050629.2026.2625714"
+  - type: conference-paper
+    authors:
+      - family-names: Woods
+        given-names: D. W.
+      - family-names: Böhme
+        given-names: R.
+    title: "SoK: Quantifying cyber risk"
+    collection-title: "2021 IEEE Symposium on Security and Privacy"
+    year: 2021
+    doi: "10.1109/sp40001.2021.00053"

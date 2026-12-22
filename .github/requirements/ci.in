@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
+# Input of ci.txt (uv pip compile --generate-hashes) for the verify job: the pytest pin of
+# requirements.txt, plus nbformat so that the notebook-validation test runs instead of being skipped.
+pytest==9.2.0
+nbformat==5.10.4
