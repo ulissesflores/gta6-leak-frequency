@@ -40,7 +40,8 @@ def test_versions_agree_in_every_file():
     zen = json.loads((ROOT / ".zenodo.json").read_text())
     code = json.loads((ROOT / "codemeta.json").read_text())
     proj = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]
-    assert {cff()["version"], zen["version"], code["version"], proj["version"]} == {"0.1.0"}
+    assert {cff()["version"], code["version"], proj["version"]} == {"1.0.0"}
+    assert zen["version"] == "1.0.0-rc1"
 
 
 def test_the_title_the_author_and_the_licences_agree_in_the_three_metadata_files():
@@ -48,7 +49,8 @@ def test_the_title_the_author_and_the_licences_agree_in_the_three_metadata_files
     zen = json.loads((ROOT / ".zenodo.json").read_text())
     code = json.loads((ROOT / "codemeta.json").read_text())
     assert cff()["title"] == zen["title"] == code["name"]
-    assert cff()["version"] == zen["version"] == code["version"]
+    assert cff()["version"] == code["version"]
+    assert zen["version"] in (code["version"], code["version"] + "-rc1")
     assert zen["creators"][0]["name"] == "Flores, Carlos Ulisses"
     assert (code["author"][0]["givenName"], code["author"][0]["familyName"]) == (
         "Carlos Ulisses",
@@ -92,9 +94,10 @@ def test_deposit_is_open_and_its_notes_describe_the_content():
     zen = json.loads((ROOT / ".zenodo.json").read_text())
     code = json.loads((ROOT / "codemeta.json").read_text())
     assert zen["access_right"] == "open"
-    assert zen["notes"].startswith("Version 0.1.0") and "Licences:" in zen["notes"]
+    assert zen["notes"].startswith("Version 1.0.0") and "Licences:" in zen["notes"]
     assert code["developmentStatus"] == "active"
-    assert zen["version"] == code["version"] == "0.1.0"
+    assert code["version"] == "1.0.0"
+    assert zen["version"] in ("1.0.0", "1.0.0-rc1")
 
 
 def test_dual_licence_is_declared_and_the_texts_are_present():
@@ -124,6 +127,6 @@ def test_security_policy_has_a_reporting_link_and_a_deadline():
 def test_readme_is_minimal_and_in_english_and_states_no_release():
     """Readme is minimal and in english and states no release."""
     text = (ROOT / "README.md").read_text()
-    assert "not deposited" in text
+    assert "awaiting DOI" in text
     assert "provenance verified" in text
     assert "10.5281/zenodo" not in text  # no DOI exists

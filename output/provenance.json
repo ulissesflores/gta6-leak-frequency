@@ -1,8 +1,9 @@
 {
- "chain_hash": "c78b9643c11697537691b9cce015f5c01884ab0e8231adee992ef769a39f5aae",
+ "chain_hash": "aa2e311d234eee8d10a7901f1de8157c360a77cf84cc8a19924a3fd9a89b1c34",
  "definition": "SHA-256 of the file SHA256SUMS",
  "sealed_files": 75,
  "informational_not_hashed": [
+  ".bestpractices.json",
   ".github/ISSUE_TEMPLATE/bug_report.yml",
   ".github/ISSUE_TEMPLATE/config.yml",
   ".github/ISSUE_TEMPLATE/result_mismatch.yml",

@@ -27,7 +27,10 @@ instruments and three measurements), `data/derived/` (public derivations of with
 > all 13 are `negated`. Read the index and that file together; the index alone does not carry the
 > polarity.
 
-## `derived/screening-index.jsonl` (2141 rows, one per filing)
+## `derived/screening-index.jsonl` (2141 rows, one per filing document)
+
+The 2141 documents belong to 1935 distinct filings (accession numbers); the 1122 documents of the
+human adjudication queue belong to 982.
 
 | Field | Meaning |
 |---|---|

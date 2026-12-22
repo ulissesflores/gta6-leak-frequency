@@ -12,12 +12,13 @@
 [![Código: Apache-2.0](https://img.shields.io/badge/código-Apache--2.0-blue.svg)](LICENSE)
 [![Dados e texto: CC BY 4.0](https://img.shields.io/badge/dados_e_texto-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 ou superior](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![791 testes passando](https://img.shields.io/badge/testes-791_passing-brightgreen.svg)](tests/)
+[![799 testes passando](https://img.shields.io/badge/testes-799_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![Em conformidade com REUSE](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
 [![Reprodutível: cadeia SHA-256](https://img.shields.io/badge/reprodutível-SHA--256_chain-blueviolet.svg)](SHA256SUMS)
-[![Não depositado: sem release, sem DOI](https://img.shields.io/badge/situação-não_depositado-orange.svg)](docs/evidence/sealed-leaves.json)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18579/badge)](https://www.bestpractices.dev/projects/18579)
+[![Situação: aguardando DOI](https://img.shields.io/badge/situação-aguardando_DOI-orange.svg)](docs/evidence/sealed-leaves.json)
 
 [English](README.md) · **Português (Brasil)** · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -35,10 +36,10 @@
 <p align="center"><sub>Execução real, gravada com <a href="https://github.com/charmbracelet/vhs">vhs</a> a partir dos scripts em <a href="assets/demo">assets/demo</a> depois do selo final. O terminal está em inglês em todos os idiomas.</sub></p>
 
 > [!IMPORTANT]
-> **Achado.** Seis instrumentos candidatos (EuRepoC, Item 1.05 do Form 8-K da SEC, FBI IC3, Verizon DBIR, VERIS / VCDB e Advisen) foram avaliados segundo oito critérios do pré-registro, e nenhum os satisfaz: 6 de 6 desqualificados, cada desqualificação ancorada em uma frase da documentação do próprio instrumento. A bateria de controles passa em 10 de 10 controles, e 715 consultas de pré-lançamento não recuperaram, em teste local, o único caso conhecido. Uma busca no arquivo público da SEC triou 2141 documentos e pôs 1122, de 271 organizações, numa fila para leitura humana: correspondências de um filtro declarado, nunca incidentes contados. A série temporal necessária para sustentar a afirmação de que esses vazamentos estão se tornando mais frequentes não existe no espaço auditado, e este pacote não constrói uma.
+> **Achado.** Seis instrumentos candidatos (EuRepoC, Item 1.05 do Form 8-K da SEC, FBI IC3, Verizon DBIR, VERIS / VCDB e Advisen) foram avaliados segundo oito critérios do pré-registro, e nenhum os satisfaz: 6 de 6 desqualificados, cada desqualificação ancorada em uma frase da documentação do próprio instrumento. A bateria de controles passa em 10 de 10 controles, e 715 consultas de pré-lançamento não recuperaram, em teste local, o único caso conhecido. Uma busca no arquivo público da SEC triou 2141 documentos (1935 protocolos distintos) e pôs 1122 deles (982 protocolos), de 271 organizações, numa fila para leitura humana: correspondências de um filtro declarado, nunca incidentes contados. A série temporal necessária para sustentar a afirmação de que esses vazamentos estão se tornando mais frequentes não existe no espaço auditado, e este pacote não constrói uma.
 
 > [!NOTE]
-> **Situação.** Preparado em 2026-12-22 e não depositado em lugar nenhum: sem release, sem DOI. O artigo não está neste repositório; entra junto com o seu DOI.
+> **Situação.** Versão 1.0.0, preparada em 2026-12-22. O primeiro release cria o depósito; enquanto o DOI dele não constar aqui, cite o repositório. O artigo não está neste repositório; entra junto com o seu DOI.
 
 > [!NOTE]
 > **Estudo independente.** Este estudo não tem afiliação, patrocínio nem aprovação da Rockstar Games ou da Take-Two Interactive; as marcas pertencem aos seus donos. Este repositório não contém material vazado, não aponta para ele e não o aceita.
@@ -59,7 +60,7 @@ O Apêndice B do artigo lista o que é distribuído e o que fica retido; o mesmo
 
 1. **Um resultado negativo com cadeia de custódia documentada.** Seis instrumentos candidatos avaliados segundo oito critérios do pré-registro: 6 de 6 desqualificados. Cada veredito está ancorado em uma frase da documentação do próprio instrumento, com o endereço e o SHA-256 do documento ([`data/audit/`](data/audit/)).
 2. **Um mecanismo de verificação da auditoria que pode falhar.** 10 de 10 controles passam, entre eles um que injeta um veredito `REAL` em um instrumento e precisa reabrir a questão (código de saída 2), e 715 consultas de pré-lançamento não recuperaram o único caso conhecido.
-3. **Contagens que não são incidentes.** Uma busca por filtro declarado no arquivo público da SEC triou 2141 documentos e pôs 1122, de 271 organizações, numa fila de avaliação por revisores humanos. O pacote os chama de correspondências; ainda não foram avaliados.
+3. **Contagens que não são incidentes.** Uma busca por filtro declarado no arquivo público da SEC triou 2141 documentos (1935 protocolos distintos) e pôs 1122 deles (982 protocolos), de 271 organizações, numa fila de avaliação por revisores humanos. O pacote os chama de correspondências; ainda não foram avaliados.
 4. **Um pacote que se verifica sozinho.** A cadeia de hash da execução selada é recalculada a partir dos arquivos distribuídos (22 de 66 folhas a partir dos arquivos distribuídos e 12 a partir de cópias públicas com dados identificadores ocultados; as outras 32 têm hashes declarados pelo manifesto e não podem ser verificados localmente), e 112 números do artigo estão ligados a um arquivo-fonte (74 recalculados, 36 transcritos das evidências, 2 hashes selados).
 
 ## Em resumo
@@ -92,9 +93,9 @@ Saída esperada (o tempo varia; a etapa de triagem é pulada porque precisa de u
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
 [PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 791 passed in <seconds>s
+[PASS   ] tests: 799 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash c78b9643c11697537691b9cce015f5c01884ab0e8231adee992ef769a39f5aae
+provenance verified: 75 files, chain_hash aa2e311d234eee8d10a7901f1de8157c360a77cf84cc8a19924a3fd9a89b1c34
 ```
 
 Para conferir só o selo (biblioteca padrão, segundos): `python3 -I make_provenance.py --verify`.
@@ -140,7 +141,7 @@ Três camadas e um limite. Nenhuma pede que você confie no autor:
 1. **Execução selada.** [`runs/`](runs/) guarda o manifesto com a cadeia de hash de nove etapas do estudo. `verify_sealed_chain.py` recalcula cada etapa, o ROOT e a cabeça da cadeia a partir das folhas: 22 de 66 folhas vêm de arquivos distribuídos, outras 12 de cópias públicas com dados identificadores ocultados (cada uma conferida com o hash da cópia, e o hash selado afirmado pelo manifesto; os nomes de arquivo dos documentos viram identificadores opacos, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); as outras 32 ficam retidas, com hashes declarados pelo manifesto e não podem ser verificados localmente. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) diz o motivo de cada uma: 22 são arquivos de trabalho (o pré-registro entre eles), 3 guardam frases literais de documentos que podem nomear pessoas, 4 são arquivos do artigo que esperam o DOI, outros 3 arquivos não são necessários para recalcular um número.
 2. **Selo do pacote.** [`SHA256SUMS`](SHA256SUMS) cobre 75 arquivos (dados, registros de evidência, testes, verificadores) e [`output/provenance.json`](output/provenance.json) guarda o seu hash de cadeia; `python3 -I make_provenance.py --verify` recalcula os dois só com a biblioteca padrão. A arte e a gravação em `assets/` ficam fora do selo, porque a gravação mostra o hash de cadeia.
 3. **Números impressos.** [`paper_numbers.json`](paper_numbers.json) liga 112 números do artigo a uma fonte: 74 recalculados, 36 transcritos (evidência congelada que não se refaz offline: o que se confere é que artigo e registro concordam, não que a medição se repita) e 2 hashes selados.
-4. **Limite.** Os selos provam integridade, não data: a cadeia selada não tem carimbo de tempo externo (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); só as duas últimas emendas do pré-registro foram carimbadas, em 2026-12-22, apenas pelo hash e em dois serviços (OpenTimestamps, cujas provas estão completas, com atestação em blocos do Bitcoin, e RFC 3161), em [`timestamps/`](timestamps/README.md). Os commits são assinados com uma chave SSH; o GitHub só mostra "Verified" quando essa chave estiver cadastrada na conta do autor. Ainda não existe tag. O texto do pré-registro continua retido; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) traz o hash do arquivo e o dos bytes anteriores a cada uma das suas 6 emendas, que mostram que o texto anterior a cada emenda é o que foi congelado, não quando.
+4. **Limite.** Os selos provam integridade, não data: a cadeia selada não tem carimbo de tempo externo (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); só as duas últimas emendas do pré-registro foram carimbadas, em 2026-12-22, apenas pelo hash e em dois serviços (OpenTimestamps, cujas provas estão completas, com atestação em blocos do Bitcoin, e RFC 3161), em [`timestamps/`](timestamps/README.md). Os commits são assinados com uma chave SSH; o GitHub só mostra "Verified" quando essa chave estiver cadastrada na conta do autor. As tags de release são assinadas com a mesma chave. O texto do pré-registro continua retido; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) traz o hash do arquivo e o dos bytes anteriores a cada uma das suas 6 emendas, que mostram que o texto anterior a cada emenda é o que foi congelado, não quando.
 
 ## Estrutura
 
@@ -190,7 +191,7 @@ Esta versão ainda não tem DOI. Até que tenha, cite o repositório:
   author    = {Flores, Carlos Ulisses},
   title     = {Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)},
   year      = {2026},
-  version   = {0.1.0},
+  version   = {1.0.0},
   url       = {https://github.com/ulissesflores/gta6-leak-frequency}
 }
 ```

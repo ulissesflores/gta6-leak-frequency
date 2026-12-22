@@ -12,12 +12,13 @@
 [![Codice: Apache-2.0](https://img.shields.io/badge/codice-Apache--2.0-blue.svg)](LICENSE)
 [![Dati e testo: CC BY 4.0](https://img.shields.io/badge/dati_e_testo-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 o successivo](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![791 test superati](https://img.shields.io/badge/test-791_passing-brightgreen.svg)](tests/)
+[![799 test superati](https://img.shields.io/badge/test-799_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![Conforme a REUSE](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
 [![Riproducibile: catena SHA-256](https://img.shields.io/badge/riproducibile-SHA--256_chain-blueviolet.svg)](SHA256SUMS)
-[![Non depositato: nessuna release, nessun DOI](https://img.shields.io/badge/stato-non_depositato-orange.svg)](docs/evidence/sealed-leaves.json)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18579/badge)](https://www.bestpractices.dev/projects/18579)
+[![Stato: in attesa del DOI](https://img.shields.io/badge/stato-in_attesa_del_DOI-orange.svg)](docs/evidence/sealed-leaves.json)
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Italiano** · [עברית](README.he.md)
 
@@ -37,10 +38,10 @@
 <p align="center"><sub>Esecuzione reale, registrata con <a href="https://github.com/charmbracelet/vhs">vhs</a> dagli script in <a href="assets/demo">assets/demo</a> dopo il sigillo finale. Il terminale è in inglese in tutte le lingue.</sub></p>
 
 > [!IMPORTANT]
-> **Risultato.** Sei strumenti candidati (EuRepoC, Item 1.05 del Form 8-K della SEC, FBI IC3, Verizon DBIR, VERIS / VCDB e Advisen) sono stati sottoposti ad audit rispetto a otto criteri della preregistrazione, e nessuno li soddisfa: 6 su 6 squalificati, ogni squalifica ancorata a una frase della documentazione dello strumento stesso. Tutti e dieci i controlli della batteria sono stati superati, e 715 interrogazioni pre-rilascio non corrispondono, in un test locale, all'unico caso noto. Una ricerca nell'archivio pubblico della SEC ha vagliato 2141 documenti e ne ha messi 1122, di 271 organizzazioni, in una coda per la lettura umana: corrispondenze di un filtro dichiarato, non conteggiate come incidenti. La serie temporale presupposta dall'affermazione secondo cui tali fughe sono sempre più frequenti non esiste nello spazio sottoposto ad audit, e questo pacchetto non ne costruisce una.
+> **Risultato.** Sei strumenti candidati (EuRepoC, Item 1.05 del Form 8-K della SEC, FBI IC3, Verizon DBIR, VERIS / VCDB e Advisen) sono stati sottoposti ad audit rispetto a otto criteri della preregistrazione, e nessuno li soddisfa: 6 su 6 squalificati, ogni squalifica ancorata a una frase della documentazione dello strumento stesso. Tutti e dieci i controlli della batteria sono stati superati, e 715 interrogazioni pre-rilascio non corrispondono, in un test locale, all'unico caso noto. Una ricerca nell'archivio pubblico della SEC ha vagliato 2141 documenti (1935 depositi distinti) e ne ha messi 1122 (982 depositi), di 271 organizzazioni, in una coda per la lettura umana: corrispondenze di un filtro dichiarato, non conteggiate come incidenti. La serie temporale presupposta dall'affermazione secondo cui tali fughe sono sempre più frequenti non esiste nello spazio sottoposto ad audit, e questo pacchetto non ne costruisce una.
 
 > [!NOTE]
-> **Stato.** Preparato il 2026-12-22 e non depositato da nessuna parte: nessuna release, nessun DOI. L'articolo non è in questo repository; verrà inserito quando disporrà di un DOI.
+> **Stato.** Versione 1.0.0, preparata il 2026-12-22. La prima release crea il deposito; finché il suo DOI non compare qui, citare il repository. L'articolo non è in questo repository; verrà inserito quando disporrà di un DOI.
 
 > [!NOTE]
 > **Studio indipendente.** Questo studio non è affiliato a Rockstar Games o a Take-Two Interactive, né da esse sponsorizzato o approvato; i marchi appartengono ai rispettivi proprietari. Questo repository non contiene materiale trafugato, non rimanda a esso e non lo accetta.
@@ -61,7 +62,7 @@ L'Appendice B dell'articolo elenca ciò che viene distribuito e ciò che non vie
 
 1. **Un risultato negativo con una catena di custodia documentata.** Sei strumenti candidati sottoposti ad audit rispetto a otto criteri della preregistrazione: 6 su 6 squalificati. Ogni verdetto è ancorato a una frase della documentazione dello strumento stesso, con l'indirizzo e lo SHA-256 del documento ([`data/audit/`](data/audit/)).
 2. **Uno strumento di verifica dell'audit che può fallire.** 10 su 10 controlli sono superati, tra cui uno che inietta un verdetto `REAL` in uno strumento e deve riaprire la questione (codice di uscita 2), e 715 interrogazioni pre-rilascio non corrispondono all'unico caso noto.
-3. **Conteggi che non sono incidenti.** Una ricerca per filtro dichiarato nell'archivio pubblico della SEC ha vagliato 2141 documenti e ne ha messi 1122, di 271 organizzazioni, in una coda di valutazione umana. Il pacchetto li chiama corrispondenze; nessuno li ha valutati.
+3. **Conteggi che non sono incidenti.** Una ricerca per filtro dichiarato nell'archivio pubblico della SEC ha vagliato 2141 documenti (1935 depositi distinti) e ne ha messi 1122 (982 depositi), di 271 organizzazioni, in una coda di valutazione umana. Il pacchetto li chiama corrispondenze; nessuno li ha valutati.
 4. **Un pacchetto che si verifica da solo.** La catena di hash dell'esecuzione sigillata viene ricalcolata dai file distribuiti (22 foglie su 66 dai file distribuiti e 12 da copie pubbliche con dati identificativi oscurati; le altre 32 hanno hash dichiarati dal manifest e non verificabili localmente), e 112 numeri dell'articolo sono legati a un file sorgente (74 ricalcolati, 36 trascritti dalle evidenze documentali, 2 hash sigillati).
 
 ## In sintesi
@@ -94,9 +95,9 @@ Output atteso (il tempo varia; la fase di selezione viene omessa perché richied
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
 [PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 791 passed in <seconds>s
+[PASS   ] tests: 799 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash c78b9643c11697537691b9cce015f5c01884ab0e8231adee992ef769a39f5aae
+provenance verified: 75 files, chain_hash aa2e311d234eee8d10a7901f1de8157c360a77cf84cc8a19924a3fd9a89b1c34
 ```
 
 Per verificare solo il sigillo (libreria standard, secondi): `python3 -I make_provenance.py --verify`.
@@ -142,7 +143,7 @@ Tre livelli e un limite. Nessuno chiede di fidarsi dell'autore:
 1. **Esecuzione sigillata.** [`runs/`](runs/) contiene il manifesto con la catena di hash a nove fasi dello studio. `verify_sealed_chain.py` ricalcola ogni fase, il ROOT e la testa della catena dalle foglie: 22 foglie su 66 provengono da file distribuiti, altre 12 da copie pubbliche con dati identificativi oscurati (ciascuna verificata con l'hash della copia, mentre l'hash sigillato è affermato dal manifesto; i nomi di file dei documenti diventano identificatori opachi, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); le altre 32 sono trattenute, con hash dichiarati dal manifest e non verificabili localmente. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) indica il motivo di ciascuna: 22 sono file di lavoro (la preregistrazione tra questi), 3 contengono frasi letterali di documenti che possono nominare persone, 4 sono file dell'articolo che attendono il DOI, 3 non servono per ricalcolare un numero.
 2. **Sigillo del pacchetto.** [`SHA256SUMS`](SHA256SUMS) copre 75 file (dati, registri di evidenza, test, verificatori) e [`output/provenance.json`](output/provenance.json) contiene il suo hash di catena; `python3 -I make_provenance.py --verify` ricalcola entrambi con la sola libreria standard. L'arte e la registrazione in `assets/` restano fuori dal sigillo, perché la registrazione mostra l'hash di catena.
 3. **Numeri stampati.** [`paper_numbers.json`](paper_numbers.json) lega 112 numeri dell'articolo a una fonte: 74 ricalcolati, 36 trascritti (evidenza congelata che non si può rifare offline: si verifica che articolo e registro concordino, non che la misura si ripeta) e 2 hash sigillati.
-4. **Limite.** I sigilli provano l'integrità, non la data: la catena sigillata non ha un marcatore temporale esterno (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); solo gli ultimi due emendamenti della preregistrazione sono stati marcati, il 2026-12-22, con il solo hash e su due servizi (OpenTimestamps, le cui prove sono complete, con attestazione in blocchi Bitcoin, e RFC 3161), in [`timestamps/`](timestamps/README.md). I commit sono firmati con una chiave SSH; GitHub mostra "Verified" solo quando quella chiave è registrata nell'account dell'autore. Non esiste ancora alcun tag. Il testo della preregistrazione non viene reso pubblico; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) riporta l'hash del file e quello dei byte che precedono ciascuno dei suoi 6 emendamenti, i quali mostrano che il testo precedente a ogni emendamento è quello che fu congelato, non quando.
+4. **Limite.** I sigilli provano l'integrità, non la data: la catena sigillata non ha un marcatore temporale esterno (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); solo gli ultimi due emendamenti della preregistrazione sono stati marcati, il 2026-12-22, con il solo hash e su due servizi (OpenTimestamps, le cui prove sono complete, con attestazione in blocchi Bitcoin, e RFC 3161), in [`timestamps/`](timestamps/README.md). I commit sono firmati con una chiave SSH; GitHub mostra "Verified" solo quando quella chiave è registrata nell'account dell'autore. I tag di release sono firmati con la stessa chiave. Il testo della preregistrazione non viene reso pubblico; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) riporta l'hash del file e quello dei byte che precedono ciascuno dei suoi 6 emendamenti, i quali mostrano che il testo precedente a ogni emendamento è quello che fu congelato, non quando.
 
 ## Struttura
 
@@ -192,7 +193,7 @@ Questa versione non ha ancora un DOI. Finché non l'avrà, citate il repository:
   author    = {Flores, Carlos Ulisses},
   title     = {Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)},
   year      = {2026},
-  version   = {0.1.0},
+  version   = {1.0.0},
   url       = {https://github.com/ulissesflores/gta6-leak-frequency}
 }
 ```

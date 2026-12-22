@@ -41,6 +41,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -117,6 +118,66 @@ def sealed_files() -> list[Path]:
     return sorted(found, key=lambda p: p.relative_to(ROOT).as_posix())
 
 
+def tracked_paths() -> set[str] | None:
+    """List the paths git versions: tracked files and new files that no ignore rule hides.
+
+    Returns
+    -------
+    set of str or None
+        Paths relative to the root, or ``None`` when git or a git working copy is missing.
+    """
+    try:
+        done = subprocess.run(
+            [
+                "git",
+                "-C",
+                str(ROOT),
+                "ls-files",
+                "-z",
+                "--cached",
+                "--others",
+                "--exclude-standard",
+            ],
+            capture_output=True,
+            check=True,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return {p for p in done.stdout.decode("utf-8").split("\0") if p}
+
+
+def informational_files(sealed: set[str]) -> list[str]:
+    """List the files of the tree that the seal does not cover, for the informational record.
+
+    The list comes from what git versions, so a file that an ignore rule hides (a private working
+    file next to the checkout) never reaches ``output/provenance.json``; without git it falls
+    back to the files on disk.
+
+    Parameters
+    ----------
+    sealed : set of str
+        Paths covered by the seal.
+
+    Returns
+    -------
+    list of str
+        Sorted paths, without the seal files themselves and without caches.
+    """
+    paths = tracked_paths()
+    if paths is None:
+        paths = {
+            p.relative_to(ROOT).as_posix()
+            for p in ROOT.rglob("*")
+            if p.is_file() and ".git" not in p.parts
+        }
+    skip = sealed | {"SHA256SUMS", "output/provenance.json"}
+    return sorted(
+        p
+        for p in paths
+        if p not in skip and not SKIP_PARTS & set(Path(p).parts) and (ROOT / p).is_file()
+    )
+
+
 def render() -> str:
     """Render the ``SHA256SUMS`` text for the current tree.
 
@@ -140,14 +201,7 @@ def build() -> int:
     SUMS.write_text(text)
     chain = hashlib.sha256(text.encode()).hexdigest()
     sealed = {p.relative_to(ROOT).as_posix() for p in sealed_files()}
-    info = sorted(
-        p.relative_to(ROOT).as_posix()
-        for p in ROOT.rglob("*")
-        if p.is_file()
-        and ".git" not in p.parts
-        and not SKIP_PARTS & set(p.parts)
-        and p.relative_to(ROOT).as_posix() not in sealed | {"SHA256SUMS", "output/provenance.json"}
-    )
+    info = informational_files(sealed)
     PROVENANCE.parent.mkdir(exist_ok=True)
     PROVENANCE.write_text(
         json.dumps(

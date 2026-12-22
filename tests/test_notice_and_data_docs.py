@@ -146,3 +146,51 @@ def test_every_contributing_file_and_form_refuses_leaked_material():
         assert "leaked or stolen material" in text and "obtain leaked material" in text, path
     pr = (ROOT / ".github/PULL_REQUEST_TEMPLATE.md").read_text(encoding="utf-8")
     assert "leaked or stolen material" in pr
+
+
+def _jsonl(rel):
+    """Read a JSON-lines file of the repository."""
+    text = (ROOT / rel).read_text(encoding="utf-8")
+    return [json.loads(line) for line in text.splitlines()]
+
+
+def _flat(rel):
+    """Read a text file with every run of whitespace turned into one space."""
+    return " ".join((ROOT / rel).read_text(encoding="utf-8").split())
+
+
+def test_notice_counts_the_control_phrases_as_the_probe_file_does():
+    """NOTICE says how many control phrases the probe file lists as present and as absent."""
+    probe = json.loads((ROOT / "data/audit/probes.json").read_text(encoding="utf-8"))
+    probe = probe["prerelease_recall_probe"]
+    words = {3: "three", 4: "four"}
+    present, absent = len(probe["probe_control_present"]), len(probe["probe_control_absent"])
+    text = _flat("NOTICE")
+    assert f"are the {words[present]} control phrases listed in data/audit/probes.json" in text
+    assert f"the {words[absent]} phrases of the same file listed as absent" in text
+
+
+def test_findings_place_the_polarity_in_the_sentences_file_not_in_the_index():
+    """The negation flag lives in release-cell-sentences.jsonl; the index has no such field."""
+    index = _jsonl("data/derived/screening-index.jsonl")
+    sentences = _jsonl("data/derived/release-cell-sentences.jsonl")
+    assert not any("polarity" in row for row in index)
+    assert sum(row.get("polarity") == "negated" for row in sentences) == 13
+    text = _flat("docs/findings.md")
+    assert (
+        "the file `data/derived/release-cell-sentences.jsonl` marks them `polarity: negated`"
+        in text
+    )
+    assert "the screening index marks" not in text
+
+
+def test_documents_and_filings_are_told_apart_in_every_readme():
+    """2141 documents are 1935 filings and the queue of 1122 is 982: the five READMEs say so."""
+    index = _jsonl("data/derived/screening-index.jsonl")
+    queue = [row for row in index if row["class"] in ("OCORRIDO", "DUVIDOSO")]
+    filings = {row["id"].split(":")[0] for row in index}
+    queue_filings = {row["id"].split(":")[0] for row in queue}
+    assert (len(index), len(filings), len(queue), len(queue_filings)) == (2141, 1935, 1122, 982)
+    for name in READMES:
+        text = (ROOT / name).read_text(encoding="utf-8")
+        assert "1935" in text and "982" in text, name

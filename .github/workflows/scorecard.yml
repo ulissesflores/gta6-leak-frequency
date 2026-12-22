@@ -35,6 +35,8 @@ on:
   # Only by hand, on purpose: the first run is started once the branch is protected, so the first
   # published score is not the unprotected one (ADR 0006). The weekly schedule is added in the
   # first release pull request, after that first run.
+  schedule:
+    - cron: "17 5 * * 1"
   workflow_dispatch:
 permissions: {}
 jobs:
