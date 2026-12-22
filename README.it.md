@@ -12,13 +12,13 @@
 [![Codice: Apache-2.0](https://img.shields.io/badge/codice-Apache--2.0-blue.svg)](LICENSE)
 [![Dati e testo: CC BY 4.0](https://img.shields.io/badge/dati_e_testo-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 o successivo](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![799 test superati](https://img.shields.io/badge/test-799_passing-brightgreen.svg)](tests/)
+[![804 test superati](https://img.shields.io/badge/test-804_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![Conforme a REUSE](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
 [![Riproducibile: catena SHA-256](https://img.shields.io/badge/riproducibile-SHA--256_chain-blueviolet.svg)](SHA256SUMS)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18579/badge)](https://www.bestpractices.dev/projects/18579)
-[![Stato: in attesa del DOI](https://img.shields.io/badge/stato-in_attesa_del_DOI-orange.svg)](docs/evidence/sealed-leaves.json)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25537610-blue.svg)](https://doi.org/10.5281/zenodo.25537610)
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Italiano** · [עברית](README.he.md)
 
@@ -41,17 +41,17 @@
 > **Risultato.** Sei strumenti candidati (EuRepoC, Item 1.05 del Form 8-K della SEC, FBI IC3, Verizon DBIR, VERIS / VCDB e Advisen) sono stati sottoposti ad audit rispetto a otto criteri della preregistrazione, e nessuno li soddisfa: 6 su 6 squalificati, ogni squalifica ancorata a una frase della documentazione dello strumento stesso. Tutti e dieci i controlli della batteria sono stati superati, e 715 interrogazioni pre-rilascio non corrispondono, in un test locale, all'unico caso noto. Una ricerca nell'archivio pubblico della SEC ha vagliato 2141 documenti (1935 depositi distinti) e ne ha messi 1122 (982 depositi), di 271 organizzazioni, in una coda per la lettura umana: corrispondenze di un filtro dichiarato, non conteggiate come incidenti. La serie temporale presupposta dall'affermazione secondo cui tali fughe sono sempre più frequenti non esiste nello spazio sottoposto ad audit, e questo pacchetto non ne costruisce una.
 
 > [!NOTE]
-> **Stato.** Versione 1.0.0, preparata il 2026-12-22. La prima release crea il deposito; finché il suo DOI non compare qui, citare il repository. L'articolo non è in questo repository; verrà inserito quando disporrà di un DOI.
+> **Stato.** Versione 1.0.0, preparata il 2026-12-22. Il pacchetto ha il DOI concettuale [10.5281/zenodo.25537610](https://doi.org/10.5281/zenodo.25537610), che rimanda sempre alla versione più recente; le due edizioni dell'articolo sono in [`docs/article/`](docs/article/).
 
 > [!NOTE]
 > **Studio indipendente.** Questo studio non è affiliato a Rockstar Games o a Take-Two Interactive, né da esse sponsorizzato o approvato; i marchi appartengono ai rispettivi proprietari. Questo repository non contiene materiale trafugato, non rimanda a esso e non lo accetta.
 
 ## L'articolo
 
-| Edizione | Stato |
+| Edizione | File e DOI |
 |---|---|
-| **Inglese:** *Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind*, Codex Hash Research Report 2026-05 | Sarà pubblicato con la release di questo pacchetto |
-| Portoghese (Brasile): *Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo* | Sarà pubblicato con la release di questo pacchetto |
+| **Inglese:** *Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind*, Codex Hash Research Report 2026-05 | [PDF](docs/article/wanted-the-number-nobody-has.en.pdf) · [DOCX](docs/article/wanted-the-number-nobody-has.en.docx) · DOI [10.5281/zenodo.25537775](https://doi.org/10.5281/zenodo.25537775) |
+| Portoghese (Brasile): *Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo* | [PDF](docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.pdf) · [DOCX](docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.docx) · DOI [10.5281/zenodo.25537785](https://doi.org/10.5281/zenodo.25537785) |
 | Italiano: *Ricercato: il numero che nessuno ha. La fuga di GTA VI e sei strumenti che non contano fughe di questo tipo* (traduzione provvisoria del titolo) · spagnolo ed ebraico | Edizioni non disponibili; leggete l'edizione inglese |
 
 L'Appendice B dell'articolo elenca ciò che viene distribuito e ciò che non viene reso pubblico; lo stesso registro, file per file, è in [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json).
@@ -74,7 +74,7 @@ L'Appendice B dell'articolo elenca ciò che viene distribuito e ciò che non vie
 | Audit | Sei strumenti (EuRepoC, Item 1.05 del Form 8-K della SEC, FBI IC3, Verizon DBIR, VERIS / VCDB, Advisen) rispetto a 8 criteri; una batteria di 10 controlli |
 | Ricerca | Archivio pubblico a testo integrale della SEC (EDGAR); 25 anni solari (dal 2001 al 2025); tre ricerche la cui unione ha 2141 documenti di 332 organizzazioni |
 | Replicare | Python 3.11 o successivo; il codice dello studio usa solo la libreria standard e `pytest` esegue i test; pochi secondi |
-| Non distribuito | Il testo della preregistrazione e altri 21 file sigillati di lavoro (solo l'hash), 3 file di frasi letterali di documenti che possono nominare persone, l'articolo prima del DOI, documenti di terzi; 12 file sigillati sono distribuiti esclusivamente sotto forma di copie con dati identificativi oscurati, con i nomi di file dei documenti sostituiti da identificatori opachi; vedi [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) |
+| Non distribuito | Il testo della preregistrazione e altri 21 file sigillati di lavoro (solo l'hash), 3 file di frasi letterali di documenti che possono nominare persone, i file dell'articolo dell'esecuzione sigillata (sostituiti dalle edizioni in `docs/article/`), documenti di terzi; 12 file sigillati sono distribuiti esclusivamente sotto forma di copie con dati identificativi oscurati, con i nomi di file dei documenti sostituiti da identificatori opachi; vedi [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) |
 
 ## Avvio rapido
 
@@ -95,9 +95,9 @@ Output atteso (il tempo varia; la fase di selezione viene omessa perché richied
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
 [PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 799 passed in <seconds>s
+[PASS   ] tests: 804 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash aa2e311d234eee8d10a7901f1de8157c360a77cf84cc8a19924a3fd9a89b1c34
+provenance verified: 75 files, chain_hash 3683c5e6e21714541aa48b52dc5d25df62d416a93ad0a094fb0d5c3d0a69d2fa
 ```
 
 Per verificare solo il sigillo (libreria standard, secondi): `python3 -I make_provenance.py --verify`.
@@ -186,7 +186,7 @@ La documentazione e il codice nuovo sono in inglese. L'evidenza sigillata è in 
 
 ## Citazione
 
-Questa versione non ha ancora un DOI. Finché non l'avrà, citate il repository:
+Citate il pacchetto con il suo DOI concettuale, che rimanda sempre alla versione più recente:
 
 ```bibtex
 @dataset{flores_gta6_leak_frequency,
@@ -194,11 +194,12 @@ Questa versione non ha ancora un DOI. Finché non l'avrà, citate il repository:
   title     = {Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)},
   year      = {2026},
   version   = {1.0.0},
+  doi       = {10.5281/zenodo.25537610},
   url       = {https://github.com/ulissesflores/gta6-leak-frequency}
 }
 ```
 
-Quando il DOI esisterà, il DOI concettuale (che rimanda sempre alla versione più recente) andrà qui e in [`CITATION.cff`](CITATION.cff); ogni versione conserva anche il proprio DOI di versione, per citare uno stato esatto. L'articolo avrà un DOI proprio.
+Ogni versione conserva anche il proprio DOI di versione, per citare uno stato esatto (la prima release candidate ha [10.5281/zenodo.25537611](https://doi.org/10.5281/zenodo.25537611)). Ogni edizione dell'articolo ha un DOI proprio: inglese [10.5281/zenodo.25537775](https://doi.org/10.5281/zenodo.25537775), portoghese [10.5281/zenodo.25537785](https://doi.org/10.5281/zenodo.25537785); vedere [`CITATION.cff`](CITATION.cff).
 
 ## Come contribuire
 

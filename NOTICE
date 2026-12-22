@@ -87,11 +87,15 @@ package and carry no copyright claim of its author. Free TSA's pages declare no 
 the files (checked 2026-12-22 at https://freetsa.org/index_en.php and
 https://freetsa.org/freetsa.html), so none is stated here (LICENSES/LicenseRef-Third-Party-Certificate.txt).
 
-Binary files. The package ships exactly these 14 binary files, each for a stated purpose; a test
+Binary files. The package ships exactly these 18 binary files, each for a stated purpose; a test
 (tests/test_public_tree.py) fails if any other binary file appears in the tree.
 
 | Path | Kind | Purpose |
 |---|---|---|
+| docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.docx | DOCX | article, Portuguese edition (CC-BY-4.0) |
+| docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.pdf | PDF | article, Portuguese edition (CC-BY-4.0) |
+| docs/article/wanted-the-number-nobody-has.en.docx | DOCX | article, English edition (CC-BY-4.0) |
+| docs/article/wanted-the-number-nobody-has.en.pdf | PDF | article, English edition (CC-BY-4.0) |
 | assets/brand/lab-lockup-light.png | PNG | laboratory mark (all rights reserved) |
 | assets/brand/lab-lockup-dark.png | PNG | laboratory mark, dark variant |
 | output/figures/fig1_cobertura_anual.en.png | PNG | sealed figure 1, English |
@@ -107,7 +111,7 @@ Binary files. The package ships exactly these 14 binary files, each for a stated
 | timestamps/AMENDMENT-07-2026-12-22.md.sha256.tsr | RFC 3161 reply | signed time stamp of amendment 7 |
 | timestamps/AMENDMENT-08-2026-12-22.md.sha256.tsr | RFC 3161 reply | signed time stamp of amendment 8 |
 
-Not distributed: the article PDF and DOCX before its DOI, the preregistration file and the other
+Not distributed: the PDF and DOCX of the article in the sealed run (replaced by the editions in docs/article/), the preregistration file and the other
 sealed files listed as withheld in docs/evidence/sealed-leaves.json (the file gives, for each, the
 SHA-256 of the sealed run and the reason it stays out), the sentence-level screening file
 (replaced by the derived index in data/derived/), and the third-party documents above.

@@ -12,13 +12,13 @@
 [![קוד: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![נתונים וטקסט: CC BY 4.0](https://img.shields.io/badge/data_%26_text-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 ומעלה](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![799 בדיקות עוברות](https://img.shields.io/badge/tests-799_passing-brightgreen.svg)](tests/)
+[![804 בדיקות עוברות](https://img.shields.io/badge/tests-804_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![תואם REUSE](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
 [![ניתן לשחזור: שרשרת SHA-256](https://img.shields.io/badge/reproducible-SHA--256_chain-blueviolet.svg)](SHA256SUMS)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18579/badge)](https://www.bestpractices.dev/projects/18579)
-[![ממתין ל־DOI](https://img.shields.io/badge/status-awaiting_DOI-orange.svg)](docs/evidence/sealed-leaves.json)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25537610-blue.svg)](https://doi.org/10.5281/zenodo.25537610)
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · **עברית**
 
@@ -45,7 +45,7 @@
 > **ממצא.** שישה כלים מועמדים (<span dir="ltr">EuRepoC</span>, סעיף 1.05 בטופס <span dir="ltr">8-K</span> של ה־<span dir="ltr">SEC</span>, <span dir="ltr">FBI IC3</span>, <span dir="ltr">Verizon DBIR</span>, <span dir="ltr">VERIS / VCDB</span> ו־<span dir="ltr">Advisen</span>) נבדקו מול שמונה קריטריונים מהרישום המקדים, ואף אחד מהם אינו מקיים אותם: 6 מתוך 6 נפסלו, וכל פסילה מעוגנת במשפט מהתיעוד של הכלי עצמו. מערך הבקרות עובר 10 מתוך 10 בקרות, ו־715 שאילתות טרום־שחרור אינן תואמות, בבדיקה מקומית, את המקרה הידוע היחיד. חיפוש בארכיון הציבורי של ה־SEC סרק 2141 מסמכי דיווח (1935 דיווחים נפרדים, לפי מספר גישה) והציב 1122 מהם (982 דיווחים), מ־271 ארגונים, בתור לקריאה אנושית: התאמות של מסנן מוצהר; הן לא נספרו כאירועים. סדרת הנתונים הנדרשת לבחינת הטענה "הדלפות כאלה נעשות תכופות יותר" אינה קיימת במרחב שנבדק, והחבילה הזו אינה בונה אותה.
 
 > [!NOTE]
-> **מצב.** גרסה 1.0.0, הוכנה ב־2026-12-22. הגרסה הראשונה יוצרת את ההפקדה; עד שה־DOI שלה יתווסף כאן, יש לצטט את המאגר. המאמר אינו במאגר הזה; הוא ייכנס יחד עם ה־DOI שלו.
+> **מצב.** גרסה 1.0.0, הוכנה ב־2026-12-22. לחבילה יש מזהה DOI משותף לכל הגרסאות [10.5281/zenodo.25537610](https://doi.org/10.5281/zenodo.25537610), שמפנה תמיד לגרסה האחרונה; שתי מהדורות המאמר נמצאות ב־[`docs/article/`](docs/article/).
 
 > [!NOTE]
 > **מחקר עצמאי.** מחקר זה אינו קשור ל־<span dir="ltr">Rockstar Games</span> או ל־<span dir="ltr">Take-Two Interactive</span>, ואינו ממומן או מאושר על ידי אחת מהן; הסימנים המסחריים שייכים לבעליהם. המאגר הזה אינו מכיל חומר שהודלף, אינו מפנה אליו ואינו מקבל אותו.
@@ -54,10 +54,10 @@
 
 ## המאמר
 
-| מהדורה | מצב |
+| מהדורה | קבצים ו־DOI |
 |---|---|
-| **אנגלית:** *Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind*, Codex Hash Research Report 2026-05 | יפורסם עם פרסום הגרסה של חבילה זו |
-| פורטוגזית (ברזיל): *Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo* | יפורסם עם פרסום הגרסה של חבילה זו |
+| **אנגלית:** *Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind*, Codex Hash Research Report 2026-05 | [PDF](docs/article/wanted-the-number-nobody-has.en.pdf) · [DOCX](docs/article/wanted-the-number-nobody-has.en.docx) · DOI [10.5281/zenodo.25537775](https://doi.org/10.5281/zenodo.25537775) |
+| פורטוגזית (ברזיל): *Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo* | [PDF](docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.pdf) · [DOCX](docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.docx) · DOI [10.5281/zenodo.25537785](https://doi.org/10.5281/zenodo.25537785) |
 | עברית: *מבוקש: המספר שאין לאף אחד. הדלפת GTA VI ושישה מכשירי מדידה שאינם סופרים הדלפות מסוג זה* (תרגום זמני של הכותרת) · ספרדית ואיטלקית | המהדורות אינן זמינות; קראו את המהדורה באנגלית |
 
 נספח B במאמר מפרט מה מופץ ומה אינו זמין לציבור; אותו רישום, קובץ אחר קובץ, נמצא ב־[`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json).
@@ -80,7 +80,7 @@
 | ביקורת | שישה כלים (<span dir="ltr">EuRepoC</span>, סעיף 1.05 בטופס <span dir="ltr">8-K</span> של ה־<span dir="ltr">SEC</span>, <span dir="ltr">FBI IC3</span>, <span dir="ltr">Verizon DBIR</span>, <span dir="ltr">VERIS / VCDB</span>, <span dir="ltr">Advisen</span>) מול 8 קריטריונים; מערך של 10 בקרות |
 | חיפוש | הארכיון הציבורי של ה־SEC (EDGAR) בטקסט מלא; 25 שנים קלנדריות (2001 עד 2025); שלושה חיפושים שהאיחוד שלהם מונה 2141 דיווחים מ־332 ארגונים |
 | שחזור | Python 3.11 ומעלה; קוד המחקר משתמש רק בספרייה הסטנדרטית, ו־`pytest` מריץ את הבדיקות; כמה שניות |
-| לא מופץ | טקסט הרישום המקדים ו־21 קבצי עבודה חתומים נוספים (גיבוב בלבד), 3 קבצים של משפטים שהועתקו כלשונם מדיווחים שעשויים להזכיר אנשים, המאמר לפני ה־DOI, מסמכים של צדדים שלישיים; 12 קבצים חתומים יוצאים רק כעותקים שפרטים מזהים הוסרו מהם, ושמות הקבצים של המסמכים מוחלפים במזהים אטומים; ראו [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) |
+| לא מופץ | טקסט הרישום המקדים ו־21 קבצי עבודה חתומים נוספים (גיבוב בלבד), 3 קבצים של משפטים שהועתקו כלשונם מדיווחים שעשויים להזכיר אנשים, קובצי המאמר של ההרצה החתומה (הוחלפו במהדורות שב־`docs/article/`), מסמכים של צדדים שלישיים; 12 קבצים חתומים יוצאים רק כעותקים שפרטים מזהים הוסרו מהם, ושמות הקבצים של המסמכים מוחלפים במזהים אטומים; ראו [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) |
 
 ## התחלה מהירה
 
@@ -107,9 +107,9 @@ python run_all.py
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
 [PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 799 passed in <seconds>s
+[PASS   ] tests: 804 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash aa2e311d234eee8d10a7901f1de8157c360a77cf84cc8a19924a3fd9a89b1c34
+provenance verified: 75 files, chain_hash 3683c5e6e21714541aa48b52dc5d25df62d416a93ad0a094fb0d5c3d0a69d2fa
 ```
 
 </div>
@@ -204,7 +204,7 @@ assets/                         איורי ה־README שצוירו בקוד (bra
 
 ## ציטוט
 
-לגרסה זו עדיין אין DOI. עד שיהיה, צטטו את המאגר:
+צטטו את החבילה לפי מזהה ה־DOI המשותף לכל הגרסאות, שמפנה תמיד לגרסה האחרונה:
 
 <div dir="ltr">
 
@@ -214,13 +214,14 @@ assets/                         איורי ה־README שצוירו בקוד (bra
   title     = {Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)},
   year      = {2026},
   version   = {1.0.0},
+  doi       = {10.5281/zenodo.25537610},
   url       = {https://github.com/ulissesflores/gta6-leak-frequency}
 }
 ```
 
 </div>
 
-כשה־DOI יהיה קיים, מזהה ה־DOI המשותף לכל הגרסאות (שמפנה תמיד לגרסה האחרונה) ייכנס לכאן ול־[`CITATION.cff`](CITATION.cff); כל גרסה שומרת גם DOI של הגרסה, כדי לצטט מצב מדויק. למאמר יהיה DOI משלו.
+כל גרסה שומרת גם DOI של הגרסה, כדי לצטט מצב מדויק (למועמדת הגרסה הראשונה יש [10.5281/zenodo.25537611](https://doi.org/10.5281/zenodo.25537611)). לכל מהדורה של המאמר יש DOI משלה: אנגלית [10.5281/zenodo.25537775](https://doi.org/10.5281/zenodo.25537775), פורטוגזית [10.5281/zenodo.25537785](https://doi.org/10.5281/zenodo.25537785); ראו [`CITATION.cff`](CITATION.cff).
 
 ## איך לתרום
 

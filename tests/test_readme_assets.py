@@ -52,6 +52,16 @@ from common import ROOT
 BRAND = ROOT / "assets" / "brand"
 NUMBERS = {e["id"]: e for e in vpn.load()}
 LANGS = ("en", "pt-BR", "es", "it", "he")
+ARTICLE_PDFS = (
+    "docs/article/wanted-the-number-nobody-has.en.pdf",
+    "docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.pdf",
+)
+KNOWN_DOIS = {
+    "10.5281/zenodo.25537610",
+    "10.5281/zenodo.25537611",
+    "10.5281/zenodo.25537775",
+    "10.5281/zenodo.25537785",
+}
 READMES = {
     "en": "README.md",
     "pt-BR": "README.pt-BR.md",
@@ -191,14 +201,16 @@ def test_readme_has_the_selector_the_title_and_the_headline_numbers(lang):
 
 @pytest.mark.parametrize("lang", LANGS)
 def test_readme_links_resolve_and_nothing_unpublished_is_announced(lang):
-    """Every local link or image exists; no PDF, DOI, placeholder or deposit is announced."""
+    """Every local link or image exists; only the article PDFs and the known DOIs appear."""
     text = (ROOT / READMES[lang]).read_text(encoding="utf-8")
     targets = re.findall(r'(?:src|srcset|href)="([^"]+)"|\]\(([^)\s]+)\)', text)
     for target in (a or b for a, b in targets):
         if re.match(r"(https?:|mailto:|#)", target):
             continue
         assert (ROOT / target.split("#")[0]).exists(), (lang, target)
-    assert ".pdf" not in text.lower() and "10.5281/zenodo" not in text
+    pdfs = set(re.findall(r"[\w/.-]+\.pdf", text.lower()))
+    assert pdfs <= {name.lower() for name in ARTICLE_PDFS}, (lang, pdfs)
+    assert set(re.findall(r"10\.5281/zenodo\.\d+", text)) <= KNOWN_DOIS, lang
     assert not re.search(r"TBD|PREENCHER|to be minted|PLACEHOLDER", text, re.IGNORECASE)
 
 

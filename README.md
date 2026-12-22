@@ -12,13 +12,13 @@
 [![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![Data and text: CC BY 4.0](https://img.shields.io/badge/data_%26_text-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 or later](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![799 tests passing](https://img.shields.io/badge/tests-799_passing-brightgreen.svg)](tests/)
+[![804 tests passing](https://img.shields.io/badge/tests-804_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![REUSE compliant](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
 [![Reproducible: SHA-256 chain](https://img.shields.io/badge/reproducible-SHA--256_chain-blueviolet.svg)](SHA256SUMS)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18579/badge)](https://www.bestpractices.dev/projects/18579)
-[![Status: awaiting DOI](https://img.shields.io/badge/status-awaiting_DOI-orange.svg)](docs/evidence/sealed-leaves.json)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25537610-blue.svg)](https://doi.org/10.5281/zenodo.25537610)
 
 **English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -39,17 +39,17 @@
 > **Finding.** Six candidate instruments (EuRepoC, SEC Form 8-K Item 1.05, FBI IC3, Verizon DBIR, VERIS / VCDB and Advisen) were audited against eight criteria of the preregistration, and none satisfies them: 6 of 6 disqualified, each disqualification anchored in a phrase of the instrument's own documentation. The control harness passes 10 of 10 controls, and 715 pre-release queries do not match, in a local test, the one known case. A search of the public SEC archive screened 2141 filing documents (1935 distinct filings, by accession number) and put 1122 of them (982 filings), from 271 organizations, in a queue for human reading: matches of a declared filter, never counted incidents. The series that "such leaks are becoming more frequent" presupposes does not exist in the audited space, and this package does not build one.
 
 > [!NOTE]
-> **Status.** Version 1.0.0, prepared on 2026-12-22. The first release creates the deposit; until its DOI is added here, cite the repository. The article is not in this repository; it enters together with its DOI.
+> **Status.** Version 1.0.0, prepared on 2026-12-22. The package has the concept DOI [10.5281/zenodo.25537610](https://doi.org/10.5281/zenodo.25537610), which always resolves to the latest version; the two editions of the article are in [`docs/article/`](docs/article/).
 
 > [!NOTE]
 > **Independent study.** This study is not affiliated with, sponsored by or endorsed by Rockstar Games or Take-Two Interactive; the trademarks belong to their owners. This repository contains no leaked material, points to none and accepts none.
 
 ## The article
 
-| Edition | Status |
+| Edition | Files and DOI |
 |---|---|
-| **English:** *Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind*, Codex Hash Research Report 2026-05 | To be published with the release of this package |
-| Portuguese (Brazil): *Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo* | To be published with the release of this package |
+| **English:** *Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind*, Codex Hash Research Report 2026-05 | [PDF](docs/article/wanted-the-number-nobody-has.en.pdf) · [DOCX](docs/article/wanted-the-number-nobody-has.en.docx) · DOI [10.5281/zenodo.25537775](https://doi.org/10.5281/zenodo.25537775) |
+| Portuguese (Brazil): *Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo* | [PDF](docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.pdf) · [DOCX](docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.docx) · DOI [10.5281/zenodo.25537785](https://doi.org/10.5281/zenodo.25537785) |
 | Spanish, Italian, Hebrew | Not available; read the English edition |
 
 Appendix B of the article lists what ships and what is withheld; the same register, file by file, is [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json).
@@ -72,7 +72,7 @@ Appendix B of the article lists what ships and what is withheld; the same regist
 | Audit | Six instruments (EuRepoC, SEC Form 8-K Item 1.05, FBI IC3, Verizon DBIR, VERIS / VCDB, Advisen) against 8 criteria; a control harness of 10 controls |
 | Search | Public full-text archive of the SEC (EDGAR); 25 calendar years (2001 to 2025); three searches whose union has 2141 filing documents from 332 organizations |
 | Replicate | Python 3.11 or later; the study's code uses only the standard library, `pytest` runs the tests; a few seconds |
-| Not distributed | The preregistration text and 21 other sealed working files (hash only), 3 files of verbatim filing sentences that may name individuals, the article before its DOI, third-party documents; 12 sealed files ship only as redacted copies, with document file names replaced by opaque ids; see [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) |
+| Not distributed | The preregistration text and 21 other sealed working files (hash only), 3 files of verbatim filing sentences that may name individuals, the article files of the sealed run (replaced by the editions in `docs/article/`), third-party documents; 12 sealed files ship only as redacted copies, with document file names replaced by opaque ids; see [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) |
 
 ## Quick start
 
@@ -93,9 +93,9 @@ Expected output (the time varies; the screening step is skipped because it needs
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
 [PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 799 passed in <seconds>s
+[PASS   ] tests: 804 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash aa2e311d234eee8d10a7901f1de8157c360a77cf84cc8a19924a3fd9a89b1c34
+provenance verified: 75 files, chain_hash 3683c5e6e21714541aa48b52dc5d25df62d416a93ad0a094fb0d5c3d0a69d2fa
 ```
 
 To check only the seal (standard library, seconds): `python3 -I make_provenance.py --verify`.
@@ -184,7 +184,7 @@ Documentation and new code are in English. The sealed evidence is in part in Por
 
 ## Citation
 
-This version has no DOI yet. Until it has one, cite the repository:
+Cite the package by its concept DOI, which always resolves to the latest version:
 
 ```bibtex
 @dataset{flores_gta6_leak_frequency,
@@ -192,11 +192,12 @@ This version has no DOI yet. Until it has one, cite the repository:
   title     = {Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)},
   year      = {2026},
   version   = {1.0.0},
+  doi       = {10.5281/zenodo.25537610},
   url       = {https://github.com/ulissesflores/gta6-leak-frequency}
 }
 ```
 
-When the DOI exists, the concept DOI (it always resolves to the latest version) goes here and in [`CITATION.cff`](CITATION.cff); each version also keeps its own version DOI, to cite one exact state. The article will have a DOI of its own.
+Each version also keeps its own version DOI, to cite one exact state (the first release candidate has [10.5281/zenodo.25537611](https://doi.org/10.5281/zenodo.25537611)). Each edition of the article has a DOI of its own: English [10.5281/zenodo.25537775](https://doi.org/10.5281/zenodo.25537775), Portuguese [10.5281/zenodo.25537785](https://doi.org/10.5281/zenodo.25537785); see [`CITATION.cff`](CITATION.cff).
 
 ## Contributing
 
