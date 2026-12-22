@@ -5,10 +5,11 @@ Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
 
 # Findings
 
-Results of the study and the checks that bound them, in the order the article presents them. Every
-number below is an entry of [`paper_numbers.json`](../paper_numbers.json) or a field of
-[`output/recomputed-results.json`](../output/recomputed-results.json), and is checked by
-`verify_paper_numbers.py` and by the tests. The study is a negative result about instruments: it
+Results of the study and the checks that bound them, in the order the article presents them. The
+numbers below come from [`paper_numbers.json`](../paper_numbers.json),
+[`output/recomputed-results.json`](../output/recomputed-results.json) and the screening index; the first two are
+checked by `verify_paper_numbers.py` and the tests, and the counts 2141, 1935, 1122 and 982 by
+`tests/test_notice_and_data_docs.py`. The study is a negative result about instruments: it
 estimates no frequency, trend or risk.
 
 ## 1. The instruments
@@ -36,8 +37,8 @@ hypothetical; the 1122 documents of the first two classes (982 filings), from 27
 organizations, form a queue for human reading. They are matches of a filter, not incidents: nobody
 adjudicated them.
 
-Two limits travel with the number. At least 19.5% of the sentences of the queue carry litigation
-language (a lexical proxy). And the class is lexical: 13 sentences classed as occurrence language
+Two limits travel with the number. About 19.5% of the sentences of the queue carry litigation
+language (a lexical proxy that may undercount or overcount; its false-positive rate was not measured). And the class is lexical: 13 sentences classed as occurrence language
 are negations ("We have never released our source code from escrow."); the file
 `data/derived/release-cell-sentences.jsonl` marks them `polarity: negated` (join it to the
 screening index by `id`; the index itself has no polarity field) and leaves the class untouched,
@@ -47,8 +48,8 @@ because the class is part of the sealed count.
 
 | Reading | Value |
 |---|---|
-| Queue filings matching a source-code query | 63 of 1122 |
-| Search v2: cells with a release verb that yielded a filing | 1 of 105 (against 7 of 281 without one; Fisher exact p = 0.69) |
+| Queue filing documents matching a source-code query | 63 of 1122 |
+| Search v2: cells with a release verb that yielded a filing | 1 of 105 (against 7 of 281 without one; Fisher exact p = 0.689; 0.679 without the one audit query among the 281) |
 | Search v3: same contrast | 13 of 75 (against 26 of 200; Fisher exact p = 0.44) |
 | VERIS / VCDB: incidents flagged as source-code disclosure, any year | 20 of 10047 |
 

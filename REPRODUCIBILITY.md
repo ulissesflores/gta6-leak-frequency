@@ -97,7 +97,7 @@ the standard library.
   `docs/evidence/preregistration.json`. These hashes show that the text before each amendment is the text that was frozen; they do not
   show when it was frozen, because the text has no external timestamp (see
   [docs/adr/0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); only the hashes of its
-  amendments 7 and 8 were stamped, on 2026-12-22 (`timestamps/README.md`).
+  amendments 7, 8 and 9 were stamped, on 2026-12-22 (`timestamps/README.md`).
 - **The sealed results file and the article files.** They are withheld; the figures and the tables
   that can be published are shipped, and the counts they hold are recomputed.
 

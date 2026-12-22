@@ -16,12 +16,12 @@ The package states in its README, in REPRODUCIBILITY.md and in the register what
 integrity of the sealed bytes and consistency of the stages, not the time they were frozen. The
 dates written in the amendments are the author's declarations, presented as such.
 
-Two timestamps were requested on 2026-12-22, by hash alone, for the last two amendments of the
-preregistration (7 and 8, each in its own file outside the sealed text): one OpenTimestamps proof
+Two timestamps were requested on 2026-12-22, by hash alone, for the last three amendments of the
+preregistration (7, 8 and 9, each in its own file outside the sealed text): one OpenTimestamps proof
 and one RFC 3161 reply per amendment, kept in `timestamps/` with the commands that verify them. The
 preregistration file itself was not stamped again, because its hash is already in the sealed chain.
-Both OpenTimestamps proofs have been upgraded (`ots upgrade`) to Bitcoin block attestations (blocks
-981148 and 981167).
+The OpenTimestamps proofs of amendments 7, 8 and 9 have been upgraded (`ots upgrade`) to Bitcoin block
+attestations (blocks 981148, 981167 and 981218).
 
 ## Alternatives considered
 
@@ -34,5 +34,5 @@ Both OpenTimestamps proofs have been upgraded (`ots upgrade`) to Bitcoin block a
 
 The claim "the plan was frozen before the data" rests on the author's word and on the order of the
 stages inside the sealed chain (the preregistration stage precedes the data stage in the fold), not
-on a public clock. Only amendments 7 and 8 have one, and a timestamp proves the existence of a
+on a public clock. Only amendments 7, 8 and 9 have one, and a timestamp proves the existence of a
 hash at a time, never what the withheld text says.

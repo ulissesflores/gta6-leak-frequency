@@ -31,12 +31,12 @@
     {
       "relation": "isSupplementTo",
       "identifier": "10.5281/zenodo.25537775",
-      "resource_type": "publication-preprint"
+      "resource_type": "publication-report"
     },
     {
       "relation": "isSupplementTo",
       "identifier": "10.5281/zenodo.25537785",
-      "resource_type": "publication-preprint"
+      "resource_type": "publication-report"
     }
   ],
   "notes": "Version 1.0.0, prepared 2026-12-22. Licences: code Apache-2.0, text, data and figures CC BY 4.0 (NOTICE, REUSE.toml); this record's licence field holds CC BY 4.0, the one identifier the field takes, and the code under Apache-2.0 travels in the same package (LICENSE). Third-party phrases quoted in data/audit/instrument-audit.json, data/audit/probes.json and data/derived/release-cell-sentences.jsonl (20 quotations, each with its source) are outside both licences (NOTICE); the Free TSA certificates and replies in timestamps/ are third-party files as well. The Codex Hash Research Laboratory mark (assets/brand/lab-lockup-*.png) is all rights reserved and outside both licences (LICENSES/LicenseRef-Codex-Hash-mark.txt). Author profiles: website https://ulissesflores.com, Lattes CV https://lattes.cnpq.br/6905246706890561."

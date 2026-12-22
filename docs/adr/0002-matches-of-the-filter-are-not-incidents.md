@@ -5,18 +5,17 @@
 
 ## Context
 
-The screening classifies each filing by the verbal mood of the sentences that match a declared
-phrase: it occurred, it is doubtful, or it is hypothetical risk-factor language. A filing in the first
-two classes enters a queue for human adjudication. Nobody has adjudicated it. In the largest cells,
-a lexical proxy finds litigation language in about two thirds of the matched sentences, so many of
-them describe a lawsuit over misappropriated information, not a release of source code.
+The screening classifies each filing document by the verbal mood of the sentences that match a declared
+phrase: it occurred, it is doubtful, or it is hypothetical risk-factor language. A document in the first
+two classes enters a queue for human adjudication. Nobody has adjudicated it. In the highest-yield cell, 183 of 272 matched sentences carry a lexical litigation marker (a proxy,
+not an adjudication).
 
 ## Decision
 
 The package calls these filings *matches of the declared filter* or *queue entries* and never
 incidents; the word *incident* appears only for the databases that record incidents by their own
 definition, such as the VERIS Community Database. The queue's counts are asserted as counts of matches, and
-the litigation proxy is asserted as a lower bound (the screening keeps the sentence, not its paragraph).
+the litigation proxy is asserted as an estimate that may undercount (the screening keeps the sentence, not its paragraph) or overcount (a marker in a sentence that is not litigation); its false-positive rate was not measured.
 
 ## Alternatives considered
 

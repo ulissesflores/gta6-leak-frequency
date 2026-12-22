@@ -4,10 +4,10 @@
     "release_candidate_version_doi": "10.5281/zenodo.25537611"
   },
   "article_run": {
-    "run_id": "20261222T174936Z",
-    "root": "ee467dbd0a1fe3c2ca970e8709cfd463eaa4c3cd57b77ecfa80396c51d2aeee3",
-    "chain_head": "1250495595c1ab21e53e4cb07837b67ad7268dcc229113af00d96a3ee5028f45",
-    "note": "The article files of the sealed study run (docs/evidence/sealed-leaves.json, stage paper) are withheld. These editions replace them and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B; the run above seals these four files."
+    "run_id": "20261222T212020Z",
+    "root": "d88afed94b1cc5195a412c0207436526e5138956f25f1155fbbeac72c61c9d90",
+    "chain_head": "56ececf543f16b77d5c5b605425a55a662f3d0e6a94f180ded6963e7778b31e0",
+    "note": "The article files of the sealed study run (docs/evidence/sealed-leaves.json, stage paper) are withheld. These editions replace them. They differ from the withheld files in the version line, the DOI paragraph of the Technical Note, one verb tense in Appendix B, the Introduction paragraph on the case (it quotes the Rockstar Games statement of 2022-09-19 and says the case was not adjudicated in this version), one added reference (the Form 8-K of that day), two file paths in Section 5.3 and Appendix A, the Technical Note line on Amendment 9, the description of one press report in Section 1, the wording of one limitation (Sections 4.3 and 6) and of one sentence on a test in Section 4.4, the reference provenance note, the address of the Form 8-K reference, and the wording fixes of the final reader round: the description of the press report (Section 1), the 386 cells counted as 385 of the grammar plus one audit query with the totals with and without it (Section 4.4), the precision estimate in Section 5.2, the anchors of the VCDB and Advisen disqualifications, the DBIR row of Appendix A and the text of Appendix B; and the last correction round: the Johnson (2021) passage (Section 1), the two p values and the audit-query counts where the count appears (abstract and Section 4.4), the 53 versus 54 occurrences of the access side, the 385 + 1 cells wording (Sections 3.3, 5.2 and the Figure 2 caption), the chain location in Section 3.5 and Appendix B, and the Appendix B sentence on the number inventory. No sealed number of the study changes; the sensitivity without the audit query is recomputed by recompute_results.py. The run above seals these four files."
   },
   "editions": [
     {
@@ -17,15 +17,15 @@
       "files": [
         {
           "path": "docs/article/wanted-the-number-nobody-has.en.pdf",
-          "md5": "d329f83cfb407920feb0b110131443a8",
-          "sha256": "bdc38601055030b88348c68ca0fcfdb560669308e92762ad72230e9abe5d197b",
-          "size": 540552
+          "md5": "2747e5de333d168f0e6cbfff641e7ff9",
+          "sha256": "6d307e2516cd585e7829f8161e01810d2d5b9c9670e13def2229840ecc5939a6",
+          "size": 548219
         },
         {
           "path": "docs/article/wanted-the-number-nobody-has.en.docx",
-          "md5": "8b20571f74f2ef883aa29eaf9d3c302a",
-          "sha256": "002985107add77e03872e81accd8623296c6e50f40e54d6738077430cd2926bb",
-          "size": 90601
+          "md5": "f833e862450e9658c6acf8677327717f",
+          "sha256": "8d68886bd1f5a6f050135d3a70501bc0b8801867065c3990a3a755c736a3ff57",
+          "size": 92182
         }
       ]
     },
@@ -36,15 +36,15 @@
       "files": [
         {
           "path": "docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.pdf",
-          "md5": "aaa774fb054d2208b501a3e41aa43b19",
-          "sha256": "fe66ca7421275e1a17f2b6f179c7984b65881589b0e0b6af444b883065fd22de",
-          "size": 593299
+          "md5": "6dee64cc6033ff43332c4273ee8b7ec8",
+          "sha256": "8dee13cf91a155175290cfeb48c3647c9b726b4fc950203f006e880ddaedebe1",
+          "size": 553095
         },
         {
           "path": "docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.docx",
-          "md5": "538ccf05c53bbfb9d98b567c22af2777",
-          "sha256": "f6d343ba3f01ed82cc9564a12a4a5c575642f7556f15a632c706fe4e4d92ddb7",
-          "size": 93115
+          "md5": "2b13f8543d3a4d7caad2973ee6409db9",
+          "sha256": "0c7521291b1d92550a2471435c24ed35f527adb39927603a5e3c0b896332bd85",
+          "size": 94677
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
- "chain_hash": "3683c5e6e21714541aa48b52dc5d25df62d416a93ad0a094fb0d5c3d0a69d2fa",
+ "chain_hash": "85dcac0741eaf190ae7181ae8432d0aba7ab0c5a80070550cae9971a80ca8e29",
  "definition": "SHA-256 of the file SHA256SUMS",
  "sealed_files": 75,
  "informational_not_hashed": [
@@ -106,6 +106,10 @@
   "timestamps/AMENDMENT-08-2026-12-22.md.sha256.ots",
   "timestamps/AMENDMENT-08-2026-12-22.md.sha256.tsq",
   "timestamps/AMENDMENT-08-2026-12-22.md.sha256.tsr",
+  "timestamps/AMENDMENT-09-2026-12-22.md.sha256",
+  "timestamps/AMENDMENT-09-2026-12-22.md.sha256.ots",
+  "timestamps/AMENDMENT-09-2026-12-22.md.sha256.tsq",
+  "timestamps/AMENDMENT-09-2026-12-22.md.sha256.tsr",
   "timestamps/README.md",
   "timestamps/freetsa-cacert.pem",
   "timestamps/freetsa-tsa.crt"

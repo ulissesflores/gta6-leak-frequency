@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-pt-BR-dark.svg">
-  <img src="assets/brand/banner-pt-BR-light.svg" width="100%" alt="Frequência de vazamentos de código-fonte e de material pré-lançamento: uma auditoria dos instrumentos que a mediriam. 6 de 6 instrumentos desqualificados, 10 de 10 controles passam, um resultado negativo; critérios pré-registrados, cadeia de hash SHA-256, 112 números do artigo ligados à fonte">
+  <img src="assets/brand/banner-pt-BR-light.svg" width="100%" alt="Frequência de vazamentos de código-fonte e de material pré-lançamento: uma auditoria dos instrumentos que a mediriam. 6 de 6 instrumentos desqualificados, 10 de 10 controles passam, um resultado negativo; critérios pré-registrados, cadeia de hash SHA-256, 122 números do artigo ligados à fonte">
 </picture>
 
 <h3>Nenhum instrumento auditado conta vazamentos de código-fonte e de material pré-lançamento, então não há uma série de dados que permita testar a afirmação de que esses vazamentos estão ficando mais frequentes. Este pacote reúne a evidência selada, os dados congelados que podem ser publicados e todas as verificações, para você não precisar acreditar na palavra do autor.</h3>
@@ -12,7 +12,7 @@
 [![Código: Apache-2.0](https://img.shields.io/badge/código-Apache--2.0-blue.svg)](LICENSE)
 [![Dados e texto: CC BY 4.0](https://img.shields.io/badge/dados_e_texto-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 ou superior](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![804 testes passando](https://img.shields.io/badge/testes-804_passing-brightgreen.svg)](tests/)
+[![829 testes passando](https://img.shields.io/badge/testes-829_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![Em conformidade com REUSE](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
@@ -31,7 +31,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/demo/verify-dark.gif">
-  <img src="assets/demo/verify-light.gif" width="100%" alt="Gravação de terminal: make_provenance.py --verify confirma o selo do pacote; depois run_all.py recalcula a cadeia selada, refaz a união das três buscas, recalcula cada contagem, confere os 112 números do artigo, roda os testes e termina com ALL STEPS PASSED, 1 skipped (input withheld)">
+  <img src="assets/demo/verify-light.gif" width="100%" alt="Gravação de terminal: make_provenance.py --verify confirma o selo do pacote; depois run_all.py recalcula a cadeia selada, refaz a união das três buscas, recalcula cada contagem, confere os 122 números do artigo, roda os testes e termina com ALL STEPS PASSED, 1 skipped (input withheld)">
 </picture>
 <p align="center"><sub>Execução real, gravada com <a href="https://github.com/charmbracelet/vhs">vhs</a> a partir dos scripts em <a href="assets/demo">assets/demo</a> depois do selo final. O terminal está em inglês em todos os idiomas.</sub></p>
 
@@ -61,7 +61,7 @@ O Apêndice B do artigo lista o que é distribuído e o que fica retido; o mesmo
 1. **Um resultado negativo com cadeia de custódia documentada.** Seis instrumentos candidatos avaliados segundo oito critérios do pré-registro: 6 de 6 desqualificados. Cada veredito está ancorado em uma frase da documentação do próprio instrumento, com o endereço e o SHA-256 do documento ([`data/audit/`](data/audit/)).
 2. **Um mecanismo de verificação da auditoria que pode falhar.** 10 de 10 controles passam, entre eles um que injeta um veredito `REAL` em um instrumento e precisa reabrir a questão (código de saída 2), e 715 consultas de pré-lançamento não recuperaram o único caso conhecido.
 3. **Contagens que não são incidentes.** Uma busca por filtro declarado no arquivo público da SEC triou 2141 documentos (1935 protocolos distintos) e pôs 1122 deles (982 protocolos), de 271 organizações, numa fila de avaliação por revisores humanos. O pacote os chama de correspondências; ainda não foram avaliados.
-4. **Um pacote que se verifica sozinho.** A cadeia de hash da execução selada é recalculada a partir dos arquivos distribuídos (22 de 66 folhas a partir dos arquivos distribuídos e 12 a partir de cópias públicas com dados identificadores ocultados; as outras 32 têm hashes declarados pelo manifesto e não podem ser verificados localmente), e 112 números do artigo estão ligados a um arquivo-fonte (74 recalculados, 36 transcritos das evidências, 2 hashes selados).
+4. **Um pacote que se verifica sozinho.** A cadeia de hash da execução selada é recalculada a partir dos arquivos distribuídos (22 de 66 folhas a partir dos arquivos distribuídos e 12 a partir de cópias públicas com dados identificadores ocultados; as outras 32 têm hashes declarados pelo manifesto e não podem ser verificados localmente), e 122 números do artigo estão ligados a um arquivo-fonte (84 recalculados, 36 transcritos das evidências, 2 hashes selados).
 
 ## Em resumo
 
@@ -92,10 +92,10 @@ Saída esperada (o tempo varia; a etapa de triagem é pulada porque precisa de u
 [PASS   ] union of the rounds: union of the three rounds identical, byte for byte, to the frozen union
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
-[PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 804 passed in <seconds>s
+[PASS   ] paper numbers: paper numbers: 122 of 122 hold ({'recomputed': 84, 'transcribed': 36, 'sealed': 2})
+[PASS   ] tests: 829 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash 3683c5e6e21714541aa48b52dc5d25df62d416a93ad0a094fb0d5c3d0a69d2fa
+provenance verified: 75 files, chain_hash 85dcac0741eaf190ae7181ae8432d0aba7ab0c5a80070550cae9971a80ca8e29
 ```
 
 Para conferir só o selo (biblioteca padrão, segundos): `python3 -I make_provenance.py --verify`.
@@ -128,7 +128,7 @@ Todo número acima é uma entrada de [`paper_numbers.json`](paper_numbers.json),
 |---|---|
 | Nenhum dos seis instrumentos auditados satisfaz os 8 critérios; cada desqualificação está ancorada na documentação do próprio instrumento | Que esses seis sejam todos os instrumentos que existem (a lista é enumerada, não exaustiva), ou que os oito critérios tenham sido todos aplicados antes da auditoria: parte do seu uso foi registrada por uma emenda depois dela |
 | O mecanismo de verificação da auditoria passa em 10 de 10 controles | Que o mecanismo julgue relevância: cabe ao autor avaliar se o trecho citado justifica a reprovação |
-| 2141 documentos atenderam aos critérios de um filtro declarado e 1122 aguardam avaliação por revisores humanos | Que algum deles seja um incidente, uma violação ou um vazamento de código-fonte: ainda não foram avaliados, e ao menos 19,5% das frases da fila trazem linguagem de litígio (um indicador lexical) |
+| 2141 documentos atenderam aos critérios de um filtro declarado e 1122 aguardam avaliação por revisores humanos | Que algum deles seja um incidente, uma violação ou um vazamento de código-fonte: ainda não foram avaliados, e cerca de 19,5% das frases da fila trazem linguagem de litígio (um indicador lexical que pode subcontar ou sobrecontar; não medimos a taxa de falso positivo) |
 | A série temporal necessária para sustentar a afirmação de que esses vazamentos estão se tornando mais frequentes não existe no espaço auditado | Qualquer estimativa de frequência, tendência ou risco; nenhuma série de incidência é publicada, e os números exploratórios não permitem tirar conclusões inferenciais |
 | O código distribuído recalcula todo número `recomputed` e a cadeia selada a partir dos arquivos distribuídos | Que a busca, a triagem ou a auditoria possam ser repetidas aqui: são evidência congelada, e 36 números são transcritos dela |
 
@@ -138,10 +138,10 @@ Todo número acima é uma entrada de [`paper_numbers.json`](paper_numbers.json),
 
 Três camadas e um limite. Nenhuma pede que você confie no autor:
 
-1. **Execução selada.** [`runs/`](runs/) guarda o manifesto com a cadeia de hash de nove etapas do estudo. `verify_sealed_chain.py` recalcula cada etapa, o ROOT e a cabeça da cadeia a partir das folhas: 22 de 66 folhas vêm de arquivos distribuídos, outras 12 de cópias públicas com dados identificadores ocultados (cada uma conferida com o hash da cópia, e o hash selado afirmado pelo manifesto; os nomes de arquivo dos documentos viram identificadores opacos, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); as outras 32 ficam retidas, com hashes declarados pelo manifesto e não podem ser verificados localmente. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) diz o motivo de cada uma: 22 são arquivos de trabalho (o pré-registro entre eles), 3 guardam frases literais de documentos que podem nomear pessoas, 4 são arquivos do artigo que esperam o DOI, outros 3 arquivos não são necessários para recalcular um número.
+1. **Execução selada.** [`runs/`](runs/) guarda o manifesto com a cadeia de hash de nove etapas do estudo. `verify_sealed_chain.py` recalcula cada etapa, o ROOT e a cabeça da cadeia a partir das folhas: 22 de 66 folhas vêm de arquivos distribuídos, outras 12 de cópias públicas com dados identificadores ocultados (cada uma conferida com o hash da cópia, e o hash selado afirmado pelo manifesto; os nomes de arquivo dos documentos viram identificadores opacos, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); as outras 32 ficam retidas, com hashes declarados pelo manifesto e não podem ser verificados localmente. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) diz o motivo de cada uma: 22 são arquivos de trabalho (o pré-registro entre eles), 3 guardam frases literais de documentos que podem nomear pessoas, 4 são arquivos do artigo da execução selada, substituídos pelas edições em `docs/article/`, outros 3 arquivos não são necessários para recalcular um número.
 2. **Selo do pacote.** [`SHA256SUMS`](SHA256SUMS) cobre 75 arquivos (dados, registros de evidência, testes, verificadores) e [`output/provenance.json`](output/provenance.json) guarda o seu hash de cadeia; `python3 -I make_provenance.py --verify` recalcula os dois só com a biblioteca padrão. A arte e a gravação em `assets/` ficam fora do selo, porque a gravação mostra o hash de cadeia.
-3. **Números impressos.** [`paper_numbers.json`](paper_numbers.json) liga 112 números do artigo a uma fonte: 74 recalculados, 36 transcritos (evidência congelada que não se refaz offline: o que se confere é que artigo e registro concordam, não que a medição se repita) e 2 hashes selados.
-4. **Limite.** Os selos provam integridade, não data: a cadeia selada não tem carimbo de tempo externo (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); só as duas últimas emendas do pré-registro foram carimbadas, em 2026-12-22, apenas pelo hash e em dois serviços (OpenTimestamps, cujas provas estão completas, com atestação em blocos do Bitcoin, e RFC 3161), em [`timestamps/`](timestamps/README.md). Os commits são assinados com uma chave SSH; o GitHub só mostra "Verified" quando essa chave estiver cadastrada na conta do autor. As tags de release são assinadas com a mesma chave. O texto do pré-registro continua retido; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) traz o hash do arquivo e o dos bytes anteriores a cada uma das suas 6 emendas, que mostram que o texto anterior a cada emenda é o que foi congelado, não quando.
+3. **Números impressos.** [`paper_numbers.json`](paper_numbers.json) liga 122 números do artigo a uma fonte: 84 recalculados, 36 transcritos (evidência congelada que não se refaz offline: o que se confere é que artigo e registro concordam, não que a medição se repita) e 2 hashes selados.
+4. **Limite.** Os selos provam integridade, não data: a cadeia selada não tem carimbo de tempo externo (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); só as três últimas emendas do pré-registro (7, 8 e 9) foram carimbadas, em 2026-12-22, apenas pelo hash e em dois serviços (OpenTimestamps, cujas provas estão completas, com atestação em blocos do Bitcoin, e RFC 3161), em [`timestamps/`](timestamps/README.md). Os commits são assinados com uma chave SSH; o GitHub só mostra "Verified" quando essa chave estiver cadastrada na conta do autor. As tags de release são assinadas com a mesma chave. O texto do pré-registro continua retido; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) traz o hash do arquivo e o dos bytes anteriores a cada uma das suas 6 emendas, que mostram que o texto anterior a cada emenda é o que foi congelado, não quando.
 
 ## Estrutura
 
@@ -155,7 +155,7 @@ data/frozen/                    resultados de busca e resumos de triagem (cópia
 data/derived/                   índice de triagem sem frases, derivado de um arquivo retido
 data/audit/                     registros da auditoria dos instrumentos, da contagem do VCDB e das sondas de recall
 data/README.md                  dicionário de dados: o que é cada arquivo e como ler a classe de um documento
-timestamps/                     carimbos de tempo públicos das emendas 7 e 8 (só hashes) e como verificá-los
+timestamps/                     carimbos de tempo públicos das emendas 7, 8 e 9 (só hashes) e como verificá-los
 scripts/, tools/                os scripts selados que são distribuídos (byte a byte, um deles com informações suprimidas) e o script auxiliar de verificação da cadeia; o extrator do índice de triagem e a ferramenta de ocultação de dados
 docs/evidence/                  registro das folhas seladas, das cópias com dados identificadores ocultados e os hashes dos prefixos do pré-registro
 docs/adr/                       decisões, uma por arquivo
