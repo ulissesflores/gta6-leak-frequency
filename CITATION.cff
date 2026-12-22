@@ -3,6 +3,14 @@ message: "If you use this package, please cite it as below."
 title: "Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)"
 type: dataset
 version: 1.0.0
+doi: "10.5281/zenodo.25537610"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25537610"
+    description: "Concept DOI of the replication package (always resolves to the latest version)"
+  - type: doi
+    value: "10.5281/zenodo.25537611"
+    description: "Version DOI of the release candidate 1.0.0-rc1"
 date-released: "2026-12-22"
 authors:
   - family-names: Flores
@@ -23,6 +31,18 @@ keywords:
   - hash provenance
   - EDGAR
   - video game industry
+preferred-citation:
+  type: report
+  authors:
+    - family-names: Flores
+      given-names: Carlos Ulisses
+      orcid: "https://orcid.org/0000-0002-6034-7765"
+  title: "Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind"
+  number: "Codex Hash Research Report 2026-05"
+  institution:
+    name: Codex Hash Research Laboratory
+  year: 2026
+  doi: "10.5281/zenodo.25537775"
 references:
   - type: article
     authors:
@@ -162,3 +182,14 @@ references:
     collection-title: "2021 IEEE Symposium on Security and Privacy"
     year: 2021
     doi: "10.1109/sp40001.2021.00053"
+  - type: report
+    authors:
+      - family-names: Flores
+        given-names: Carlos Ulisses
+        orcid: "https://orcid.org/0000-0002-6034-7765"
+    title: "Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo"
+    number: "Codex Hash Research Report 2026-05"
+    institution:
+      name: Codex Hash Research Laboratory
+    year: 2026
+    doi: "10.5281/zenodo.25537785"

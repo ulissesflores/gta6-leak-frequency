@@ -167,7 +167,7 @@ def test_withheld_files_are_not_in_the_package_and_each_has_a_reason():
         assert e["category"] in {
             "working-material",
             "privacy-persons",
-            "not-before-doi",
+            "superseded",
             "not-needed",
         }
         assert e["reason"]

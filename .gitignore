@@ -11,10 +11,8 @@ venv/
 # Replication outputs (rebuilt by run_all.py; never sealed)
 output/replication/
 
-# The article enters only with its DOI (the Zenodo deposit is permanent)
+# Working folder of the article; the editions with their DOI are in docs/article/
 docs/paper/
-docs/**/*.pdf
-docs/**/*.docx
 
 # OS
 .DS_Store

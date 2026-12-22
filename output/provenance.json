@@ -1,5 +1,5 @@
 {
- "chain_hash": "aa2e311d234eee8d10a7901f1de8157c360a77cf84cc8a19924a3fd9a89b1c34",
+ "chain_hash": "3683c5e6e21714541aa48b52dc5d25df62d416a93ad0a094fb0d5c3d0a69d2fa",
  "definition": "SHA-256 of the file SHA256SUMS",
  "sealed_files": 75,
  "informational_not_hashed": [
@@ -83,6 +83,11 @@
   "docs/adr/0007-public-copies-redact-document-names.md",
   "docs/adr/0008-community-health-files-and-a-private-conduct-channel.md",
   "docs/architecture.md",
+  "docs/article/EDITIONS.json",
+  "docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.docx",
+  "docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.pdf",
+  "docs/article/wanted-the-number-nobody-has.en.docx",
+  "docs/article/wanted-the-number-nobody-has.en.pdf",
   "docs/code-reference.md",
   "docs/community/CODE_OF_CONDUCT.es.md",
   "docs/community/CODE_OF_CONDUCT.he.md",

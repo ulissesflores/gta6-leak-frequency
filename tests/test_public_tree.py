@@ -33,7 +33,7 @@ from tools import redact_public_copies as red
 
 SKIP_DIRS = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", ".ruff_cache", "replication"}
 # images (the README mark and the terminal recordings) and the binary timestamp proofs
-BINARY = {".png", ".gif", ".ots", ".tsq", ".tsr"}
+BINARY = {".png", ".gif", ".ots", ".tsq", ".tsr", ".pdf", ".docx"}
 # certificates of the time-stamping authority: base64 that decodes to its contact data
 CERTIFICATES = {".pem", ".crt"}
 
@@ -130,18 +130,55 @@ def test_positive_control_the_file_name_check_fires_on_a_listed_name():
     assert forbidden_files(["README.md", "run_all.py"], listed) == set()
 
 
-def test_no_article_files_and_no_office_or_pdf_documents():
-    """No article files and no office or pdf documents."""
-    suffixes = {p.suffix.lower() for p in FILES}
-    assert not suffixes & {".pdf", ".docx", ".doc", ".odt"}
+# The only office and pdf documents of the package: the two editions of the article, each
+# pinned by the MD5 of the file that carries its DOI (the Zenodo deposit is permanent).
+ARTICLE_DIR = "docs/article/"
+ARTICLE_FILES = {
+    ARTICLE_DIR + "wanted-the-number-nobody-has.en.pdf": "d329f83cfb407920feb0b110131443a8",
+    ARTICLE_DIR + "wanted-the-number-nobody-has.en.docx": "8b20571f74f2ef883aa29eaf9d3c302a",
+    ARTICLE_DIR
+    + "procurado-o-numero-que-ninguem-tem.pt-BR.pdf": "aaa774fb054d2208b501a3e41aa43b19",
+    ARTICLE_DIR
+    + "procurado-o-numero-que-ninguem-tem.pt-BR.docx": "538ccf05c53bbfb9d98b567c22af2777",
+}
+
+
+def test_the_only_documents_are_the_four_article_files_pinned_by_md5():
+    """The only pdf and office documents are the four article files, each pinned by MD5."""
+    documents = {
+        p.relative_to(ROOT).as_posix()
+        for p in FILES
+        if p.suffix.lower() in {".pdf", ".docx", ".doc", ".odt"}
+    }
+    assert documents == set(ARTICLE_FILES)
+    for name, md5 in ARTICLE_FILES.items():
+        raw = (ROOT / name).read_bytes()
+        assert hashlib.md5(raw, usedforsecurity=False).hexdigest() == md5, name
     assert not (ROOT / "docs" / "paper").exists()
 
 
-def test_gitignore_keeps_the_article_and_replication_output_out():
-    """Gitignore keeps the article files and the replication output out."""
+def test_the_article_files_carry_no_personal_path_or_address():
+    """The text and the properties inside the article files carry no path or address."""
+    import zipfile
+
+    for name in ARTICLE_FILES:
+        path = ROOT / name
+        assert b"/Users/" not in path.read_bytes() and b"/home/" not in path.read_bytes()
+        if path.suffix != ".docx":
+            continue
+        with zipfile.ZipFile(path) as z:
+            for part in ("word/document.xml", "docProps/core.xml", "docProps/app.xml"):
+                text = z.read(part).decode("utf-8").replace("@2x", "")
+                assert "/Users/" not in text and "/home/" not in text, (name, part)
+                assert not re.search(r"[\w.+-]+@[\w-]+\.[\w.]+", text), (name, part)
+
+
+def test_gitignore_keeps_the_working_folder_and_replication_output_out():
+    """Gitignore keeps the working folder and the replication output out, not the editions."""
     lines = (ROOT / ".gitignore").read_text().splitlines()
-    for needed in ("docs/paper/", "docs/**/*.pdf", "docs/**/*.docx", "output/replication/"):
+    for needed in ("docs/paper/", "output/replication/"):
         assert needed in lines, needed
+    assert not {"docs/**/*.pdf", "docs/**/*.docx", "docs/article/"} & set(lines)
 
 
 def test_no_third_party_document_is_redistributed():
@@ -348,10 +385,10 @@ def listed_binary_files(notice):
     return sorted(r.split("|")[1].strip() for r in rows.splitlines()[2:])
 
 
-def test_binary_files_are_exactly_the_14_listed_in_the_notice():
-    """The tracked binary files are exactly the 14 that the NOTICE table lists."""
+def test_binary_files_are_exactly_the_18_listed_in_the_notice():
+    """The tracked binary files are exactly the 18 that the NOTICE table lists."""
     listed = listed_binary_files((ROOT / "NOTICE").read_text(encoding="utf-8"))
-    assert len(listed) == 14
+    assert len(listed) == 18
     assert binary_files() == listed
 
 

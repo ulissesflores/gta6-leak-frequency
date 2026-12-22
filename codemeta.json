@@ -41,5 +41,20 @@
     "https://lattes.cnpq.br/6905246706890561"
   ],
   "developmentStatus": "active",
-  "readme": "https://github.com/ulissesflores/gta6-leak-frequency/blob/main/README.md"
+  "readme": "https://github.com/ulissesflores/gta6-leak-frequency/blob/main/README.md",
+  "identifier": "https://doi.org/10.5281/zenodo.25537610",
+  "referencePublication": [
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind",
+      "inLanguage": "en",
+      "identifier": "https://doi.org/10.5281/zenodo.25537775"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo",
+      "inLanguage": "pt-BR",
+      "identifier": "https://doi.org/10.5281/zenodo.25537785"
+    }
+  ]
 }

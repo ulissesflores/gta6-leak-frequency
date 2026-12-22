@@ -534,8 +534,8 @@
    "sha256": "8d6f8490072bd295b6e0a9a60fa4c0ae4bb40c2360a0c2111e38a3e0dd44af2c",
    "size": 90554,
    "status": "withheld",
-   "category": "not-before-doi",
-   "reason": "The article PDF and DOCX are published only with the DOI."
+   "category": "superseded",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B."
   },
   {
    "path": "docs/paper/paper-final-en.pdf",
@@ -543,8 +543,8 @@
    "sha256": "985e2825112ea5c0cfc78c233e4413cd1f114912033f412fee1cee901ef42635",
    "size": 540390,
    "status": "withheld",
-   "category": "not-before-doi",
-   "reason": "The article PDF and DOCX are published only with the DOI."
+   "category": "superseded",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B."
   },
   {
    "path": "docs/paper/paper-final.docx",
@@ -552,8 +552,8 @@
    "sha256": "6be01b8c89950ef74a44be66deae67fbac50586df771490d2a24363a588ba6a6",
    "size": 93037,
    "status": "withheld",
-   "category": "not-before-doi",
-   "reason": "The article PDF and DOCX are published only with the DOI."
+   "category": "superseded",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B."
   },
   {
    "path": "docs/paper/paper-final.pdf",
@@ -561,8 +561,8 @@
    "sha256": "f472ed04312699f899bd1632e4c7ddbc3b0d23b2072c43b8dd9371cb5c30513f",
    "size": 593040,
    "status": "withheld",
-   "category": "not-before-doi",
-   "reason": "The article PDF and DOCX are published only with the DOI."
+   "category": "superseded",
+   "reason": "Withheld; the sealed hash is affirmed by the manifest. The editions with a DOI in docs/article/ replace this file and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B."
   }
  ]
 }

@@ -41,7 +41,7 @@ def test_versions_agree_in_every_file():
     code = json.loads((ROOT / "codemeta.json").read_text())
     proj = tomllib.loads((ROOT / "pyproject.toml").read_text())["project"]
     assert {cff()["version"], code["version"], proj["version"]} == {"1.0.0"}
-    assert zen["version"] == "1.0.0-rc1"
+    assert zen["version"] == "1.0.0"
 
 
 def test_the_title_the_author_and_the_licences_agree_in_the_three_metadata_files():
@@ -124,9 +124,49 @@ def test_security_policy_has_a_reporting_link_and_a_deadline():
     assert "14 days" in text and "90" in text
 
 
-def test_readme_is_minimal_and_in_english_and_states_no_release():
-    """Readme is minimal and in english and states no release."""
+def test_readme_is_in_english_and_states_the_concept_doi():
+    """Readme is in english, shows the verification output and states the concept doi."""
     text = (ROOT / "README.md").read_text()
-    assert "awaiting DOI" in text
+    assert "awaiting DOI" not in text
     assert "provenance verified" in text
-    assert "10.5281/zenodo" not in text  # no DOI exists
+    assert "10.5281/zenodo.25537610" in text
+
+
+PACKAGE_DOI = "10.5281/zenodo.25537610"
+EDITION_DOIS = {"en": "10.5281/zenodo.25537775", "pt-BR": "10.5281/zenodo.25537785"}
+
+
+def test_the_dois_agree_in_the_metadata_the_readmes_and_the_editions_file():
+    """The concept DOI and the two article DOIs are the same in every file that states them."""
+    zen = json.loads((ROOT / ".zenodo.json").read_text())
+    code = json.loads((ROOT / "codemeta.json").read_text())
+    editions = json.loads((ROOT / "docs/article/EDITIONS.json").read_text())
+    text = cff()["text"]
+    assert f'doi: "{PACKAGE_DOI}"' in text
+    assert code["identifier"] == f"https://doi.org/{PACKAGE_DOI}"
+    assert {e["language"]: e["doi"] for e in editions["editions"]} == EDITION_DOIS
+    assert editions["package"]["concept_doi"] == PACKAGE_DOI
+    assert {r["identifier"] for r in zen["related_identifiers"]} >= {
+        REPO_URL,
+        *EDITION_DOIS.values(),
+    }
+    assert {r["identifier"] for r in code["referencePublication"]} == {
+        f"https://doi.org/{d}" for d in EDITION_DOIS.values()
+    }
+    for doi in EDITION_DOIS.values():
+        assert f'doi: "{doi}"' in text
+    for name in ("README.md", "README.pt-BR.md", "README.es.md", "README.it.md", "README.he.md"):
+        readme = (ROOT / name).read_text(encoding="utf-8")
+        for doi in (PACKAGE_DOI, *EDITION_DOIS.values()):
+            assert f"https://doi.org/{doi}" in readme, (name, doi)
+
+
+def test_the_editions_file_names_the_run_that_seals_the_article_files():
+    """The editions file lists the four article files with their MD5 and the run that seals them."""
+    editions = json.loads((ROOT / "docs/article/EDITIONS.json").read_text())
+    run = editions["article_run"]
+    assert re.fullmatch(r"\d{8}T\d{6}Z", run["run_id"])
+    assert re.fullmatch(r"[0-9a-f]{64}", run["root"])
+    assert re.fullmatch(r"[0-9a-f]{64}", run["chain_head"])
+    files = [f for e in editions["editions"] for f in e["files"]]
+    assert len(files) == 4 and all(len(f["md5"]) == 32 for f in files)

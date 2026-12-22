@@ -1,0 +1,52 @@
+{
+  "package": {
+    "concept_doi": "10.5281/zenodo.25537610",
+    "release_candidate_version_doi": "10.5281/zenodo.25537611"
+  },
+  "article_run": {
+    "run_id": "20261222T174936Z",
+    "root": "ee467dbd0a1fe3c2ca970e8709cfd463eaa4c3cd57b77ecfa80396c51d2aeee3",
+    "chain_head": "1250495595c1ab21e53e4cb07837b67ad7268dcc229113af00d96a3ee5028f45",
+    "note": "The article files of the sealed study run (docs/evidence/sealed-leaves.json, stage paper) are withheld. These editions replace them and differ only in the version line, the DOI paragraph of the Technical Note and one verb tense in Appendix B; the run above seals these four files."
+  },
+  "editions": [
+    {
+      "language": "en",
+      "title": "Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind",
+      "doi": "10.5281/zenodo.25537775",
+      "files": [
+        {
+          "path": "docs/article/wanted-the-number-nobody-has.en.pdf",
+          "md5": "d329f83cfb407920feb0b110131443a8",
+          "sha256": "bdc38601055030b88348c68ca0fcfdb560669308e92762ad72230e9abe5d197b",
+          "size": 540552
+        },
+        {
+          "path": "docs/article/wanted-the-number-nobody-has.en.docx",
+          "md5": "8b20571f74f2ef883aa29eaf9d3c302a",
+          "sha256": "002985107add77e03872e81accd8623296c6e50f40e54d6738077430cd2926bb",
+          "size": 90601
+        }
+      ]
+    },
+    {
+      "language": "pt-BR",
+      "title": "Procurado: o número que ninguém tem. O vazamento do GTA VI e seis instrumentos que não contam vazamentos desse tipo",
+      "doi": "10.5281/zenodo.25537785",
+      "files": [
+        {
+          "path": "docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.pdf",
+          "md5": "aaa774fb054d2208b501a3e41aa43b19",
+          "sha256": "fe66ca7421275e1a17f2b6f179c7984b65881589b0e0b6af444b883065fd22de",
+          "size": 593299
+        },
+        {
+          "path": "docs/article/procurado-o-numero-que-ninguem-tem.pt-BR.docx",
+          "md5": "538ccf05c53bbfb9d98b567c22af2777",
+          "sha256": "f6d343ba3f01ed82cc9564a12a4a5c575642f7556f15a632c706fe4e4d92ddb7",
+          "size": 93115
+        }
+      ]
+    }
+  ]
+}
