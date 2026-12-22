@@ -67,7 +67,16 @@ FROZEN = ROOT / "data" / "frozen"
 ROUND_LISTS = ("v1b", "v2", "v3")
 
 
-ABSOLUTE_PATH = re.compile(r"(?<![\w.:/\\>-])(?:[A-Za-z]:\\|/)(?:[\w.@+~ -]+[\\/])+[\w.@+~-]*")
+# A separator is one or two backslashes (a Windows path, or its escaped form in a printed
+# exception) or a slash; a name may hold a space or an apostrophe inside it, never at its end.
+_SEP = r"(?:\\{1,2}|/)"
+_NAME = r"(?:[\w.@+~$-]|'(?=\w)|[ ](?=[\w.@+~$-]))+"
+_LAST = r"(?:[\w.@+~$-]|'(?=\w))+"
+ABSOLUTE_PATH = re.compile(
+    r"(?<![\w.:/\\>-])"
+    rf"(?:[A-Za-z]:{_SEP}|\\{{2,4}}|/)"
+    rf"(?:{_NAME}{_SEP})+(?:{_LAST})?"
+)
 
 
 def scrub(text: str) -> str:
@@ -75,6 +84,8 @@ def scrub(text: str) -> str:
 
     A status line is what a reader pastes into a bug report, and an absolute path names the
     machine and the user; the repository root becomes ``<repo>`` and any other path ``<path>``.
+    Windows paths (also with doubled backslashes), network paths and names with an apostrophe
+    are covered.
 
     Parameters
     ----------
@@ -86,7 +97,9 @@ def scrub(text: str) -> str:
     str
         The same line without absolute paths.
     """
-    return ABSOLUTE_PATH.sub("<path>", text.replace(str(ROOT), "<repo>"))
+    root = str(ROOT)
+    text = text.replace(root, "<repo>").replace(root.replace("\\", "\\\\"), "<repo>")
+    return ABSOLUTE_PATH.sub("<path>", text)
 
 
 def run(args: list[str]) -> subprocess.CompletedProcess:
@@ -197,10 +210,10 @@ def main(argv: list[str]) -> int:
         failed += status == "FAIL"
         skipped += status == "SKIPPED"
         print(f"[{status:7}] {name}: {scrub(msg)}", flush=True)
-    note = f", {skipped} skipped (input withheld)" if skipped else ""
-    print(f"ALL STEPS PASSED{note}" if not failed else f"{failed} step(s) failed{note}", flush=True)
     status, msg = step(["make_provenance.py", "--verify"])
     failed += status == "FAIL"
+    note = f", {skipped} skipped (input withheld)" if skipped else ""
+    print(f"ALL STEPS PASSED{note}" if not failed else f"{failed} step(s) failed{note}", flush=True)
     print(msg)
     return failed
 

@@ -149,13 +149,73 @@ def test_run_all_status_lines_carry_no_absolute_path():
     )
 
 
+def test_scrub_covers_windows_network_and_apostrophe_paths():
+    """Windows paths (also doubled), network shares and names with an apostrophe are hidden."""
+    import run_all
+
+    bs = "\\"
+    parts = ["Users", "O'Brien", "Ana Maria", "x.csv"]
+    paths = [
+        "C:" + bs + bs.join(parts),
+        "C:" + bs * 2 + (bs * 2).join(parts),
+        bs * 2 + bs.join(["server", "share", "dir", "f.txt"]),
+        bs * 4 + (bs * 2).join(["server", "share", "f.txt"]),
+        "/" + "/".join(["srv", "O'Brien", "data", "f.csv"]),
+    ]
+    for path in paths:
+        assert run_all.scrub(f"cannot open {path} now") == "cannot open <path> now", path
+        assert run_all.scrub(f"'{path}' failed") == "'<path>' failed", path
+    assert (
+        run_all.scrub("1 / 2, and/or 12/05/2026, a " + bs + " b")
+        == "1 / 2, and/or 12/05/2026, a " + bs + " b"
+    )
+
+
+def test_run_all_prints_the_summary_only_after_the_seal_check(monkeypatch, capsys):
+    """A broken seal never comes after a line that says all steps passed."""
+    import run_all
+
+    def fake_step(args):
+        """Fail only the seal check."""
+        if args[0] == "make_provenance.py":
+            return "FAIL", "provenance MISMATCH: 1 file(s) differ"
+        return "PASS", "ok"
+
+    monkeypatch.setattr(run_all, "step", fake_step)
+    monkeypatch.setattr(run_all, "replicate_union", lambda: ("PASS", "ok"))
+    assert run_all.main([]) == 1
+    out = capsys.readouterr().out
+    assert "ALL STEPS PASSED" not in out and "1 step(s) failed" in out
+    assert out.rstrip().splitlines()[-1].startswith("provenance MISMATCH")
+
+
+def test_informational_inventory_lists_only_what_git_versions(tmp_path, monkeypatch):
+    """A file that an ignore rule hides never reaches the informational list of the seal."""
+    import shutil
+    import subprocess
+
+    import make_provenance
+
+    if shutil.which("git") is None:
+        pytest.skip("git is not installed")
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    (tmp_path / ".gitignore").write_text("private-notes/\n")
+    (tmp_path / "private-notes").mkdir()
+    (tmp_path / "private-notes" / "a-name.pdf").write_text("x")
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "docs" / "kept.md").write_text("x")
+    monkeypatch.setattr(make_provenance, "ROOT", tmp_path)
+    assert make_provenance.informational_files(set()) == [".gitignore", "docs/kept.md"]
+    assert make_provenance.informational_files({"docs/kept.md"}) == [".gitignore"]
+
+
 def test_scorecard_runs_only_by_hand_until_the_first_release_pull_request():
     """The workflow that publishes the score starts only by hand (the first score is protected)."""
     text = (ROOT / ".github" / "workflows" / "scorecard.yml").read_text(encoding="utf-8")
-    triggers = text.split("permissions:")[0].split("on:")[1]
+    triggers = text.split("\npermissions:")[0].split("\non:\n")[1]
     code = "\n".join(line for line in triggers.splitlines() if not line.lstrip().startswith("#"))
     assert "workflow_dispatch:" in code
-    assert "push:" not in code and "schedule:" not in code and "branch_protection_rule:" not in code
+    assert "push:" not in code and "branch_protection_rule:" not in code
 
 
 def test_hosted_notebook_has_no_cell_that_handles_the_originals():

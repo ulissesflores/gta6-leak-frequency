@@ -30,16 +30,18 @@ verdict into an instrument and must reopen the question.
 ## 2. The screening of the SEC archive
 
 Three searches of the public full-text archive (25 calendar years, 2001 to 2025) have a union of
-**2141 filings** from 332 organizations. A declared lexical filter classed 719 as occurrence
-language, 403 as doubtful and 1019 as hypothetical; the 1122 of the first two classes, from 271
+**2141 filing documents** (1935 distinct filings, by accession number) from 332 organizations. A
+declared lexical filter classed 719 as occurrence language, 403 as doubtful and 1019 as
+hypothetical; the 1122 documents of the first two classes (982 filings), from 271
 organizations, form a queue for human reading. They are matches of a filter, not incidents: nobody
 adjudicated them.
 
 Two limits travel with the number. At least 19.5% of the sentences of the queue carry litigation
 language (a lexical proxy). And the class is lexical: 13 sentences classed as occurrence language
-are negations ("We have never released our source code from escrow."); the screening index marks
-them `polarity: negated` and leaves the class untouched, because the class is part of the sealed
-count.
+are negations ("We have never released our source code from escrow."); the file
+`data/derived/release-cell-sentences.jsonl` marks them `polarity: negated` (join it to the
+screening index by `id`; the index itself has no polarity field) and leaves the class untouched,
+because the class is part of the sealed count.
 
 ## 3. Sensitivity (exploratory, no inference)
 

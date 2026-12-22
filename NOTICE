@@ -64,7 +64,7 @@ Row 16 is the sentence found in data/derived/release-cell-sentences.jsonl (field
 13 rows are 13 filings of the same company, each identified there by accession number and date).
 Rows 17 to 20 are the four control phrases listed in data/audit/probes.json (field
 `probe_control_present`), the phrases the recall probe of the study had to find again in that
-quarterly report; the four phrases of the same file listed as absent (`probe_control_absent`) are
+quarterly report; the three phrases of the same file listed as absent (`probe_control_absent`) are
 the author's own wording, not quotations.
 
 Rows 8 to 10 were checked in the 2025 edition of the report (SHA-256 6e0affcc35112764b60cb2d24659366d5eb40b634e88e360a0a395da3d7d02f0);

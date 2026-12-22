@@ -2,8 +2,8 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)",
-  "description": "Replication package of the article \"Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind\" (Codex Hash Research Report 2026-05). The hypothesis that such leaks are becoming more frequent presupposes a series that no audited instrument provides. The package ships the sealed hash chain of the study, the frozen search and screening data that can be published, the records of the audit of six candidate instruments against eight preregistered criteria, and checks that recompute from them the counts of the article (2141 filings screened, 1122 in a human adjudication queue from 271 organizations) and tie every printed number to its source. The files that cannot be published are withheld, each with its sealed SHA-256 and the reason.",
-  "version": "0.1.0",
+  "description": "Replication package of the article \"Wanted: The Number Nobody Has. The GTA VI Leak and Six Instruments That Do Not Count Leaks of This Kind\" (Codex Hash Research Report 2026-05). The hypothesis that such leaks are becoming more frequent presupposes a series that no audited instrument provides. The package ships the sealed hash chain of the study, the frozen search and screening data that can be published, the records of the audit of six candidate instruments against eight preregistered criteria, and checks that recompute from them the counts of the article (2141 filing documents screened, 1122 in a human adjudication queue from 271 organizations) and tie every printed number to its source. The files that cannot be published are withheld, each with its sealed SHA-256 and the reason.",
+  "version": "1.0.0",
   "dateCreated": "2026-12-22",
   "dateModified": "2026-12-22",
   "license": [

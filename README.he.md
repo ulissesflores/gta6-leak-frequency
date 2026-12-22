@@ -12,12 +12,13 @@
 [![קוד: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![נתונים וטקסט: CC BY 4.0](https://img.shields.io/badge/data_%26_text-CC_BY_4.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Python 3.11 ומעלה](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![791 בדיקות עוברות](https://img.shields.io/badge/tests-791_passing-brightgreen.svg)](tests/)
+[![799 בדיקות עוברות](https://img.shields.io/badge/tests-799_passing-brightgreen.svg)](tests/)
 [![CI](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml/badge.svg)](https://github.com/ulissesflores/gta6-leak-frequency/actions/workflows/ci.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ulissesflores/gta6-leak-frequency/blob/main/colab/replication.ipynb)
 [![תואם REUSE](https://img.shields.io/badge/REUSE-compliant-green.svg)](REUSE.toml)
 [![ניתן לשחזור: שרשרת SHA-256](https://img.shields.io/badge/reproducible-SHA--256_chain-blueviolet.svg)](SHA256SUMS)
-[![לא הופקד: טרם פורסמה גרסה ואין DOI](https://img.shields.io/badge/status-not_deposited-orange.svg)](docs/evidence/sealed-leaves.json)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18579/badge)](https://www.bestpractices.dev/projects/18579)
+[![ממתין ל־DOI](https://img.shields.io/badge/status-awaiting_DOI-orange.svg)](docs/evidence/sealed-leaves.json)
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · **עברית**
 
@@ -41,10 +42,10 @@
 </div>
 
 > [!IMPORTANT]
-> **ממצא.** שישה כלים מועמדים (<span dir="ltr">EuRepoC</span>, סעיף 1.05 בטופס <span dir="ltr">8-K</span> של ה־<span dir="ltr">SEC</span>, <span dir="ltr">FBI IC3</span>, <span dir="ltr">Verizon DBIR</span>, <span dir="ltr">VERIS / VCDB</span> ו־<span dir="ltr">Advisen</span>) נבדקו מול שמונה קריטריונים מהרישום המקדים, ואף אחד מהם אינו מקיים אותם: 6 מתוך 6 נפסלו, וכל פסילה מעוגנת במשפט מהתיעוד של הכלי עצמו. מערך הבקרות עובר 10 מתוך 10 בקרות, ו־715 שאילתות טרום־שחרור אינן תואמות, בבדיקה מקומית, את המקרה הידוע היחיד. חיפוש בארכיון הציבורי של ה־SEC סרק 2141 דיווחים והציב 1122 מהם, מ־271 ארגונים, בתור לקריאה אנושית: התאמות של מסנן מוצהר; הן לא נספרו כאירועים. סדרת הנתונים הנדרשת לבחינת הטענה "הדלפות כאלה נעשות תכופות יותר" אינה קיימת במרחב שנבדק, והחבילה הזו אינה בונה אותה.
+> **ממצא.** שישה כלים מועמדים (<span dir="ltr">EuRepoC</span>, סעיף 1.05 בטופס <span dir="ltr">8-K</span> של ה־<span dir="ltr">SEC</span>, <span dir="ltr">FBI IC3</span>, <span dir="ltr">Verizon DBIR</span>, <span dir="ltr">VERIS / VCDB</span> ו־<span dir="ltr">Advisen</span>) נבדקו מול שמונה קריטריונים מהרישום המקדים, ואף אחד מהם אינו מקיים אותם: 6 מתוך 6 נפסלו, וכל פסילה מעוגנת במשפט מהתיעוד של הכלי עצמו. מערך הבקרות עובר 10 מתוך 10 בקרות, ו־715 שאילתות טרום־שחרור אינן תואמות, בבדיקה מקומית, את המקרה הידוע היחיד. חיפוש בארכיון הציבורי של ה־SEC סרק 2141 מסמכי דיווח (1935 דיווחים נפרדים, לפי מספר גישה) והציב 1122 מהם (982 דיווחים), מ־271 ארגונים, בתור לקריאה אנושית: התאמות של מסנן מוצהר; הן לא נספרו כאירועים. סדרת הנתונים הנדרשת לבחינת הטענה "הדלפות כאלה נעשות תכופות יותר" אינה קיימת במרחב שנבדק, והחבילה הזו אינה בונה אותה.
 
 > [!NOTE]
-> **מצב.** הוכנה ב־2026-12-22 ולא הופקדה בשום מקום: טרם פורסמה גרסה ואין DOI. המאמר אינו במאגר הזה; הוא ייכנס יחד עם ה־DOI שלו.
+> **מצב.** גרסה 1.0.0, הוכנה ב־2026-12-22. הגרסה הראשונה יוצרת את ההפקדה; עד שה־DOI שלה יתווסף כאן, יש לצטט את המאגר. המאמר אינו במאגר הזה; הוא ייכנס יחד עם ה־DOI שלו.
 
 > [!NOTE]
 > **מחקר עצמאי.** מחקר זה אינו קשור ל־<span dir="ltr">Rockstar Games</span> או ל־<span dir="ltr">Take-Two Interactive</span>, ואינו ממומן או מאושר על ידי אחת מהן; הסימנים המסחריים שייכים לבעליהם. המאגר הזה אינו מכיל חומר שהודלף, אינו מפנה אליו ואינו מקבל אותו.
@@ -67,7 +68,7 @@
 
 1. **תוצאה שלילית עם שרשרת משמורת.** שישה כלים מועמדים נבדקו מול שמונה קריטריונים מהרישום המקדים: 6 מתוך 6 נפסלו. כל קביעה מעוגנת במשפט מהתיעוד של הכלי עצמו, עם כתובת המסמך ו־SHA-256 שלו (<span dir="ltr">[`data/audit/`](data/audit/)</span>).
 2. **כלי הבדיקה של הביקורת שיכול להיכשל.** כל עשר בדיקות הבקרה עברו בהצלחה, ובהן אחת שמזריקה לכלי קביעה מסוג `REAL` ואמורה לפתוח מחדש את השאלה (קוד יציאה 2), ו־715 שאילתות טרום־שחרור אינן תואמות את המקרה הידוע היחיד.
-3. **ספירות שאינן אירועים.** חיפוש במסנן מוצהר בארכיון הציבורי של ה־SEC סרק 2141 דיווחים והציב 1122 מהם, מ־271 ארגונים, בתור להכרעה אנושית. החבילה קוראת להם התאמות; איש לא הכריע בהם.
+3. **ספירות שאינן אירועים.** חיפוש במסנן מוצהר בארכיון הציבורי של ה־SEC סרק 2141 מסמכי דיווח (1935 דיווחים נפרדים, לפי מספר גישה) והציב 1122 מהם (982 דיווחים), מ־271 ארגונים, בתור להכרעה אנושית. החבילה קוראת להם התאמות; איש לא הכריע בהם.
 4. **חבילה שבודקת את עצמה.** שרשרת הגיבוב של ההרצה החתומה מחושבת מחדש מהקבצים המופצים (22 מתוך 66 עלים מהקבצים המופצים ו־12 מעותקים ציבוריים שפרטים מזהים הוסרו מהם; ערכי הגיבוב של ה־32 האחרים מוצהרים במניפסט ולא ניתן לאמתם כאן), ו־112 נתונים מספריים המופיעים במאמר קשורים לקובץ מקור (74 חושבו מחדש, 36 הועתקו מן הראיות המקוריות, 2 גיבובים חתומים).
 
 ## במבט חטוף
@@ -106,9 +107,9 @@ python run_all.py
 [SKIPPED] screening index: needs the withheld screening file (pass --triage PATH)
 [PASS   ] recomputed results: recomputed results identical to output/recomputed-results.json
 [PASS   ] paper numbers: paper numbers: 112 of 112 hold ({'recomputed': 74, 'transcribed': 36, 'sealed': 2})
-[PASS   ] tests: 791 passed in <seconds>s
+[PASS   ] tests: 799 passed in <seconds>s
 ALL STEPS PASSED, 1 skipped (input withheld)
-provenance verified: 75 files, chain_hash c78b9643c11697537691b9cce015f5c01884ab0e8231adee992ef769a39f5aae
+provenance verified: 75 files, chain_hash aa2e311d234eee8d10a7901f1de8157c360a77cf84cc8a19924a3fd9a89b1c34
 ```
 
 </div>
@@ -156,7 +157,7 @@ provenance verified: 75 files, chain_hash c78b9643c11697537691b9cce015f5c01884ab
 1. **ההרצה החתומה.** <span dir="ltr">[`runs/`](runs/)</span> שומר את המניפסט עם שרשרת הגיבוב בת תשעת השלבים של המחקר. `verify_sealed_chain.py` מחשב מחדש כל שלב, את ה־ROOT ואת ראש השרשרת מהעלים: 22 מתוך 66 עלים מגיעים מקבצים מופצים, עוד 12 מעותקים ציבוריים שפרטים מזהים הוסרו מהם (כל אחד נבדק מול גיבוב העותק, והגיבוב החתום מאושר על ידי המניפסט; שמות הקבצים של המסמכים הופכים למזהים אטומים, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); ה־32 האחרים נשמרים ללא פרסום, וערכי הגיבוב שלהם מוצהרים במניפסט ולא ניתן לאמתם כאן. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) מציין את הסיבה לכל אחד: 22 הם קבצי עבודה (הרישום המקדים ביניהם), 3 מכילים משפטים שהועתקו כלשונם מדיווחים שעשויים להזכיר אנשים, 4 הם קבצי מאמר שממתינים ל־<span dir="ltr">DOI</span>, 3 אינם נחוצים כדי לחשב מספר מחדש.
 2. **חותם החבילה.** [`SHA256SUMS`](SHA256SUMS) מכסה 75 קבצים (נתונים, רישומי ראיות, בדיקות, מאמתים) ו־[`output/provenance.json`](output/provenance.json) שומר את ערך הגיבוב של השרשרת שלו; <span dir="ltr">`python3 -I make_provenance.py --verify`</span> מחשב את שניהם מחדש רק עם הספרייה הסטנדרטית. האיורים וההקלטה ב־<span dir="ltr">`assets/`</span> נשארים מחוץ לחותם, כי ההקלטה מציגה את ערך הגיבוב של השרשרת.
 3. **מספרים מודפסים.** [`paper_numbers.json`](paper_numbers.json) קושר 112 נתונים מספריים המופיעים במאמר למקור: 74 חושבו מחדש, 36 הועתקו מן הראיות (ראיה קפואה שאי אפשר להריץ מחדש בלי רשת: נבדק שהמאמר והרשומה מסכימים, לא שהמדידה חוזרת) ו־2 גיבובים חתומים.
-4. **מגבלה.** החותמות מוכיחות שלמות, לא תאריך: לשרשרת החתומה אין חותמת זמן חיצונית (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); רק שני התיקונים האחרונים של הרישום המקדים קיבלו חותמת זמן, ב־2026-12-22, על הגיבוב בלבד ובשני שירותים (OpenTimestamps, שהוכחותיו שלמות, עם אישור בבלוקים של ביטקוין, ו־RFC 3161), ב־<span dir="ltr">[`timestamps/`](timestamps/README.md)</span>. הקומיטים חתומים במפתח <span dir="ltr">SSH</span>; <span dir="ltr">GitHub</span> יציג "Verified" רק כשהמפתח רשום בחשבון המחבר. עדיין אין תגית. טקסט הרישום המקדים אינו מופץ; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) נותן את הגיבוב של הקובץ ושל הבתים שלפני כל אחד מ־6 התיקונים שלו, שמראים שהטקסט שלפני כל תיקון הוא הטקסט שהוקפא, לא מתי.
+4. **מגבלה.** החותמות מוכיחות שלמות, לא תאריך: לשרשרת החתומה אין חותמת זמן חיצונית (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); רק שני התיקונים האחרונים של הרישום המקדים קיבלו חותמת זמן, ב־2026-12-22, על הגיבוב בלבד ובשני שירותים (OpenTimestamps, שהוכחותיו שלמות, עם אישור בבלוקים של ביטקוין, ו־RFC 3161), ב־<span dir="ltr">[`timestamps/`](timestamps/README.md)</span>. הקומיטים חתומים במפתח <span dir="ltr">SSH</span>; <span dir="ltr">GitHub</span> יציג "Verified" רק כשהמפתח רשום בחשבון המחבר. תגיות הגרסה חתומות באותו מפתח. טקסט הרישום המקדים אינו מופץ; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) נותן את הגיבוב של הקובץ ושל הבתים שלפני כל אחד מ־6 התיקונים שלו, שמראים שהטקסט שלפני כל תיקון הוא הטקסט שהוקפא, לא מתי.
 
 ## מבנה
 
@@ -212,7 +213,7 @@ assets/                         איורי ה־README שצוירו בקוד (bra
   author    = {Flores, Carlos Ulisses},
   title     = {Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it (replication package)},
   year      = {2026},
-  version   = {0.1.0},
+  version   = {1.0.0},
   url       = {https://github.com/ulissesflores/gta6-leak-frequency}
 }
 ```
