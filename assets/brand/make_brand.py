@@ -141,7 +141,7 @@ TEXTS = {
             "Queries without a release verb: {c} of {d}",
         ),
         "d_p": "Fisher exact p = {p}",
-        "d_foot": "Exploratory contrast, reported as such",
+        "d_foot": "Exploratory contrast, search v2",
         "r_label": "BOX 1 OF THE ARTICLE",
         "r_title": "Failed criteria of each instrument, in two readings",
         "criteria": (
@@ -181,7 +181,7 @@ TEXTS = {
         "c_classes": ("linguagem de ocorrência", "linguagem duvidosa", "linguagem hipotética"),
         "c_queue": "{q} aguardam avaliação humana · {o} organizações",
         "c_note": "ocorrência + dúvida; o restante é texto de fatores de risco",
-        "c_foot": "Recalculado de dado congelado; ninguém os avaliou",
+        "c_foot": "Recalculado a partir de dados congelados; ninguém os avaliou",
         "d": ("EXPLORATÓRIO, NÃO É ACHADO", "Código-fonte na fila"),
         "d_rows": (
             "{n} de {q} documentos da fila correspondem a uma consulta sobre código-fonte",
@@ -189,7 +189,7 @@ TEXTS = {
             "Consultas sem verbo de liberação: {c} de {d}",
         ),
         "d_p": "Fisher exato p = {p}",
-        "d_foot": "Contraste exploratório, apresentado como tal",
+        "d_foot": "Contraste exploratório, busca v2",
         "r_label": "QUADRO 1 DO ARTIGO",
         "r_title": "Critérios reprovados por cada instrumento, em duas leituras",
         "criteria": (
@@ -237,7 +237,7 @@ TEXTS = {
             "Consultas sin verbo de liberación: {c} de {d}",
         ),
         "d_p": "Fisher exacto p = {p}",
-        "d_foot": "Contraste exploratorio, presentado como tal",
+        "d_foot": "Contraste exploratorio, búsqueda v2",
         "r_label": "RECUADRO 1 DEL ARTÍCULO",
         "r_title": "Criterios que incumple cada instrumento, en dos lecturas",
         "criteria": (
@@ -285,7 +285,7 @@ TEXTS = {
             "Interrogazioni senza verbo di rilascio: {c} su {d}",
         ),
         "d_p": "test esatto di Fisher, p = {p}",
-        "d_foot": "Confronto esplorativo, presentato come tale",
+        "d_foot": "Confronto esplorativo, ricerca v2",
         "r_label": "RIQUADRO 1 DELL'ARTICOLO",
         "r_title": "Criteri non soddisfatti da ciascuno strumento, in due letture",
         "criteria": (
@@ -333,7 +333,7 @@ TEXTS = {
             f"שאילתות בלי פועל שחרור: {_L}{{c}}{_L} מתוך {_L}{{d}}{_L}",
         ),
         "d_p": f"מבחן פישר מדויק, {_L}p = {{p}}{_L}",
-        "d_foot": "השוואה חקרנית, מוצגת ככזו",
+        "d_foot": "השוואה חקרנית, חיפוש v2",
         "r_label": "תיבה 1 במאמר",
         "r_title": "הקריטריונים שכל כלי אינו מקיים, בשתי קריאות",
         "criteria": (
