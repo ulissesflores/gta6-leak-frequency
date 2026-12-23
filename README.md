@@ -26,7 +26,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-en-dark.svg">
-  <img src="assets/brand/findings-en-light.svg" width="100%" alt="Four cards. Instrument audit: none of the six instruments (EuRepoC, SEC 8-K Item 1.05, FBI IC3, Verizon DBIR, VERIS / VCDB, Advisen) meets all eight criteria. Control harness: 10 of 10 controls passed; 715 pre-release queries, 0 match the known case. Declared-filter matches: 2141 filing documents screened (719 occurrence language, 403 doubtful, 1019 hypothetical), 1122 awaiting human adjudication from 271 organizations; documents, not incidents. Exploratory, not a finding: 63 of 1122 queue documents match a source-code query; in search v2, 1 of 105 queries with a release verb against 7 of 281 without one yielded at least one document in scope (Fisher exact p = 0.69)">
+  <img src="assets/brand/findings-en-light.svg" width="100%" alt="Four cards. Instrument audit: none of the six instruments (EuRepoC, SEC 8-K Item 1.05, FBI IC3, Verizon DBIR, VERIS / VCDB, Advisen) meets all eight criteria. Control harness: 10 of 10 controls passed; 715 pre-release queries, 0 match the known case. Declared-filter matches: 2141 filing documents screened (719 occurrence language, 403 doubtful, 1019 hypothetical), 1122 from 271 organizations awaiting human adjudication; documents, not incidents. Exploratory, not a finding: 63 of 1122 queue documents match a source-code query; in search v2, 1 of 105 queries with a release verb against 7 of 281 without one yielded at least one document in scope (Fisher exact p = 0.69)">
 </picture>
 
 <picture>

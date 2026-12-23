@@ -181,7 +181,7 @@ TEXTS = {
         "c_classes": ("linguagem de ocorrência", "linguagem duvidosa", "linguagem hipotética"),
         "c_queue": "{q} aguardam avaliação humana · {o} organizações",
         "c_note": "ocorrência + dúvida; o restante é texto de fatores de risco",
-        "c_foot": "Recalculado a partir de dados congelados; ninguém os avaliou",
+        "c_foot": "Recalculado a partir de dados congelados; avaliação humana pendente",
         "d": ("EXPLORATÓRIO, NÃO É ACHADO", "Código-fonte na fila"),
         "d_rows": (
             "{n} de {q} documentos da fila correspondem a uma consulta sobre código-fonte",
