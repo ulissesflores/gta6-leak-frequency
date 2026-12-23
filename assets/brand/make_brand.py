@@ -19,7 +19,7 @@ Claim map (no picture without a claim)
   The icon is a mark, not data: three dashed bars (the series the claim presupposes) over a
   solid baseline.
 - ``findings-<lang>-<theme>.svg``, four cards, each number from ``dados()``:
-  (a) six of six instruments disqualified against the eight preregistered criteria
+  (a) six of six instruments disqualified against the eight criteria of the preregistration
   <- ``data/audit/instrument-audit.json`` and ``output/recomputed-results.json``
   (``harness_and_probes``); class ``transcribed`` (frozen evidence that cannot be re-run);
   (b) ten of ten harness controls passed; 715 pre-release queries, none matches the known case
@@ -118,7 +118,7 @@ TEXTS = {
             "Frequency of source-code and pre-release leaks",
             "An audit of the instruments that would measure it",
             "{d} of {n} instruments disqualified · {p} of {c} controls pass · a negative result",
-            "Preregistered criteria · SHA-256 hash chain · {k} inventory entries tied to a source field",
+            "Criteria from the preregistration · SHA-256 hash chain · {k} inventory entries tied to a source field",
         ),
         "big": "{a} of {b}",
         "a": ("INSTRUMENT AUDIT", "No instrument meets the eight criteria"),
@@ -166,7 +166,7 @@ TEXTS = {
             "Frequência de vazamentos de código-fonte e pré-lançamento",
             "Uma auditoria dos instrumentos que a mediriam",
             "{d} de {n} instrumentos desqualificados · {p} de {c} controles passam · um resultado negativo",
-            "Critérios pré-registrados · cadeia de hash SHA-256 · {k} entradas do inventário ligadas à fonte",
+            "Critérios do pré-registro · cadeia de hash SHA-256 · {k} entradas do inventário ligadas à fonte",
         ),
         "big": "{a} de {b}",
         "a": ("AUDITORIA DOS INSTRUMENTOS", "Nenhum instrumento atende aos oito critérios"),
@@ -174,17 +174,17 @@ TEXTS = {
         "a_foot": "Evidência congelada transcrita · critérios do pré-registro",
         "b": ("BATERIA DE CONTROLES", "A sonda da auditoria passa nos próprios controles"),
         "b_sub": "controles aprovados",
-        "b_row": "Vocabulário pré-lançamento: {q} consultas, {m} casam com o caso conhecido",
+        "b_row": "Vocabulário pré-lançamento: {q} consultas, {m} correspondem ao caso conhecido",
         "b_foot": "Evidência congelada transcrita",
-        "c": ("CASAMENTOS DO FILTRO DECLARADO", "Documentos, não incidentes"),
+        "c": ("CORRESPONDÊNCIAS DO FILTRO DECLARADO", "Documentos, não incidentes"),
         "c_total": "{n} documentos triados",
         "c_classes": ("linguagem de ocorrência", "linguagem duvidosa", "linguagem hipotética"),
-        "c_queue": "{q} aguardam adjudicação humana · {o} organizações",
+        "c_queue": "{q} aguardam avaliação humana · {o} organizações",
         "c_note": "ocorrência + dúvida; o restante é texto de fatores de risco",
-        "c_foot": "Recalculado de dado congelado; ninguém os adjudicou",
+        "c_foot": "Recalculado de dado congelado; ninguém os avaliou",
         "d": ("EXPLORATÓRIO, NÃO É ACHADO", "Código-fonte na fila"),
         "d_rows": (
-            "{n} de {q} documentos da fila casam com consulta sobre código-fonte",
+            "{n} de {q} documentos da fila correspondem a uma consulta sobre código-fonte",
             "Consultas com verbo de liberação que renderam documento no recorte: {a} de {b}",
             "Consultas sem verbo de liberação: {c} de {d}",
         ),
@@ -214,12 +214,12 @@ TEXTS = {
             "Frecuencia de filtraciones de código fuente y prelanzamiento",
             "Una auditoría de los instrumentos que la medirían",
             "{d} de {n} instrumentos descalificados · {p} de {c} controles pasan · un resultado negativo",
-            "Criterios preregistrados · cadena de hash SHA-256 · {k} entradas del inventario ligadas a su fuente",
+            "Criterios del prerregistro · cadena de hash SHA-256 · {k} entradas del inventario ligadas a su fuente",
         ),
         "big": "{a} de {b}",
         "a": ("AUDITORÍA DE LOS INSTRUMENTOS", "Ningún instrumento cumple los ocho criterios"),
         "a_sub": "instrumentos descalificados",
-        "a_foot": "Evidencia congelada transcrita · criterios del preregistro",
+        "a_foot": "Evidencia congelada transcrita · criterios del prerregistro",
         "b": ("BATERÍA DE CONTROLES", "La sonda de la auditoría supera sus propios controles"),
         "b_sub": "controles superados",
         "b_row": "Vocabulario previo al lanzamiento: {q} consultas, {m} coinciden con el caso conocido",
@@ -227,9 +227,9 @@ TEXTS = {
         "c": ("COINCIDENCIAS DEL FILTRO DECLARADO", "Documentos, no incidentes"),
         "c_total": "{n} documentos cribados",
         "c_classes": ("lenguaje de ocurrencia", "lenguaje dudoso", "lenguaje hipotético"),
-        "c_queue": "{q} esperan adjudicación humana · {o} organizaciones",
+        "c_queue": "{q} esperan evaluación humana · {o} organizaciones",
         "c_note": "ocurrencia + duda; el resto es texto de factores de riesgo",
-        "c_foot": "Recalculado a partir de datos congelados; nadie los ha adjudicado",
+        "c_foot": "Recalculado a partir de datos congelados; nadie los ha evaluado",
         "d": ("EXPLORATORIO, NO ES UN HALLAZGO", "Código fuente en la cola"),
         "d_rows": (
             "{n} de {q} documentos de la cola coinciden con una consulta sobre código fuente",
@@ -262,7 +262,7 @@ TEXTS = {
             "Frequenza di fughe di codice sorgente e pre-rilascio",
             "Un audit degli strumenti che la misurerebbero",
             "{d} su {n} strumenti squalificati · {p} su {c} controlli superati · un risultato negativo",
-            "Criteri preregistrati · catena di hash SHA-256 · {k} voci dell'inventario legate alla fonte",
+            "Criteri della preregistrazione · catena di hash SHA-256 · {k} voci dell'inventario legate alla fonte",
         ),
         "big": "{a} su {b}",
         "a": ("AUDIT DEGLI STRUMENTI", "Nessuno strumento soddisfa gli otto criteri"),

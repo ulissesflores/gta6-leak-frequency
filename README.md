@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-en-dark.svg">
-  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it. 6 of 6 instruments disqualified, 10 of 10 controls pass, a negative result; preregistered criteria, SHA-256 hash chain, 122 entries of the article's number inventory tied to a source field">
+  <img src="assets/brand/banner-en-light.svg" width="100%" alt="Frequency of source-code and pre-release leaks: an audit of the instruments that would measure it. 6 of 6 instruments disqualified, 10 of 10 controls pass, a negative result; criteria from the preregistration, SHA-256 hash chain, 122 entries of the article's number inventory tied to a source field">
 </picture>
 
-<h3>No audited instrument counts leaks of source code and pre-release material, so none of the six supplies a series to test whether such leaks are becoming more frequent. This package holds the sealed evidence, the frozen data that can be published and the checks that run on them.</h3>
+<h3>None of the six audited instruments measures leaks of source code and pre-release material under all eight criteria, so none supplies a series to test whether such leaks are becoming more frequent. This package holds the sealed evidence, the frozen data that can be published and the checks that run on them.</h3>
 
 <p><b>Limits:</b> this is a negative result about instruments, not an estimate of frequency, trend or risk. The 1122 filing documents are matches of a declared filter that awaits human adjudication, never counted incidents.</p>
 
@@ -140,7 +140,7 @@ Three layers and one limit. The checks show internal consistency; what is withhe
 
 1. **Sealed run.** [`runs/`](runs/) holds the manifest with the nine-stage hash chain of the study. `verify_sealed_chain.py` recomputes each stage, the ROOT and the chain head from the leaves: 22 of 66 leaves come from shipped files, and the other 44 hashes are affirmed by the manifest. For 12 of those a public copy ships, checked against its own hash (the file names of archive documents are replaced by opaque ids, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); the other 32 are withheld. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) says why for each one: 22 are working files (the preregistration among them), 3 hold verbatim filing sentences that may name individuals, 4 are article files of the sealed run, replaced by the editions in `docs/article/`, 3 are not needed to recompute a number.
 2. **Package seal.** [`SHA256SUMS`](SHA256SUMS) covers 75 files (data, evidence records, tests, checkers) and [`output/provenance.json`](output/provenance.json) holds its chain hash; `python3 -I make_provenance.py --verify` recomputes both with the standard library. The art and the recording in `assets/` stay outside the seal, because the recording shows the chain hash.
-3. **Printed numbers.** [`paper_numbers.json`](paper_numbers.json) ties the 122 entries of the article's number inventory to source fields: 84 recomputed, 36 transcribed (frozen evidence that cannot be re-run offline) and 2 sealed hashes. The check compares the inventory with those fields; comparing it with the text of the article needs the Markdown, which is withheld.
+3. **Printed numbers.** [`paper_numbers.json`](paper_numbers.json) ties the 122 entries of the article's number inventory to source fields: 84 recomputed, 36 transcribed (frozen evidence that cannot be re-run offline) and 2 sealed hashes. The check compares the inventory with those fields; the automated comparison with the text of the article needs the Markdown, which is withheld.
 4. **Limit.** The seals prove integrity, not date: the sealed chain carries no external timestamp (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); only the last three amendments of the preregistration (7, 8 and 9) were stamped, on 2026-12-22, by hash alone with two services (OpenTimestamps, whose proofs are complete, with Bitcoin block attestations, and RFC 3161), in [`timestamps/`](timestamps/README.md). The author signs commits with an SSH key; commits created on GitHub can carry the signature of GitHub. The preregistration text stays withheld; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) gives the hash of the file and of the bytes before each of its 6 amendments; checking them needs the withheld file.
 
 ## Layout
@@ -162,7 +162,7 @@ docs/adr/                       decisions, one per file
 docs/community/                 code of conduct and contributing guide in four more languages
 docs/code-reference.md          purpose, inputs, outputs, author and licence of every script
 output/                         figures, tables, recomputed results, chain report, package seal
-tests/                          one test per inventory entry, negative controls, public tree, inputs of the README art
+tests/                          two tests per inventory entry, negative controls, public tree, inputs of the README art
 colab/                          replication notebook
 assets/                         README art drawn by code (brand/make_brand.py), laboratory mark, recording (demo/)
 ```

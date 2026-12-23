@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-pt-BR-dark.svg">
-  <img src="assets/brand/banner-pt-BR-light.svg" width="100%" alt="Frequência de vazamentos de código-fonte e de material pré-lançamento: uma auditoria dos instrumentos que a mediriam. 6 de 6 instrumentos desqualificados, 10 de 10 controles passam, um resultado negativo; critérios pré-registrados, cadeia de hash SHA-256, 122 entradas do inventário de números do artigo ligadas a um campo da fonte">
+  <img src="assets/brand/banner-pt-BR-light.svg" width="100%" alt="Frequência de vazamentos de código-fonte e de material pré-lançamento: uma auditoria dos instrumentos que a mediriam. 6 de 6 instrumentos desqualificados, 10 de 10 controles passam, um resultado negativo; critérios do pré-registro, cadeia de hash SHA-256, 122 entradas do inventário de números do artigo ligadas a um campo da fonte">
 </picture>
 
-<h3>Nenhum instrumento auditado conta vazamentos de código-fonte e de material pré-lançamento, então nenhum dos seis fornece uma série para testar se esses vazamentos estão ficando mais frequentes. Este pacote reúne a evidência selada, os dados congelados que podem ser publicados e as verificações que rodam sobre eles.</h3>
+<h3>Nenhum dos seis instrumentos auditados mede vazamentos de código-fonte e de material pré-lançamento sob todos os oito critérios, então nenhum fornece uma série para testar se esses vazamentos estão ficando mais frequentes. Este pacote reúne a evidência selada, os dados congelados que podem ser publicados e as verificações que rodam sobre eles.</h3>
 
 <p><b>Limites:</b> este é um resultado negativo sobre instrumentos, não uma estimativa de frequência, tendência ou risco. Os 1122 documentos apresentados à SEC atendem a um filtro declarado e aguardam avaliação por revisores humanos. Nenhum foi contabilizado como incidente.</p>
 
@@ -26,7 +26,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-pt-BR-dark.svg">
-  <img src="assets/brand/findings-pt-BR-light.svg" width="100%" alt="Quatro cartões. Auditoria dos instrumentos: nenhum dos seis instrumentos (EuRepoC, SEC 8-K Item 1.05, FBI IC3, Verizon DBIR, VERIS / VCDB, Advisen) atende ao conjunto dos oito critérios. Bateria de controles: 10 de 10 controles aprovados; nenhuma das 715 consultas de pré-lançamento recuperou o caso conhecido. Correspondências do filtro declarado: 2141 documentos triados (719 com linguagem indicativa de ocorrência, 403 com linguagem de dúvida e 1019 com linguagem hipotética), 1122 aguardam avaliação por revisores humanos, de 271 organizações; documentos, não incidentes. Exploratório, não é achado: 63 de 1122 documentos da fila correspondem a uma consulta sobre código-fonte; 1 de 105 consultas com verbo de divulgação, contra 7 de 281 sem ele, retornaram um documento dentro do recorte (teste exato de Fisher, p = 0,69)">
+  <img src="assets/brand/findings-pt-BR-light.svg" width="100%" alt="Quatro cartões. Auditoria dos instrumentos: nenhum dos seis instrumentos (EuRepoC, SEC 8-K Item 1.05, FBI IC3, Verizon DBIR, VERIS / VCDB, Advisen) atende ao conjunto dos oito critérios. Bateria de controles: 10 de 10 controles aprovados; nenhuma das 715 consultas de pré-lançamento recuperou o caso conhecido. Correspondências do filtro declarado: 2141 documentos triados (719 com linguagem indicativa de ocorrência, 403 com linguagem de dúvida e 1019 com linguagem hipotética), 1122 documentos de 271 organizações aguardam avaliação humana; documentos, não incidentes. Exploratório, não é achado: 63 de 1122 documentos da fila correspondem a uma consulta sobre código-fonte; 1 de 105 consultas com verbo de divulgação, contra 7 de 281 sem ele, retornou um documento dentro do recorte (teste exato de Fisher, p = 0,69)">
 </picture>
 
 <picture>
@@ -60,8 +60,8 @@ O Apêndice B do artigo lista o que é distribuído e o que fica retido; o mesmo
 
 1. **Um resultado negativo com cadeia de custódia documentada.** Seis instrumentos candidatos avaliados segundo oito critérios do pré-registro: 6 de 6 desqualificados. Cada veredito está ancorado em uma frase da documentação do próprio instrumento, com o endereço e o SHA-256 do documento ([`data/audit/`](data/audit/)).
 2. **Um mecanismo de verificação da auditoria que pode falhar.** 10 de 10 controles passam, entre eles um que injeta um veredito `REAL` em um instrumento e precisa reabrir a questão (código de saída 2), e 715 consultas de pré-lançamento não recuperaram o único caso conhecido.
-3. **Contagens que não são incidentes.** Uma busca por filtro declarado no arquivo público da SEC triou 2141 documentos (1935 protocolos distintos) e pôs 1122 deles (982 protocolos), de 271 organizações, numa fila de avaliação por revisores humanos. O pacote os chama de correspondências; ainda não foram avaliados.
-4. **Um pacote que se verifica sozinho.** A cadeia de hash da execução selada é recalculada (22 de 66 folhas originais a partir dos arquivos distribuídos; os outros 44 hashes são afirmados pelo manifesto e, para 12 deles, há uma cópia pública conferida com o próprio hash), e 122 entradas do inventário de números do artigo estão ligadas a um campo da fonte (84 recalculados, 36 transcritos das evidências, 2 hashes selados).
+3. **Contagens que não são incidentes.** Uma busca por filtro declarado no arquivo público da SEC triou 2141 documentos (1935 protocolos distintos) e pôs 1122 deles (982 protocolos), apresentados por 271 organizações, numa fila de avaliação por revisores humanos. O pacote os chama de correspondências; ainda não foram avaliados.
+4. **Um pacote que se verifica sozinho.** A cadeia de hash da execução selada é recalculada (22 de 66 folhas originais a partir dos arquivos distribuídos; os outros 44 hashes são afirmados pelo manifesto e, para 12 deles, há uma cópia pública conferida com o próprio hash), e 122 entradas do inventário de números do artigo estão ligadas a um campo da fonte (84 recalculadas, 36 transcritas das evidências, 2 hashes selados).
 
 ## Em resumo
 
@@ -140,7 +140,7 @@ Três camadas e um limite. As verificações mostram consistência interna; o qu
 
 1. **Execução selada.** [`runs/`](runs/) guarda o manifesto com a cadeia de hash de nove etapas do estudo. `verify_sealed_chain.py` recalcula cada etapa, o ROOT e a cabeça da cadeia a partir das folhas: 22 de 66 folhas vêm de arquivos distribuídos, e os outros 44 hashes são afirmados pelo manifesto. Para 12 deles há uma cópia pública, conferida com o próprio hash (os nomes de arquivo dos documentos viram identificadores opacos, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); as outras 32 ficam retidas. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) diz o motivo de cada uma: 22 são arquivos de trabalho (o pré-registro entre eles), 3 guardam frases literais de documentos que podem nomear pessoas, 4 são arquivos do artigo da execução selada, substituídos pelas edições em `docs/article/`, outros 3 arquivos não são necessários para recalcular um número.
 2. **Selo do pacote.** [`SHA256SUMS`](SHA256SUMS) cobre 75 arquivos (dados, registros de evidência, testes, verificadores) e [`output/provenance.json`](output/provenance.json) guarda o seu hash de cadeia; `python3 -I make_provenance.py --verify` recalcula os dois só com a biblioteca padrão. A arte e a gravação em `assets/` ficam fora do selo, porque a gravação mostra o hash de cadeia.
-3. **Números impressos.** [`paper_numbers.json`](paper_numbers.json) liga as 122 entradas do inventário de números do artigo a campos da fonte: 84 recalculadas, 36 transcritas (evidência congelada que não se refaz offline) e 2 hashes selados. A verificação compara o inventário com esses campos; compará-lo com o texto do artigo exige o Markdown, que está retido.
+3. **Números impressos.** [`paper_numbers.json`](paper_numbers.json) liga as 122 entradas do inventário de números do artigo a campos da fonte: 84 recalculadas, 36 transcritas (evidência congelada que não se refaz offline) e 2 hashes selados. A verificação compara o inventário com esses campos; a comparação automática com o texto do artigo exige o Markdown, que está retido.
 4. **Limite.** Os selos provam integridade, não data: a cadeia selada não tem carimbo de tempo externo (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); só as três últimas emendas do pré-registro (7, 8 e 9) foram carimbadas, em 2026-12-22, apenas pelo hash e em dois serviços (OpenTimestamps, cujas provas estão completas, com atestação em blocos do Bitcoin, e RFC 3161), em [`timestamps/`](timestamps/README.md). O autor assina os commits com uma chave SSH; commits criados no GitHub podem levar a assinatura do GitHub. O texto do pré-registro continua retido; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) traz o hash do arquivo e o dos bytes anteriores a cada uma das suas 6 emendas; conferi-los exige o arquivo retido.
 
 ## Estrutura
@@ -162,7 +162,7 @@ docs/adr/                       decisões, uma por arquivo
 docs/community/                 código de conduta e guia de contribuição em mais quatro idiomas
 docs/code-reference.md          finalidade, entradas, saídas, autor e licença de cada script
 output/                         figuras, tabelas, resultados recalculados, relatório da cadeia, selo do pacote
-tests/                          um teste por entrada do inventário, controles negativos, árvore pública, entradas da arte do README
+tests/                          dois testes por entrada do inventário, controles negativos, árvore pública, entradas da arte do README
 colab/                          caderno de replicação
 assets/                         arte do README desenhada por código (brand/make_brand.py), marca do laboratório, gravação (demo/)
 ```

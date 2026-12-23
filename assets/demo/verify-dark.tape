@@ -5,7 +5,7 @@
 #
 # This VHS tape types two commands in a clean shell from the repository root, with no network:
 # the check of the SHA-256 seal of the package, then run_all.py, which recomputes the sealed
-# hash chain from the shipped files, rebuilds the union of the three searches, recomputes the
+# hash chain from shipped files and manifest hashes, rebuilds the union of the three searches, recomputes the
 # derived counts, checks the number inventory against its source fields and runs the tests.
 #
 # Inputs

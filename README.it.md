@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-it-dark.svg">
-  <img src="assets/brand/banner-it-light.svg" width="100%" alt="Frequenza delle fughe di codice sorgente e di materiale pre-rilascio: un audit degli strumenti che la misurerebbero. 6 su 6 strumenti squalificati, 10 su 10 controlli superati, un risultato negativo; criteri preregistrati, catena di hash SHA-256, 122 voci dell'inventario dei numeri dell'articolo legate a un campo della fonte">
+  <img src="assets/brand/banner-it-light.svg" width="100%" alt="Frequenza delle fughe di codice sorgente e di materiale pre-rilascio: un audit degli strumenti che la misurerebbero. 6 su 6 strumenti squalificati, 10 su 10 controlli superati, un risultato negativo; criteri della preregistrazione, catena di hash SHA-256, 122 voci dell'inventario dei numeri dell'articolo legate a un campo della fonte">
 </picture>
 
-<h3>Nessuno strumento sottoposto ad audit conta le fughe di codice sorgente e di materiale pre-rilascio, quindi nessuno dei sei fornisce una serie per verificare se tali fughe siano sempre più frequenti. Questo pacchetto raccoglie l'evidenza sigillata, i dati congelati che si possono pubblicare e le verifiche eseguite su di essi.</h3>
+<h3>Nessuno dei sei strumenti sottoposti ad audit misura le fughe di codice sorgente e di materiale pre-rilascio secondo tutti gli otto criteri, quindi nessuno fornisce una serie per verificare se tali fughe siano sempre più frequenti. Questo pacchetto raccoglie l'evidenza sigillata, i dati congelati che si possono pubblicare e le verifiche eseguite su di essi.</h3>
 
 <p><b>Limiti:</b> questo è un risultato negativo sugli strumenti, non una stima di frequenza, tendenza o rischio. I 1122 documenti soddisfano i criteri del filtro dichiarato e sono in attesa di valutazione umana; non sono stati conteggiati come incidenti.</p>
 
@@ -28,7 +28,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/findings-it-dark.svg">
-  <img src="assets/brand/findings-it-light.svg" width="100%" alt="Quattro schede. Audit degli strumenti: nessuno dei sei strumenti (EuRepoC, SEC 8-K Item 1.05, FBI IC3, Verizon DBIR, VERIS / VCDB, Advisen) soddisfa tutti e otto i criteri. Batteria di controlli: 10 su 10 controlli superati; nessuna delle 715 interrogazioni pre-rilascio ha individuato il caso noto. Corrispondenze del filtro dichiarato: 2141 documenti vagliati (719 con formulazioni che indicano un evento avvenuto o in corso, 403 con formulazioni dubitative, 1019 con formulazioni ipotetiche), 1122 in attesa di valutazione umana, da 271 organizzazioni; documenti, non incidenti. Esplorativo, non è un risultato: 63 su 1122 documenti della coda corrispondono a un'interrogazione sul codice sorgente; 1 su 105 interrogazioni con verbo di divulgazione, contro 7 su 281 senza, hanno restituito almeno un documento pertinente all'ambito (test esatto di Fisher, p = 0,69)">
+  <img src="assets/brand/findings-it-light.svg" width="100%" alt="Quattro schede. Audit degli strumenti: nessuno dei sei strumenti (EuRepoC, SEC 8-K Item 1.05, FBI IC3, Verizon DBIR, VERIS / VCDB, Advisen) soddisfa tutti e otto i criteri. Batteria di controlli: 10 su 10 controlli superati; nessuna delle 715 interrogazioni pre-rilascio ha individuato il caso noto. Corrispondenze del filtro dichiarato: 2141 documenti vagliati (719 con linguaggio di accadimento, 403 con linguaggio dubbio e 1019 con linguaggio ipotetico), 1122 in attesa di valutazione umana, da 271 organizzazioni; documenti, non incidenti. Esplorativo, non è un risultato: 63 su 1122 documenti della coda corrispondono a un'interrogazione sul codice sorgente; 1 su 105 interrogazioni con verbo di divulgazione, contro 7 su 281 senza, ha restituito almeno un documento pertinente all'ambito (test esatto di Fisher, p = 0,69)">
 </picture>
 
 <picture>
@@ -117,7 +117,7 @@ Criteri non soddisfatti da ciascuno strumento (K1-K7b), nella lettura della sond
 |---|---|---|
 | Strumenti squalificati | 6 su 6 | trascritta |
 | Controlli della batteria superati | 10 su 10 | trascritta |
-| Documenti vagliati (unione delle tre ricerche) | 2141: 719 con formulazioni che indicano un evento avvenuto o in corso, 403 con formulazioni dubitative, 1019 con formulazioni ipotetiche | ricalcolata |
+| Documenti vagliati (unione delle tre ricerche) | 2141: 719 con linguaggio di accadimento, 403 con linguaggio dubbio e 1019 con linguaggio ipotetico | ricalcolata |
 | Documenti nella coda di valutazione umana (accadimento + dubbio), organizzazioni | 1122 documenti di 271 organizzazioni | ricalcolata |
 | Documenti della coda che corrispondono a un'interrogazione sul codice sorgente | 63 su 1122 (esplorativo) | ricalcolata |
 | Interrogazioni che hanno restituito almeno un documento pertinente all'ambito, con e senza verbo di divulgazione (ricerca v2) | 1 su 105 contro 7 su 281, test esatto di Fisher, p = 0,69 (esplorativo) | ricalcolata |
@@ -142,7 +142,7 @@ Tre livelli e un limite. Le verifiche mostrano coerenza interna; ciò che è tra
 
 1. **Esecuzione sigillata.** [`runs/`](runs/) contiene il manifesto con la catena di hash a nove fasi dello studio. `verify_sealed_chain.py` ricalcola ogni fase, il ROOT e la testa della catena dalle foglie: 22 foglie su 66 provengono da file distribuiti, e gli altri 44 hash sono affermati dal manifesto. Per 12 di essi c'è una copia pubblica, verificata con il proprio hash (i nomi di file dei documenti diventano identificatori opachi, [ADR 0007](docs/adr/0007-public-copies-redact-document-names.md)); le altre 32 sono trattenute. [`docs/evidence/sealed-leaves.json`](docs/evidence/sealed-leaves.json) indica il motivo di ciascuna: 22 sono file di lavoro (la preregistrazione tra questi), 3 contengono frasi letterali di documenti che possono nominare persone, 4 sono file dell'articolo dell'esecuzione sigillata, sostituiti dalle edizioni in `docs/article/`, 3 non servono per ricalcolare un numero.
 2. **Sigillo del pacchetto.** [`SHA256SUMS`](SHA256SUMS) copre 75 file (dati, registri di evidenza, test, verificatori) e [`output/provenance.json`](output/provenance.json) contiene il suo hash di catena; `python3 -I make_provenance.py --verify` ricalcola entrambi con la sola libreria standard. L'arte e la registrazione in `assets/` restano fuori dal sigillo, perché la registrazione mostra l'hash di catena.
-3. **Numeri stampati.** [`paper_numbers.json`](paper_numbers.json) lega le 122 voci dell'inventario dei numeri dell'articolo a campi della fonte: 84 ricalcolate, 36 trascritte (evidenza congelata che non si può rifare offline) e 2 hash sigillati. La verifica confronta l'inventario con quei campi; confrontarlo con il testo dell'articolo richiede il Markdown, che è trattenuto.
+3. **Numeri stampati.** [`paper_numbers.json`](paper_numbers.json) lega le 122 voci dell'inventario dei numeri dell'articolo a campi della fonte: 84 ricalcolate, 36 trascritte (evidenza congelata che non si può rifare offline) e 2 hash sigillati. La verifica confronta l'inventario con quei campi; il confronto automatico con il testo dell'articolo richiede il Markdown, che è trattenuto.
 4. **Limite.** I sigilli provano l'integrità, non la data: la catena sigillata non ha un marcatore temporale esterno (ADR [0004](docs/adr/0004-provenance-proves-integrity-not-date.md)); solo gli ultimi tre emendamenti della preregistrazione (7, 8 e 9) sono stati marcati, il 2026-12-22, con il solo hash e su due servizi (OpenTimestamps, le cui prove sono complete, con attestazione in blocchi Bitcoin, e RFC 3161), in [`timestamps/`](timestamps/README.md). L'autore firma i commit con una chiave SSH; i commit creati su GitHub possono portare la firma di GitHub. Il testo della preregistrazione non viene reso pubblico; [`docs/evidence/preregistration.json`](docs/evidence/preregistration.json) riporta l'hash del file e quello dei byte che precedono ciascuno dei suoi 6 emendamenti; verificarli richiede il file trattenuto.
 
 ## Struttura
@@ -164,7 +164,7 @@ docs/adr/                       decisioni, una per file
 docs/community/                 codice di condotta e guida al contributo in altre quattro lingue
 docs/code-reference.md          scopo, ingressi, uscite, autore e licenza di ogni script
 output/                         figure, tabelle, risultati ricalcolati, rapporto sulla catena, sigillo del pacchetto
-tests/                          un test per voce dell'inventario, controlli negativi, albero pubblico, dati della grafica del README
+tests/                          due test per voce dell'inventario, controlli negativi, albero pubblico, dati della grafica del README
 colab/                          notebook di replicazione
 assets/                         arte del README disegnata da codice (brand/make_brand.py), marchio del laboratorio, registrazione (demo/)
 ```
