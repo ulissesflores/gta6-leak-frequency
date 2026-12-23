@@ -5,8 +5,8 @@
 #
 # This VHS tape types two commands in a clean shell from the repository root, with no network:
 # the check of the SHA-256 seal of the package, then run_all.py, which recomputes the sealed
-# hash chain from the shipped files, rebuilds the union of the three searches, recomputes every
-# count, checks the numbers of the article against their sources and runs the tests.
+# hash chain from the shipped files, rebuilds the union of the three searches, recomputes the
+# derived counts, checks the number inventory against its source fields and runs the tests.
 #
 # Inputs
 # ------
@@ -48,7 +48,7 @@ Type "# 1. The seal: SHA-256 of every sealed file and one chain hash (standard l
 Sleep 400ms
 Type "python3 -I make_provenance.py --verify" Enter
 Sleep 3s
-Type "# 2. Recompute the sealed chain and every count, check the article's numbers, run the tests" Enter
+Type "# 2. Recompute the shipped leaves of the chain and the derived counts, check the inventory, run the tests" Enter
 Sleep 400ms
 Type "python run_all.py" Enter
 Wait+Screen@120s /ALL STEPS PASSED/
