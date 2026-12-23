@@ -25,7 +25,7 @@ all of the above, plus tests --> run_all.py --> make_provenance.py (SHA256SUMS, 
 | Sealed run | `runs/`, `verify_sealed_chain.py`, `docs/evidence/` | the nine-stage hash chain of the study and the register of what ships |
 | Public copies | `tools/redact_public_copies.py`, `tools/public_ids.py` | fixed rules that replace document file names, verbatim phrases and informational strings |
 | Derived data | `tools/extract_screening_index.py`, `data/derived/` | sentence-free screening index from a withheld file |
-| Recomputation | `recompute_results.py`, `scripts/uniao_candidatos.py` | every count of the article, from frozen data |
+| Recomputation | `recompute_results.py`, `scripts/uniao_candidatos.py` | derived counts of the article, from frozen data |
 | Numbers | `paper_numbers.json`, `verify_paper_numbers.py` | each printed number tied to a file and field, with a class of evidence |
 | Package seal | `make_provenance.py`, `SHA256SUMS`, `output/provenance.json` | a second seal over the files of this package |
 | Entry point | `run_all.py`, `scripts/verify_chain.py` | the full run and the light chain check |
